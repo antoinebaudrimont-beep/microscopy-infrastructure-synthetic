@@ -33,3 +33,16 @@ Open [the local index](http://127.0.0.1:8000/) and stop the server with Ctrl+C. 
 Generation verifies the four input hashes. Use separate, fresh output and evaluation directories for experiments. Identical runs can reuse their existing files. The generator rejects symlinks, overlapping roots, changed files and unrelated content. Keep `data/website_truth/` and `data/ground_truth/` outside the served tree and out of any future acquisition code.
 
 See the [Stage 2 review](docs/stage_2_review.md) for examples and verification. Stage 2 ends at review.
+
+## Stage 3 reconstruction
+
+Use an environment with the [runtime dependencies](requirements.txt) installed. From the project root, run acquisition and then the separate evaluation suite. Both need ephemeral HTTP sockets on 127.0.0.1.
+
+```sh
+python run_pipeline.py --config config/extraction.json --build-dir build/stage3
+python -m unittest discover -s tests -v
+```
+
+The runner accepts a new or empty directory directly under `build/`. For a repeat run, choose a fresh name such as `build/stage3-repeat`. Keep [build/.gitignore](build/.gitignore) in place. The evaluator runs production in fresh directories and checks the delivered `build/stage3/` if present.
+
+See the [Stage 3 review](docs/stage_3_review.md), [output dictionary](docs/stage_3_dictionary.md) and [specification](docs/stage_3_specification.md). Stage 3 stops for Antoine's review.
