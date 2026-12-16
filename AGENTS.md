@@ -1,3 +1,11 @@
 # Synthetic Microscopy Infrastructure Analytics
 
-Active task: Stage 5 only. Read docs/stage_5_specification.md and config/benchmark.json. Stages 1-4 are approved and frozen. Preserve all earlier sources, truth, websites, configurations, tests, figures and tables. Do not tune the production parser using benchmark examples or expected answers. Do not modify the supplied benchmark inputs or gold. No AI, external requests or private project access. Keep the evaluator separate from the rule parser. Use small readable modules, pathlib, explicit types, deterministic ordering, UTF-8 without BOM and no invisible formatting characters. Report real measurements, limitations and failures, not desired scores. Stop after Stage 5 review; no commits, pushes or publication.
+Stage 6A is closed. Antoine approved the implemented and independently validated offline AI benchmark on 2026-12-16. The three independent reviews returned FAIL, FAIL, PASS. See README.md for verification results and limitations.
+
+Stage 6B remains unauthorized. Stop here until Antoine explicitly approves live execution, the backend, provider, single model, endpoint and applicable request and token budget. Do not start inference, access credentials, download models, make external requests or incur charges without that approval. No private project access. No pushes or publication.
+
+Preserve approved Stages 1–5 and the reviewed Stage 6A files. Read docs/stage_6_specification.md, docs/stage_6_setup.md, config/ai_benchmark.json and benchmark_fixtures/ai_extraction_prompt.txt before future work. Keep the approved configuration offline. Keep credentials, raw runtime artifacts and cached responses out of Git.
+
+Use only input descriptions and the frozen prompt for prediction. Keep the frozen evaluator separate. Never tune on challenge answers or use challenge cases for model selection. Use a fresh output directory for each approved model run. Report mock checks separately from measured results, including failures, limitations and deviations.
+
+Use readable Python, pathlib, explicit typing, UTF-8 without BOM and no invisible formatting characters.

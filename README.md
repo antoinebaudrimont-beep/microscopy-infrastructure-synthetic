@@ -66,3 +66,27 @@ python run_benchmark.py --config config/benchmark.json --build-dir build/stage5-
 ```
 
 See the [specification](docs/stage_5_specification.md) and [delivered metrics](build/stage5/cohort_metrics.csv). Work stops at Stage 5 review.
+
+## Stage 6A offline AI benchmark
+
+**Implemented, independently validated and approved by Antoine on 2026-12-16.** Stage 6A is closed. Stage 6B remains unauthorized. The [approved configuration](config/ai_benchmark.json) disables live requests and selects no backend or model.
+
+The harness isolates prediction from gold and historical results, validates responses and uses the frozen Stage 5 scorer. It covers the 70 challenge cases. Hybrid replay retains 40 complete rule predictions and uses 30 cached fallback attempts. The 246 website cases remain a rule-only reference. All AI and hybrid checks used artificial responses. No model performance, latency or cost was measured.
+
+| Independent review | Outcome | Finding |
+|---|---|---|
+| 1 | FAIL | Credential echoes, worker file access, deployment identity, oversized diagnostics, HTTP handling and cache integrity required corrections. |
+| 2 | FAIL | Standalone replay accepted altered gold. Incomplete HTTP transfers and nonfinite JSON constants could earn scoring credit. |
+| 3 | PASS | All six findings were resolved. Altered gold stopped replay before any output. Malformed exchanges earned zero credit, and complete reviews retained credit. |
+
+### Final verification
+
+- All 67 tests passed (46 earlier and 21 Stage 6), with no failures, errors or skips. Ruff lint and formatting passed for 62 source files. Pyright reported zero diagnostics. Git whitespace checks passed.
+- All 45 frozen hashes and the separate [prompt](benchmark_fixtures/ai_extraction_prompt.txt) hash matched. All 182 original files were unchanged during implementation and validation. The third review preserved all 225 files in its entry snapshot.
+- All seven deterministic Stage 5 tables and all 15 mock replay tables reproduced byte for byte. The rule benchmark reproduced 1,230/1,230 baseline field matches, 200/300 valid challenge field matches, 40/60 target matches, 40/60 exact valid cases and 10/10 correct invalid dispositions.
+
+### Limits and next checkpoint
+
+Worker isolation was verified on macOS ARM64. Provider identifiers alone cannot establish a model revision. Replay cannot recover discarded HTTP framing or envelope fields. A receipt detects drift only while its hashes remain trustworthy. Replacing both the log and its receipt can defeat that check.
+
+The 60 valid cases are paired variants of 20 examples. Of 300 field slots, 240 are marked Not reported. Evidence checks establish substring traceability only. Any future model-selection pilot must use separate examples. Live work requires explicit owner approval of the deployment and budget. See the [Stage 6 specification](docs/stage_6_specification.md) and [setup and authorization guide](docs/stage_6_setup.md).
