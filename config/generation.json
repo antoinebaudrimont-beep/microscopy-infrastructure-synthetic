@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "dataset_label": "Synthetic microscopy inventories; no real facility representation",
+  "seed": 20261216,
+  "test_seed": 20261217,
+  "facility_count": 8,
+  "instrument_count": 216,
+  "reporting_statuses": [
+    "Reported",
+    "Explicitly no",
+    "Not reported",
+    "Not applicable"
+  ],
+  "facilities": [
+    {
+      "facility_id": "S01",
+      "name": "Aurora Imaging Centre",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "instrument_count": 32,
+      "focus": "General fluorescence microscopy",
+      "html_layout": "tables",
+      "primary_technology_weights": {
+        "Widefield": 10,
+        "Confocal": 8,
+        "Super-resolution": 2,
+        "Electron microscopy": 0,
+        "Spinning disk": 4,
+        "Light sheet": 1,
+        "Multiphoton": 1,
+        "Slide scanning": 2,
+        "Macroscopy": 1,
+        "Spatial imaging": 0,
+        "Stereomicroscopy": 1
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.85,
+        "wavelengths": 0.75,
+        "camera": 0.9,
+        "other_detector": 0.65,
+        "objectives": 0
+      },
+      "extra_cross_listings": 2,
+      "extra_duplicate_listings": 1,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S02",
+      "name": "Meridian Bioimaging Institute",
+      "city": "Lyon",
+      "country": "France",
+      "instrument_count": 24,
+      "focus": "Super-resolution",
+      "html_layout": "cards_detail_pages",
+      "primary_technology_weights": {
+        "Widefield": 3,
+        "Confocal": 5,
+        "Super-resolution": 10,
+        "Electron microscopy": 0,
+        "Spinning disk": 4,
+        "Light sheet": 0,
+        "Multiphoton": 0,
+        "Slide scanning": 0,
+        "Macroscopy": 0,
+        "Spatial imaging": 1,
+        "Stereomicroscopy": 0
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.95,
+        "wavelengths": 0.9,
+        "camera": 0.85,
+        "other_detector": 0.9,
+        "objectives": 0.85
+      },
+      "extra_cross_listings": 3,
+      "extra_duplicate_listings": 1,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S03",
+      "name": "Helix Microscopy Centre",
+      "city": "Munich",
+      "country": "Germany",
+      "instrument_count": 41,
+      "focus": "Advanced multimodal imaging",
+      "html_layout": "technology_categories",
+      "primary_technology_weights": {
+        "Widefield": 6,
+        "Confocal": 10,
+        "Super-resolution": 7,
+        "Electron microscopy": 2,
+        "Spinning disk": 5,
+        "Light sheet": 4,
+        "Multiphoton": 4,
+        "Slide scanning": 1,
+        "Macroscopy": 1,
+        "Spatial imaging": 1,
+        "Stereomicroscopy": 1
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.95,
+        "wavelengths": 0.9,
+        "camera": 0.9,
+        "other_detector": 0.85,
+        "objectives": 0.9
+      },
+      "extra_cross_listings": 6,
+      "extra_duplicate_listings": 1,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S04",
+      "name": "Nova Imaging Laboratory",
+      "city": "Milan",
+      "country": "Italy",
+      "instrument_count": 19,
+      "focus": "Live-cell imaging",
+      "html_layout": "free_text",
+      "primary_technology_weights": {
+        "Widefield": 10,
+        "Confocal": 4,
+        "Super-resolution": 2,
+        "Electron microscopy": 0,
+        "Spinning disk": 9,
+        "Light sheet": 2,
+        "Multiphoton": 0,
+        "Slide scanning": 0,
+        "Macroscopy": 0,
+        "Spatial imaging": 0,
+        "Stereomicroscopy": 0
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.8,
+        "wavelengths": 0.65,
+        "camera": 0.85,
+        "other_detector": 0.45,
+        "objectives": 0.65
+      },
+      "extra_cross_listings": 1,
+      "extra_duplicate_listings": 1,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S05",
+      "name": "Atlas Research Imaging Centre",
+      "city": "Prague",
+      "country": "Czechia",
+      "instrument_count": 28,
+      "focus": "Confocal and multiphoton",
+      "html_layout": "definition_lists_nested_tables",
+      "primary_technology_weights": {
+        "Widefield": 3,
+        "Confocal": 10,
+        "Super-resolution": 3,
+        "Electron microscopy": 0,
+        "Spinning disk": 2,
+        "Light sheet": 3,
+        "Multiphoton": 9,
+        "Slide scanning": 0,
+        "Macroscopy": 0,
+        "Spatial imaging": 0,
+        "Stereomicroscopy": 1
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.9,
+        "wavelengths": 0.8,
+        "camera": 0.55,
+        "other_detector": 0.9,
+        "objectives": 0.8
+      },
+      "extra_cross_listings": 4,
+      "extra_duplicate_listings": 1,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S06",
+      "name": "Horizon Microscopy Institute",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "instrument_count": 15,
+      "focus": "Electron microscopy",
+      "html_layout": "instrument_pages",
+      "primary_technology_weights": {
+        "Widefield": 0,
+        "Confocal": 0,
+        "Super-resolution": 0,
+        "Electron microscopy": 1,
+        "Spinning disk": 0,
+        "Light sheet": 0,
+        "Multiphoton": 0,
+        "Slide scanning": 0,
+        "Macroscopy": 0,
+        "Spatial imaging": 0,
+        "Stereomicroscopy": 0
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.3,
+        "wavelengths": 0.25,
+        "camera": 0.5,
+        "other_detector": 0.5,
+        "objectives": 0.3
+      },
+      "extra_cross_listings": 0,
+      "extra_duplicate_listings": 1,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S07",
+      "name": "Prism Imaging Laboratory",
+      "city": "Dublin",
+      "country": "Ireland",
+      "instrument_count": 22,
+      "focus": "High-throughput imaging",
+      "html_layout": "paginated_catalogue",
+      "primary_technology_weights": {
+        "Widefield": 8,
+        "Confocal": 4,
+        "Super-resolution": 1,
+        "Electron microscopy": 0,
+        "Spinning disk": 3,
+        "Light sheet": 0,
+        "Multiphoton": 0,
+        "Slide scanning": 10,
+        "Macroscopy": 0,
+        "Spatial imaging": 3,
+        "Stereomicroscopy": 0
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.6,
+        "wavelengths": 0.45,
+        "camera": 0.7,
+        "other_detector": 0.4,
+        "objectives": 0.45
+      },
+      "extra_cross_listings": 1,
+      "extra_duplicate_listings": 2,
+      "minimum_distinct_same_model_pairs": 1
+    },
+    {
+      "facility_id": "S08",
+      "name": "Spectrum Research Centre",
+      "city": "Warsaw",
+      "country": "Poland",
+      "instrument_count": 35,
+      "focus": "Mixed technologies",
+      "html_layout": "mixed_html",
+      "primary_technology_weights": {
+        "Widefield": 7,
+        "Confocal": 7,
+        "Super-resolution": 5,
+        "Electron microscopy": 3,
+        "Spinning disk": 4,
+        "Light sheet": 3,
+        "Multiphoton": 2,
+        "Slide scanning": 3,
+        "Macroscopy": 2,
+        "Spatial imaging": 2,
+        "Stereomicroscopy": 2
+      },
+      "reporting_probability_if_applicable": {
+        "illumination": 0.7,
+        "wavelengths": 0.55,
+        "camera": 0.6,
+        "other_detector": 0.5,
+        "objectives": 0.55
+      },
+      "extra_cross_listings": 3,
+      "extra_duplicate_listings": 2,
+      "minimum_distinct_same_model_pairs": 1
+    }
+  ]
+}

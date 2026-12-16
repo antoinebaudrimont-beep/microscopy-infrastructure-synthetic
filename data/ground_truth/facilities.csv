@@ -1,0 +1,9 @@
+facility_id,name,city,country,focus,html_layout
+S01,Aurora Imaging Centre,Copenhagen,Denmark,General fluorescence microscopy,tables
+S02,Meridian Bioimaging Institute,Lyon,France,Super-resolution,cards_detail_pages
+S03,Helix Microscopy Centre,Munich,Germany,Advanced multimodal imaging,technology_categories
+S04,Nova Imaging Laboratory,Milan,Italy,Live-cell imaging,free_text
+S05,Atlas Research Imaging Centre,Prague,Czechia,Confocal and multiphoton,definition_lists_nested_tables
+S06,Horizon Microscopy Institute,Lisbon,Portugal,Electron microscopy,instrument_pages
+S07,Prism Imaging Laboratory,Dublin,Ireland,High-throughput imaging,paginated_catalogue
+S08,Spectrum Research Centre,Warsaw,Poland,Mixed technologies,mixed_html

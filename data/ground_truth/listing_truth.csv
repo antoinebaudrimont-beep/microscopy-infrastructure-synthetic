@@ -1,0 +1,247 @@
+listing_id,equipment_id,facility_id,listing_kind,visible_instrument_label,display_name,technology_category
+L0001,E0001,S01,primary,Station 10,Olympus IXplore SpinSR (Station 10),Spinning disk
+L0002,E0002,S01,primary,Station 29,Zeiss LSM 900 (Station 29),Confocal
+L0003,E0003,S01,primary,Station 07,Zeiss LSM 880 (Station 07),Confocal
+L0004,E0004,S01,primary,Station 11,Olympus IXplore SpinSR (Station 11),Spinning disk
+L0005,E0005,S01,primary,Station 12,Zeiss LSM 900 (Station 12),Confocal
+L0006,E0006,S01,primary,Station 14,Olympus IX83 (Station 14),Widefield
+L0007,E0007,S01,primary,Station 06,Zeiss Stereo Lumar.V12 (Station 06),Stereomicroscopy
+L0008,E0008,S01,primary,Station 01,Zeiss LSM 900 (Station 01),Confocal
+L0009,E0008,S01,duplicate,Station 01,Station 01 - LSM 900 by Zeiss,Confocal
+L0010,E0009,S01,primary,Station 20,Zeiss LSM 900 (Station 20),Confocal
+L0011,E0010,S01,primary,Station 32,Olympus IX83 (Station 32),Widefield
+L0012,E0011,S01,primary,Station 26,Miltenyi Biotec Ultramicroscope Blaze (Station 26),Light sheet
+L0013,E0012,S01,primary,Station 25,Olympus IXplore SpinSR (Station 25),Spinning disk
+L0014,E0012,S01,cross_listing,Station 25,Olympus IXplore SpinSR (Station 25),Super-resolution
+L0015,E0013,S01,primary,Station 02,Olympus IX83 (Station 02),Widefield
+L0016,E0014,S01,primary,Station 21,Zeiss Axio Imager M2 (Station 21),Widefield
+L0017,E0015,S01,primary,Station 09,Olympus MVX10 (Station 09),Macroscopy
+L0018,E0016,S01,primary,Station 04,Zeiss Axio Imager M2 (Station 04),Widefield
+L0019,E0017,S01,primary,Station 31,Olympus IX83 (Station 31),Widefield
+L0020,E0018,S01,primary,Station 19,Olympus IX83 (Station 19),Widefield
+L0021,E0019,S01,primary,Station 23,Olympus IXplore SpinSR (Station 23),Spinning disk
+L0022,E0020,S01,primary,Station 05,Olympus IXplore SpinSR (Station 05),Spinning disk
+L0023,E0021,S01,primary,Station 08,Zeiss Axio Imager M2 (Station 08),Widefield
+L0024,E0022,S01,primary,Station 13,Olympus IXplore SpinSR (Station 13),Spinning disk
+L0025,E0022,S01,cross_listing,Station 13,Olympus IXplore SpinSR (Station 13),Confocal
+L0026,E0023,S01,primary,Station 15,Leica STED 3X FALCON (Station 15),Super-resolution
+L0027,E0024,S01,primary,Station 28,Zeiss LSM 880 (Station 28),Confocal
+L0028,E0025,S01,primary,Station 27,Zeiss LSM 900 (Station 27),Confocal
+L0029,E0026,S01,primary,Station 24,Evident Slideview VS200 (Station 24),Slide scanning
+L0030,E0027,S01,primary,Station 18,Leica STED 3X FALCON (Station 18),Super-resolution
+L0031,E0028,S01,primary,Station 16,Olympus IX83 (Station 16),Widefield
+L0032,E0029,S01,primary,Station 03,Olympus IX83 (Station 03),Widefield
+L0033,E0030,S01,primary,Station 22,Zeiss Axio Imager M2 (Station 22),Widefield
+L0034,E0031,S01,primary,Station 17,Zeiss Axio Imager M2 (Station 17),Widefield
+L0035,E0032,S01,primary,Station 30,Zeiss Stereo Lumar.V12 (Station 30),Stereomicroscopy
+L0036,E0033,S02,primary,Station 11,Zeiss LSM 900 (Station 11),Confocal
+L0037,E0034,S02,primary,Station 06,Leica STED 3X FALCON (Station 06),Super-resolution
+L0038,E0035,S02,primary,Station 17,Leica STED 3X FALCON (Station 17),Super-resolution
+L0039,E0036,S02,primary,Station 15,Zeiss Axio Imager M2 (Station 15),Widefield
+L0040,E0037,S02,primary,Station 09,Olympus IXplore SpinSR (Station 09),Spinning disk
+L0041,E0038,S02,primary,Station 21,Zeiss LSM 900 (Station 21),Confocal
+L0042,E0039,S02,primary,Station 08,Zeiss LSM 900 (Station 08),Confocal
+L0043,E0040,S02,primary,Station 12,Olympus IXplore SpinSR (Station 12),Spinning disk
+L0044,E0041,S02,primary,Station 07,Zeiss LSM 900 (Station 07),Confocal
+L0045,E0042,S02,primary,Station 02,Leica STED 3X FALCON (Station 02),Super-resolution
+L0046,E0043,S02,primary,Station 01,Zeiss LSM 900 (Station 01),Confocal
+L0047,E0044,S02,primary,Station 19,Zeiss Axio Imager M2 (Station 19),Widefield
+L0048,E0045,S02,primary,Station 18,Akoya Biosciences Vectra Polaris (Station 18),Spatial imaging
+L0049,E0046,S02,primary,Station 03,Leica STED 3X FALCON (Station 03),Super-resolution
+L0050,E0046,S02,cross_listing,Station 03,Leica STED 3X FALCON (Station 03),Confocal
+L0051,E0047,S02,primary,Station 20,Zeiss Axio Imager M2 (Station 20),Widefield
+L0052,E0047,S02,duplicate,Station 20,Station 20 - Axio Imager M2 by Zeiss,Widefield
+L0053,E0048,S02,primary,Station 05,Leica STED 3X FALCON (Station 05),Super-resolution
+L0054,E0049,S02,primary,Station 24,Olympus IXplore SpinSR (Station 24),Spinning disk
+L0055,E0049,S02,cross_listing,Station 24,Olympus IXplore SpinSR (Station 24),Super-resolution
+L0056,E0050,S02,primary,Station 10,Zeiss LSM 880 (Station 10),Confocal
+L0057,E0051,S02,primary,Station 13,Olympus IXplore SpinSR (Station 13),Spinning disk
+L0058,E0052,S02,primary,Station 16,Olympus IX83 (Station 16),Widefield
+L0059,E0053,S02,primary,Station 23,Olympus IXplore SpinSR (Station 23),Spinning disk
+L0060,E0054,S02,primary,Station 14,Leica STED 3X FALCON (Station 14),Super-resolution
+L0061,E0055,S02,primary,Station 04,Akoya Biosciences Vectra Polaris (Station 04),Spatial imaging
+L0062,E0056,S02,primary,Station 22,Leica STED 3X FALCON (Station 22),Super-resolution
+L0063,E0056,S02,cross_listing,Station 22,Leica STED 3X FALCON (Station 22),Confocal
+L0064,E0057,S03,primary,Station 22,Evident Slideview VS200 (Station 22),Slide scanning
+L0065,E0058,S03,primary,Station 14,Zeiss LSM 880 (Station 14),Confocal
+L0066,E0059,S03,primary,Station 09,Leica STED 3X FALCON (Station 09),Super-resolution
+L0067,E0060,S03,primary,Station 26,Akoya Biosciences Vectra Polaris (Station 26),Spatial imaging
+L0068,E0060,S03,cross_listing,Station 26,Akoya Biosciences Vectra Polaris (Station 26),Slide scanning
+L0069,E0061,S03,primary,Station 17,Zeiss LSM 900 (Station 17),Confocal
+L0070,E0062,S03,primary,Station 37,Olympus IXplore SpinSR (Station 37),Spinning disk
+L0071,E0063,S03,primary,Station 15,Zeiss Axio Imager M2 (Station 15),Widefield
+L0072,E0064,S03,primary,Station 19,Akoya Biosciences Vectra Polaris (Station 19),Spatial imaging
+L0073,E0065,S03,primary,Station 28,Leica STED 3X FALCON (Station 28),Super-resolution
+L0074,E0065,S03,cross_listing,Station 28,Leica STED 3X FALCON (Station 28),Confocal
+L0075,E0066,S03,primary,Station 01,FEI Tecnai 20 (Station 01),Electron microscopy
+L0076,E0067,S03,primary,Station 13,Olympus IXplore SpinSR (Station 13),Spinning disk
+L0077,E0067,S03,cross_listing,Station 13,Olympus IXplore SpinSR (Station 13),Super-resolution
+L0078,E0068,S03,primary,Station 11,Zeiss LSM 880 (Station 11),Confocal
+L0079,E0069,S03,primary,Station 25,Zeiss GeminiSEM300 (Station 25),Electron microscopy
+L0080,E0070,S03,primary,Station 32,Olympus IX83 (Station 32),Widefield
+L0081,E0071,S03,primary,Station 33,Zeiss LSM 900 (Station 33),Confocal
+L0082,E0072,S03,primary,Station 08,Evident Slideview VS200 (Station 08),Slide scanning
+L0083,E0073,S03,primary,Station 02,Leica STED 3X FALCON (Station 02),Super-resolution
+L0084,E0073,S03,cross_listing,Station 02,Leica STED 3X FALCON (Station 02),Confocal
+L0085,E0074,S03,primary,Station 03,Miltenyi Biotec Ultramicroscope Blaze (Station 03),Light sheet
+L0086,E0075,S03,primary,Station 35,Evident Slideview VS200 (Station 35),Slide scanning
+L0087,E0076,S03,primary,Station 16,Leica STED 3X FALCON (Station 16),Super-resolution
+L0088,E0077,S03,primary,Station 07,Zeiss LSM 900 (Station 07),Confocal
+L0089,E0078,S03,primary,Station 36,Zeiss Stereo Lumar.V12 (Station 36),Stereomicroscopy
+L0090,E0079,S03,primary,Station 29,Miltenyi Biotec Ultramicroscope Blaze (Station 29),Light sheet
+L0091,E0080,S03,primary,Station 39,Akoya Biosciences Vectra Polaris (Station 39),Spatial imaging
+L0092,E0080,S03,cross_listing,Station 39,Akoya Biosciences Vectra Polaris (Station 39),Slide scanning
+L0093,E0081,S03,primary,Station 12,Zeiss LSM 900 (Station 12),Confocal
+L0094,E0082,S03,primary,Station 06,Zeiss Axio Imager M2 (Station 06),Widefield
+L0095,E0083,S03,primary,Station 24,Zeiss LSM 880 (Station 24),Confocal
+L0096,E0084,S03,primary,Station 10,Miltenyi Biotec Ultramicroscope Blaze (Station 10),Light sheet
+L0097,E0085,S03,primary,Station 27,Zeiss LSM 900 (Station 27),Confocal
+L0098,E0086,S03,primary,Station 38,Olympus IXplore SpinSR (Station 38),Spinning disk
+L0099,E0087,S03,primary,Station 05,Olympus IXplore SpinSR (Station 05),Spinning disk
+L0100,E0088,S03,primary,Station 18,Leica STED 3X FALCON (Station 18),Super-resolution
+L0101,E0089,S03,primary,Station 20,Zeiss LSM 880 (Station 20),Confocal
+L0102,E0090,S03,primary,Station 23,Leica STED 3X FALCON (Station 23),Super-resolution
+L0103,E0091,S03,primary,Station 21,Olympus IXplore SpinSR (Station 21),Spinning disk
+L0104,E0092,S03,primary,Station 41,Leica STED 3X FALCON (Station 41),Super-resolution
+L0105,E0092,S03,cross_listing,Station 41,Leica STED 3X FALCON (Station 41),Confocal
+L0106,E0093,S03,primary,Station 34,Olympus IXplore SpinSR (Station 34),Spinning disk
+L0107,E0094,S03,primary,Station 30,FEI Tecnai 12 (Station 30),Electron microscopy
+L0108,E0095,S03,primary,Station 31,Olympus IXplore SpinSR (Station 31),Spinning disk
+L0109,E0095,S03,duplicate,Station 31,Station 31 - IXplore SpinSR by Olympus,Spinning disk
+L0110,E0096,S03,primary,Station 40,Miltenyi Biotec Ultramicroscope Blaze (Station 40),Light sheet
+L0111,E0097,S03,primary,Station 04,Olympus IXplore SpinSR (Station 04),Spinning disk
+L0112,E0098,S04,primary,Station 04,Olympus IX83 (Station 04),Widefield
+L0113,E0099,S04,primary,Station 14,Olympus IXplore SpinSR (Station 14),Spinning disk
+L0114,E0100,S04,primary,Station 05,Olympus IXplore SpinSR (Station 05),Spinning disk
+L0115,E0101,S04,primary,Station 15,Leica STED 3X FALCON (Station 15),Super-resolution
+L0116,E0102,S04,primary,Station 19,Leica STED 3X FALCON (Station 19),Super-resolution
+L0117,E0103,S04,primary,Station 16,Leica STED 3X FALCON (Station 16),Super-resolution
+L0118,E0104,S04,primary,Station 13,Zeiss Axio Imager M2 (Station 13),Widefield
+L0119,E0104,S04,duplicate,Station 13,Station 13 - Axio Imager M2 by Zeiss,Widefield
+L0120,E0105,S04,primary,Station 07,Olympus IXplore SpinSR (Station 07),Spinning disk
+L0121,E0106,S04,primary,Station 09,Olympus IX83 (Station 09),Widefield
+L0122,E0107,S04,primary,Station 10,Olympus IXplore SpinSR (Station 10),Spinning disk
+L0123,E0108,S04,primary,Station 17,Olympus IXplore SpinSR (Station 17),Spinning disk
+L0124,E0109,S04,primary,Station 12,Olympus IXplore SpinSR (Station 12),Spinning disk
+L0125,E0110,S04,primary,Station 08,Olympus IXplore SpinSR (Station 08),Spinning disk
+L0126,E0111,S04,primary,Station 03,Leica STED 3X FALCON (Station 03),Super-resolution
+L0127,E0112,S04,primary,Station 01,Olympus IX83 (Station 01),Widefield
+L0128,E0113,S04,primary,Station 11,Olympus IXplore SpinSR (Station 11),Spinning disk
+L0129,E0114,S04,primary,Station 06,Olympus IXplore SpinSR (Station 06),Spinning disk
+L0130,E0114,S04,cross_listing,Station 06,Olympus IXplore SpinSR (Station 06),Confocal
+L0131,E0115,S04,primary,Station 02,Miltenyi Biotec Ultramicroscope Blaze (Station 02),Light sheet
+L0132,E0116,S04,primary,Station 18,Olympus IX83 (Station 18),Widefield
+L0133,E0117,S05,primary,Station 06,Femtonics FEMTO3D-RC (Station 06),Multiphoton
+L0134,E0118,S05,primary,Station 26,Zeiss LSM 900 (Station 26),Confocal
+L0135,E0119,S05,primary,Station 07,Zeiss LSM 900 (Station 07),Confocal
+L0136,E0120,S05,primary,Station 18,Zeiss LSM 880 (Station 18),Confocal
+L0137,E0121,S05,primary,Station 21,Femtonics FEMTO3D-RC (Station 21),Multiphoton
+L0138,E0122,S05,primary,Station 16,Femtonics FEMTO3D-RC (Station 16),Multiphoton
+L0139,E0123,S05,primary,Station 25,Zeiss LSM 880 (Station 25),Confocal
+L0140,E0124,S05,primary,Station 24,Zeiss Axio Imager M2 (Station 24),Widefield
+L0141,E0125,S05,primary,Station 28,Femtonics FEMTO3D-RC (Station 28),Multiphoton
+L0142,E0126,S05,primary,Station 04,Leica STED 3X FALCON (Station 04),Super-resolution
+L0143,E0127,S05,primary,Station 10,Zeiss LSM 900 (Station 10),Confocal
+L0144,E0128,S05,primary,Station 11,Femtonics FEMTO3D-RC (Station 11),Multiphoton
+L0145,E0129,S05,primary,Station 15,Zeiss Axio Imager M2 (Station 15),Widefield
+L0146,E0130,S05,primary,Station 20,Olympus IX83 (Station 20),Widefield
+L0147,E0131,S05,primary,Station 01,Zeiss LSM 900 (Station 01),Confocal
+L0148,E0132,S05,primary,Station 23,Leica STED 3X FALCON (Station 23),Super-resolution
+L0149,E0132,S05,cross_listing,Station 23,Leica STED 3X FALCON (Station 23),Confocal
+L0150,E0133,S05,primary,Station 13,Leica STED 3X FALCON (Station 13),Super-resolution
+L0151,E0133,S05,cross_listing,Station 13,Leica STED 3X FALCON (Station 13),Confocal
+L0152,E0134,S05,primary,Station 03,Zeiss Stereo Lumar.V12 (Station 03),Stereomicroscopy
+L0153,E0135,S05,primary,Station 09,Miltenyi Biotec Ultramicroscope Blaze (Station 09),Light sheet
+L0154,E0136,S05,primary,Station 14,Femtonics FEMTO3D-RC (Station 14),Multiphoton
+L0155,E0137,S05,primary,Station 27,Femtonics FEMTO3D-RC (Station 27),Multiphoton
+L0156,E0138,S05,primary,Station 19,Leica STED 3X FALCON (Station 19),Super-resolution
+L0157,E0138,S05,cross_listing,Station 19,Leica STED 3X FALCON (Station 19),Confocal
+L0158,E0139,S05,primary,Station 12,Olympus IXplore SpinSR (Station 12),Spinning disk
+L0159,E0139,S05,cross_listing,Station 12,Olympus IXplore SpinSR (Station 12),Super-resolution
+L0160,E0140,S05,primary,Station 02,Femtonics FEMTO3D-RC (Station 02),Multiphoton
+L0161,E0141,S05,primary,Station 08,Zeiss LSM 880 (Station 08),Confocal
+L0162,E0141,S05,duplicate,Station 08,Station 08 - LSM 880 by Zeiss,Confocal
+L0163,E0142,S05,primary,Station 17,Femtonics FEMTO3D-RC (Station 17),Multiphoton
+L0164,E0143,S05,primary,Station 05,Zeiss LSM 880 (Station 05),Confocal
+L0165,E0144,S05,primary,Station 22,Miltenyi Biotec Ultramicroscope Blaze (Station 22),Light sheet
+L0166,E0145,S06,primary,Station 03,Zeiss GeminiSEM300 (Station 03),Electron microscopy
+L0167,E0146,S06,primary,Station 13,FEI Tecnai 12 (Station 13),Electron microscopy
+L0168,E0147,S06,primary,Station 08,Zeiss GeminiSEM300 (Station 08),Electron microscopy
+L0169,E0148,S06,primary,Station 07,FEI QUANTA 200 (Station 07),Electron microscopy
+L0170,E0149,S06,primary,Station 12,FEI Tecnai 20 (Station 12),Electron microscopy
+L0171,E0150,S06,primary,Station 11,FEI Tecnai 20 (Station 11),Electron microscopy
+L0172,E0151,S06,primary,Station 09,FEI QUANTA 200 (Station 09),Electron microscopy
+L0173,E0152,S06,primary,Station 06,FEI QUANTA 200 (Station 06),Electron microscopy
+L0174,E0152,S06,duplicate,Station 06,Station 06 - QUANTA 200 by FEI,Electron microscopy
+L0175,E0153,S06,primary,Station 02,FEI Tecnai 12 (Station 02),Electron microscopy
+L0176,E0154,S06,primary,Station 01,FEI QUANTA 200 (Station 01),Electron microscopy
+L0177,E0155,S06,primary,Station 10,Zeiss GeminiSEM300 (Station 10),Electron microscopy
+L0178,E0156,S06,primary,Station 05,FEI Tecnai 20 (Station 05),Electron microscopy
+L0179,E0157,S06,primary,Station 14,FEI Tecnai 12 (Station 14),Electron microscopy
+L0180,E0158,S06,primary,Station 15,FEI QUANTA 200 (Station 15),Electron microscopy
+L0181,E0159,S06,primary,Station 04,FEI QUANTA 200 (Station 04),Electron microscopy
+L0182,E0160,S07,primary,Station 15,Zeiss Axio Imager M2 (Station 15),Widefield
+L0183,E0161,S07,primary,Station 13,Zeiss Axio Imager M2 (Station 13),Widefield
+L0184,E0162,S07,primary,Station 01,Evident Slideview VS200 (Station 01),Slide scanning
+L0185,E0163,S07,primary,Station 21,Evident Slideview VS200 (Station 21),Slide scanning
+L0186,E0164,S07,primary,Station 05,Evident Slideview VS200 (Station 05),Slide scanning
+L0187,E0165,S07,primary,Station 14,Evident Slideview VS200 (Station 14),Slide scanning
+L0188,E0166,S07,primary,Station 16,Akoya Biosciences Vectra Polaris (Station 16),Spatial imaging
+L0189,E0166,S07,cross_listing,Station 16,Akoya Biosciences Vectra Polaris (Station 16),Slide scanning
+L0190,E0167,S07,primary,Station 03,Zeiss LSM 900 (Station 03),Confocal
+L0191,E0168,S07,primary,Station 12,Evident Slideview VS200 (Station 12),Slide scanning
+L0192,E0169,S07,primary,Station 18,Zeiss LSM 900 (Station 18),Confocal
+L0193,E0170,S07,primary,Station 09,Olympus IX83 (Station 09),Widefield
+L0194,E0171,S07,primary,Station 22,Zeiss Axio Imager M2 (Station 22),Widefield
+L0195,E0172,S07,primary,Station 06,Akoya Biosciences Vectra Polaris (Station 06),Spatial imaging
+L0196,E0172,S07,duplicate,Station 06,Station 06 - Vectra Polaris by Akoya Biosciences,Spatial imaging
+L0197,E0173,S07,primary,Station 04,Olympus IXplore SpinSR (Station 04),Spinning disk
+L0198,E0174,S07,primary,Station 08,Olympus IX83 (Station 08),Widefield
+L0199,E0175,S07,primary,Station 11,Evident Slideview VS200 (Station 11),Slide scanning
+L0200,E0176,S07,primary,Station 19,Evident Slideview VS200 (Station 19),Slide scanning
+L0201,E0177,S07,primary,Station 02,Olympus IXplore SpinSR (Station 02),Spinning disk
+L0202,E0178,S07,primary,Station 10,Zeiss Axio Imager M2 (Station 10),Widefield
+L0203,E0179,S07,primary,Station 07,Evident Slideview VS200 (Station 07),Slide scanning
+L0204,E0179,S07,duplicate,Station 07,Station 07 - Slideview VS200 by Evident,Slide scanning
+L0205,E0180,S07,primary,Station 20,Akoya Biosciences Vectra Polaris (Station 20),Spatial imaging
+L0206,E0181,S07,primary,Station 17,Zeiss Axio Imager M2 (Station 17),Widefield
+L0207,E0182,S08,primary,Station 06,Femtonics FEMTO3D-RC (Station 06),Multiphoton
+L0208,E0183,S08,primary,Station 10,Olympus IX83 (Station 10),Widefield
+L0209,E0184,S08,primary,Station 12,Leica STED 3X FALCON (Station 12),Super-resolution
+L0210,E0185,S08,primary,Station 07,Femtonics FEMTO3D-RC (Station 07),Multiphoton
+L0211,E0186,S08,primary,Station 13,Leica STED 3X FALCON (Station 13),Super-resolution
+L0212,E0186,S08,cross_listing,Station 13,Leica STED 3X FALCON (Station 13),Confocal
+L0213,E0187,S08,primary,Station 26,Femtonics FEMTO3D-RC (Station 26),Multiphoton
+L0214,E0188,S08,primary,Station 01,Zeiss Axio Imager M2 (Station 01),Widefield
+L0215,E0189,S08,primary,Station 27,Leica STED 3X FALCON (Station 27),Super-resolution
+L0216,E0190,S08,primary,Station 19,Akoya Biosciences Vectra Polaris (Station 19),Spatial imaging
+L0217,E0191,S08,primary,Station 35,Olympus MVX10 (Station 35),Macroscopy
+L0218,E0191,S08,duplicate,Station 35,Station 35 - MVX10 by Olympus,Macroscopy
+L0219,E0192,S08,primary,Station 33,Femtonics FEMTO3D-RC (Station 33),Multiphoton
+L0220,E0193,S08,primary,Station 14,Leica STED 3X FALCON (Station 14),Super-resolution
+L0221,E0194,S08,primary,Station 08,Zeiss Axio Imager M2 (Station 08),Widefield
+L0222,E0195,S08,primary,Station 04,Leica STED 3X FALCON (Station 04),Super-resolution
+L0223,E0196,S08,primary,Station 02,Zeiss Stereo Lumar.V12 (Station 02),Stereomicroscopy
+L0224,E0197,S08,primary,Station 05,Evident Slideview VS200 (Station 05),Slide scanning
+L0225,E0198,S08,primary,Station 16,Zeiss Axio Imager M2 (Station 16),Widefield
+L0226,E0199,S08,primary,Station 30,Olympus IX83 (Station 30),Widefield
+L0227,E0200,S08,primary,Station 17,Leica STED 3X FALCON (Station 17),Super-resolution
+L0228,E0201,S08,primary,Station 09,Zeiss GeminiSEM300 (Station 09),Electron microscopy
+L0229,E0201,S08,duplicate,Station 09,Station 09 - GeminiSEM300 by Zeiss,Electron microscopy
+L0230,E0202,S08,primary,Station 28,Leica STED 3X FALCON (Station 28),Super-resolution
+L0231,E0202,S08,cross_listing,Station 28,Leica STED 3X FALCON (Station 28),Confocal
+L0232,E0203,S08,primary,Station 31,FEI Tecnai 12 (Station 31),Electron microscopy
+L0233,E0204,S08,primary,Station 21,Leica STED 3X FALCON (Station 21),Super-resolution
+L0234,E0204,S08,cross_listing,Station 21,Leica STED 3X FALCON (Station 21),Confocal
+L0235,E0205,S08,primary,Station 11,Olympus IX83 (Station 11),Widefield
+L0236,E0206,S08,primary,Station 15,Olympus IXplore SpinSR (Station 15),Spinning disk
+L0237,E0207,S08,primary,Station 03,Zeiss GeminiSEM300 (Station 03),Electron microscopy
+L0238,E0208,S08,primary,Station 18,Akoya Biosciences Vectra Polaris (Station 18),Spatial imaging
+L0239,E0209,S08,primary,Station 25,Femtonics FEMTO3D-RC (Station 25),Multiphoton
+L0240,E0210,S08,primary,Station 22,Olympus IXplore SpinSR (Station 22),Spinning disk
+L0241,E0211,S08,primary,Station 20,Zeiss LSM 900 (Station 20),Confocal
+L0242,E0212,S08,primary,Station 34,Zeiss LSM 880 (Station 34),Confocal
+L0243,E0213,S08,primary,Station 29,Olympus IXplore SpinSR (Station 29),Spinning disk
+L0244,E0214,S08,primary,Station 24,Olympus IXplore SpinSR (Station 24),Spinning disk
+L0245,E0215,S08,primary,Station 32,Leica STED 3X FALCON (Station 32),Super-resolution
+L0246,E0216,S08,primary,Station 23,Olympus MVX10 (Station 23),Macroscopy

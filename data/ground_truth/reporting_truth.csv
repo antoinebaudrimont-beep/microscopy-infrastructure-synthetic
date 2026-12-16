@@ -1,0 +1,1231 @@
+listing_id,field,status,value_json
+L0001,illumination,Reported,"[""Fixed laser""]"
+L0001,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0001,camera,Reported,"[""sCMOS""]"
+L0001,other_detector,Not reported,
+L0001,objectives,Not reported,
+L0002,illumination,Reported,"[""Fixed laser""]"
+L0002,wavelengths,Not reported,
+L0002,camera,Explicitly no,
+L0002,other_detector,Not reported,
+L0002,objectives,Not reported,
+L0003,illumination,Not reported,
+L0003,wavelengths,Not reported,
+L0003,camera,Explicitly no,
+L0003,other_detector,Reported,"[""PMT""]"
+L0003,objectives,Not reported,
+L0004,illumination,Not reported,
+L0004,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0004,camera,Reported,"[""sCMOS""]"
+L0004,other_detector,Explicitly no,
+L0004,objectives,Not reported,
+L0005,illumination,Reported,"[""Fixed laser""]"
+L0005,wavelengths,Not reported,
+L0005,camera,Not reported,
+L0005,other_detector,Reported,"[""PMT""]"
+L0005,objectives,Not reported,
+L0006,illumination,Reported,"[""Multichannel LED""]"
+L0006,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0006,camera,Reported,"[""sCMOS""]"
+L0006,other_detector,Not reported,
+L0006,objectives,Not reported,
+L0007,illumination,Reported,"[""White LED""]"
+L0007,wavelengths,Not reported,
+L0007,camera,Reported,"[""CMOS""]"
+L0007,other_detector,Explicitly no,
+L0007,objectives,Not reported,
+L0008,illumination,Reported,"[""Fixed laser""]"
+L0008,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0008,camera,Explicitly no,
+L0008,other_detector,Not reported,
+L0008,objectives,Not reported,
+L0009,illumination,Not reported,
+L0009,wavelengths,Not reported,
+L0009,camera,Not reported,
+L0009,other_detector,Reported,"[""PMT""]"
+L0009,objectives,Not reported,
+L0010,illumination,Reported,"[""Fixed laser""]"
+L0010,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0010,camera,Explicitly no,
+L0010,other_detector,Reported,"[""PMT""]"
+L0010,objectives,Not reported,
+L0011,illumination,Reported,"[""Multichannel LED""]"
+L0011,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0011,camera,Reported,"[""sCMOS""]"
+L0011,other_detector,Not reported,
+L0011,objectives,Not reported,
+L0012,illumination,Reported,"[""Fixed laser""]"
+L0012,wavelengths,Not reported,
+L0012,camera,Reported,"[""sCMOS""]"
+L0012,other_detector,Explicitly no,
+L0012,objectives,Not reported,
+L0013,illumination,Not reported,
+L0013,wavelengths,Not reported,
+L0013,camera,Reported,"[""sCMOS""]"
+L0013,other_detector,Explicitly no,
+L0013,objectives,Not reported,
+L0014,illumination,Reported,"[""Fixed laser""]"
+L0014,wavelengths,Not reported,
+L0014,camera,Not reported,
+L0014,other_detector,Explicitly no,
+L0014,objectives,Not reported,
+L0015,illumination,Reported,"[""Multichannel LED""]"
+L0015,wavelengths,Not reported,
+L0015,camera,Reported,"[""sCMOS""]"
+L0015,other_detector,Not reported,
+L0015,objectives,Not reported,
+L0016,illumination,Reported,"[""Multichannel LED""]"
+L0016,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0016,camera,Reported,"[""sCMOS""]"
+L0016,other_detector,Explicitly no,
+L0016,objectives,Not reported,
+L0017,illumination,Reported,"[""Multichannel LED""]"
+L0017,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0017,camera,Reported,"[""sCMOS""]"
+L0017,other_detector,Explicitly no,
+L0017,objectives,Not reported,
+L0018,illumination,Reported,"[""Multichannel LED""]"
+L0018,wavelengths,Not reported,
+L0018,camera,Not reported,
+L0018,other_detector,Explicitly no,
+L0018,objectives,Not reported,
+L0019,illumination,Reported,"[""Multichannel LED""]"
+L0019,wavelengths,Not reported,
+L0019,camera,Reported,"[""sCMOS""]"
+L0019,other_detector,Explicitly no,
+L0019,objectives,Not reported,
+L0020,illumination,Reported,"[""Multichannel LED""]"
+L0020,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0020,camera,Reported,"[""sCMOS""]"
+L0020,other_detector,Explicitly no,
+L0020,objectives,Not reported,
+L0021,illumination,Reported,"[""Fixed laser""]"
+L0021,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0021,camera,Reported,"[""sCMOS""]"
+L0021,other_detector,Explicitly no,
+L0021,objectives,Not reported,
+L0022,illumination,Reported,"[""Fixed laser""]"
+L0022,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0022,camera,Reported,"[""sCMOS""]"
+L0022,other_detector,Explicitly no,
+L0022,objectives,Not reported,
+L0023,illumination,Not reported,
+L0023,wavelengths,Not reported,
+L0023,camera,Not reported,
+L0023,other_detector,Explicitly no,
+L0023,objectives,Not reported,
+L0024,illumination,Reported,"[""Fixed laser""]"
+L0024,wavelengths,Not reported,
+L0024,camera,Reported,"[""sCMOS""]"
+L0024,other_detector,Not reported,
+L0024,objectives,Not reported,
+L0025,illumination,Reported,"[""Fixed laser""]"
+L0025,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0025,camera,Reported,"[""sCMOS""]"
+L0025,other_detector,Explicitly no,
+L0025,objectives,Not reported,
+L0026,illumination,Not reported,
+L0026,wavelengths,Not reported,
+L0026,camera,Explicitly no,
+L0026,other_detector,Reported,"[""Hybrid detector""]"
+L0026,objectives,Not reported,
+L0027,illumination,Reported,"[""Fixed laser""]"
+L0027,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0027,camera,Explicitly no,
+L0027,other_detector,Reported,"[""PMT""]"
+L0027,objectives,Not reported,
+L0028,illumination,Reported,"[""Fixed laser""]"
+L0028,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0028,camera,Explicitly no,
+L0028,other_detector,Not reported,
+L0028,objectives,Not reported,
+L0029,illumination,Reported,"[""Multichannel LED""]"
+L0029,wavelengths,Not reported,
+L0029,camera,Reported,"[""sCMOS""]"
+L0029,other_detector,Explicitly no,
+L0029,objectives,Not reported,
+L0030,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0030,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0030,camera,Explicitly no,
+L0030,other_detector,Not reported,
+L0030,objectives,Not reported,
+L0031,illumination,Reported,"[""Multichannel LED""]"
+L0031,wavelengths,Not reported,
+L0031,camera,Reported,"[""sCMOS""]"
+L0031,other_detector,Explicitly no,
+L0031,objectives,Not reported,
+L0032,illumination,Not reported,
+L0032,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0032,camera,Reported,"[""sCMOS""]"
+L0032,other_detector,Explicitly no,
+L0032,objectives,Not reported,
+L0033,illumination,Reported,"[""Multichannel LED""]"
+L0033,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0033,camera,Reported,"[""sCMOS""]"
+L0033,other_detector,Explicitly no,
+L0033,objectives,Not reported,
+L0034,illumination,Reported,"[""Multichannel LED""]"
+L0034,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0034,camera,Reported,"[""sCMOS""]"
+L0034,other_detector,Explicitly no,
+L0034,objectives,Not reported,
+L0035,illumination,Reported,"[""White LED""]"
+L0035,wavelengths,Explicitly no,
+L0035,camera,Reported,"[""CMOS""]"
+L0035,other_detector,Explicitly no,
+L0035,objectives,Not reported,
+L0036,illumination,Reported,"[""Fixed laser""]"
+L0036,wavelengths,Not reported,
+L0036,camera,Explicitly no,
+L0036,other_detector,Reported,"[""PMT""]"
+L0036,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0037,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0037,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0037,camera,Explicitly no,
+L0037,other_detector,Reported,"[""Hybrid detector""]"
+L0037,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0038,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0038,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0038,camera,Explicitly no,
+L0038,other_detector,Reported,"[""Hybrid detector""]"
+L0038,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0039,illumination,Reported,"[""Multichannel LED""]"
+L0039,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0039,camera,Reported,"[""sCMOS""]"
+L0039,other_detector,Explicitly no,
+L0039,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0040,illumination,Reported,"[""Fixed laser""]"
+L0040,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0040,camera,Reported,"[""sCMOS""]"
+L0040,other_detector,Explicitly no,
+L0040,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0041,illumination,Reported,"[""Fixed laser""]"
+L0041,wavelengths,Not reported,
+L0041,camera,Explicitly no,
+L0041,other_detector,Reported,"[""PMT""]"
+L0041,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0042,illumination,Reported,"[""Fixed laser""]"
+L0042,wavelengths,Not reported,
+L0042,camera,Explicitly no,
+L0042,other_detector,Reported,"[""PMT""]"
+L0042,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0043,illumination,Reported,"[""Fixed laser""]"
+L0043,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0043,camera,Reported,"[""sCMOS""]"
+L0043,other_detector,Explicitly no,
+L0043,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0044,illumination,Reported,"[""Fixed laser""]"
+L0044,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0044,camera,Explicitly no,
+L0044,other_detector,Reported,"[""PMT""]"
+L0044,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0045,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0045,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0045,camera,Explicitly no,
+L0045,other_detector,Not reported,
+L0045,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0046,illumination,Reported,"[""Fixed laser""]"
+L0046,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0046,camera,Not reported,
+L0046,other_detector,Reported,"[""PMT""]"
+L0046,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0047,illumination,Not reported,
+L0047,wavelengths,Not reported,
+L0047,camera,Reported,"[""sCMOS""]"
+L0047,other_detector,Explicitly no,
+L0047,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0048,illumination,Reported,"[""Multichannel LED""]"
+L0048,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0048,camera,Reported,"[""sCMOS""]"
+L0048,other_detector,Explicitly no,
+L0048,objectives,Not reported,
+L0049,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0049,wavelengths,Not reported,
+L0049,camera,Explicitly no,
+L0049,other_detector,Reported,"[""Hybrid detector""]"
+L0049,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0050,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0050,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0050,camera,Explicitly no,
+L0050,other_detector,Reported,"[""Hybrid detector""]"
+L0050,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0051,illumination,Reported,"[""Multichannel LED""]"
+L0051,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0051,camera,Reported,"[""sCMOS""]"
+L0051,other_detector,Explicitly no,
+L0051,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0052,illumination,Reported,"[""Multichannel LED""]"
+L0052,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0052,camera,Reported,"[""sCMOS""]"
+L0052,other_detector,Explicitly no,
+L0052,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0053,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0053,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0053,camera,Explicitly no,
+L0053,other_detector,Reported,"[""Hybrid detector""]"
+L0053,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0054,illumination,Reported,"[""Fixed laser""]"
+L0054,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0054,camera,Reported,"[""sCMOS""]"
+L0054,other_detector,Explicitly no,
+L0054,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0055,illumination,Reported,"[""Fixed laser""]"
+L0055,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0055,camera,Not reported,
+L0055,other_detector,Explicitly no,
+L0055,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0056,illumination,Reported,"[""Fixed laser""]"
+L0056,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0056,camera,Explicitly no,
+L0056,other_detector,Not reported,
+L0056,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0057,illumination,Reported,"[""Fixed laser""]"
+L0057,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0057,camera,Not reported,
+L0057,other_detector,Explicitly no,
+L0057,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0058,illumination,Reported,"[""Multichannel LED""]"
+L0058,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0058,camera,Reported,"[""sCMOS""]"
+L0058,other_detector,Explicitly no,
+L0058,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0059,illumination,Reported,"[""Fixed laser""]"
+L0059,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0059,camera,Reported,"[""sCMOS""]"
+L0059,other_detector,Explicitly no,
+L0059,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0060,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0060,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0060,camera,Explicitly no,
+L0060,other_detector,Reported,"[""Hybrid detector""]"
+L0060,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0061,illumination,Reported,"[""Multichannel LED""]"
+L0061,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0061,camera,Reported,"[""sCMOS""]"
+L0061,other_detector,Explicitly no,
+L0061,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0062,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0062,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0062,camera,Explicitly no,
+L0062,other_detector,Reported,"[""Hybrid detector""]"
+L0062,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0063,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0063,wavelengths,Not reported,
+L0063,camera,Not reported,
+L0063,other_detector,Reported,"[""Hybrid detector""]"
+L0063,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0064,illumination,Reported,"[""Multichannel LED""]"
+L0064,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0064,camera,Not reported,
+L0064,other_detector,Explicitly no,
+L0064,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0065,illumination,Reported,"[""Fixed laser""]"
+L0065,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0065,camera,Explicitly no,
+L0065,other_detector,Reported,"[""PMT""]"
+L0065,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0066,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0066,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0066,camera,Explicitly no,
+L0066,other_detector,Not reported,
+L0066,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0067,illumination,Reported,"[""Multichannel LED""]"
+L0067,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0067,camera,Reported,"[""sCMOS""]"
+L0067,other_detector,Explicitly no,
+L0067,objectives,Not reported,
+L0068,illumination,Reported,"[""Multichannel LED""]"
+L0068,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0068,camera,Reported,"[""sCMOS""]"
+L0068,other_detector,Explicitly no,
+L0068,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0069,illumination,Reported,"[""Fixed laser""]"
+L0069,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0069,camera,Explicitly no,
+L0069,other_detector,Reported,"[""PMT""]"
+L0069,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0070,illumination,Reported,"[""Fixed laser""]"
+L0070,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0070,camera,Reported,"[""sCMOS""]"
+L0070,other_detector,Explicitly no,
+L0070,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0071,illumination,Reported,"[""Multichannel LED""]"
+L0071,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0071,camera,Not reported,
+L0071,other_detector,Explicitly no,
+L0071,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0072,illumination,Reported,"[""Multichannel LED""]"
+L0072,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0072,camera,Reported,"[""sCMOS""]"
+L0072,other_detector,Explicitly no,
+L0072,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0073,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0073,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0073,camera,Explicitly no,
+L0073,other_detector,Reported,"[""Hybrid detector""]"
+L0073,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0074,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0074,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0074,camera,Explicitly no,
+L0074,other_detector,Not reported,
+L0074,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0075,illumination,Not applicable,
+L0075,wavelengths,Not applicable,
+L0075,camera,Not applicable,
+L0075,other_detector,Reported,"[""Electron imaging sensor""]"
+L0075,objectives,Not applicable,
+L0076,illumination,Reported,"[""Fixed laser""]"
+L0076,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0076,camera,Reported,"[""sCMOS""]"
+L0076,other_detector,Explicitly no,
+L0076,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0077,illumination,Reported,"[""Fixed laser""]"
+L0077,wavelengths,Not reported,
+L0077,camera,Reported,"[""sCMOS""]"
+L0077,other_detector,Explicitly no,
+L0077,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0078,illumination,Reported,"[""Fixed laser""]"
+L0078,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0078,camera,Explicitly no,
+L0078,other_detector,Reported,"[""PMT""]"
+L0078,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0079,illumination,Not applicable,
+L0079,wavelengths,Not applicable,
+L0079,camera,Not applicable,
+L0079,other_detector,Reported,"[""Secondary electron detector""]"
+L0079,objectives,Not applicable,
+L0080,illumination,Reported,"[""Multichannel LED""]"
+L0080,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0080,camera,Reported,"[""sCMOS""]"
+L0080,other_detector,Explicitly no,
+L0080,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0081,illumination,Reported,"[""Fixed laser""]"
+L0081,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0081,camera,Not reported,
+L0081,other_detector,Reported,"[""PMT""]"
+L0081,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0082,illumination,Reported,"[""Multichannel LED""]"
+L0082,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0082,camera,Reported,"[""sCMOS""]"
+L0082,other_detector,Not reported,
+L0082,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0083,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0083,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0083,camera,Explicitly no,
+L0083,other_detector,Reported,"[""Hybrid detector""]"
+L0083,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0084,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0084,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0084,camera,Explicitly no,
+L0084,other_detector,Reported,"[""Hybrid detector""]"
+L0084,objectives,Not reported,
+L0085,illumination,Reported,"[""Fixed laser""]"
+L0085,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0085,camera,Reported,"[""sCMOS""]"
+L0085,other_detector,Explicitly no,
+L0085,objectives,Reported,"[{""magnification"":4,""numerical_aperture"":0.3,""immersion_medium"":""water""}]"
+L0086,illumination,Reported,"[""Multichannel LED""]"
+L0086,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0086,camera,Reported,"[""sCMOS""]"
+L0086,other_detector,Not reported,
+L0086,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0087,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0087,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0087,camera,Explicitly no,
+L0087,other_detector,Reported,"[""Hybrid detector""]"
+L0087,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0088,illumination,Reported,"[""Fixed laser""]"
+L0088,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0088,camera,Explicitly no,
+L0088,other_detector,Not reported,
+L0088,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0089,illumination,Reported,"[""White LED""]"
+L0089,wavelengths,Explicitly no,
+L0089,camera,Not reported,
+L0089,other_detector,Explicitly no,
+L0089,objectives,Reported,"[{""magnification"":1,""numerical_aperture"":0.1,""immersion_medium"":""air""}]"
+L0090,illumination,Reported,"[""Fixed laser""]"
+L0090,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0090,camera,Reported,"[""sCMOS""]"
+L0090,other_detector,Explicitly no,
+L0090,objectives,Reported,"[{""magnification"":4,""numerical_aperture"":0.3,""immersion_medium"":""water""}]"
+L0091,illumination,Reported,"[""Multichannel LED""]"
+L0091,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0091,camera,Reported,"[""sCMOS""]"
+L0091,other_detector,Explicitly no,
+L0091,objectives,Not reported,
+L0092,illumination,Reported,"[""Multichannel LED""]"
+L0092,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0092,camera,Reported,"[""sCMOS""]"
+L0092,other_detector,Explicitly no,
+L0092,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0093,illumination,Reported,"[""Fixed laser""]"
+L0093,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0093,camera,Not reported,
+L0093,other_detector,Reported,"[""PMT""]"
+L0093,objectives,Not reported,
+L0094,illumination,Reported,"[""Multichannel LED""]"
+L0094,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0094,camera,Reported,"[""sCMOS""]"
+L0094,other_detector,Explicitly no,
+L0094,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0095,illumination,Reported,"[""Fixed laser""]"
+L0095,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0095,camera,Explicitly no,
+L0095,other_detector,Reported,"[""PMT""]"
+L0095,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0096,illumination,Reported,"[""Fixed laser""]"
+L0096,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0096,camera,Not reported,
+L0096,other_detector,Explicitly no,
+L0096,objectives,Reported,"[{""magnification"":4,""numerical_aperture"":0.3,""immersion_medium"":""water""}]"
+L0097,illumination,Reported,"[""Fixed laser""]"
+L0097,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0097,camera,Not reported,
+L0097,other_detector,Reported,"[""PMT""]"
+L0097,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0098,illumination,Reported,"[""Fixed laser""]"
+L0098,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0098,camera,Not reported,
+L0098,other_detector,Explicitly no,
+L0098,objectives,Not reported,
+L0099,illumination,Reported,"[""Fixed laser""]"
+L0099,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0099,camera,Not reported,
+L0099,other_detector,Explicitly no,
+L0099,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0100,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0100,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0100,camera,Explicitly no,
+L0100,other_detector,Reported,"[""Hybrid detector""]"
+L0100,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0101,illumination,Reported,"[""Fixed laser""]"
+L0101,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0101,camera,Not reported,
+L0101,other_detector,Reported,"[""PMT""]"
+L0101,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0102,illumination,Not reported,
+L0102,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0102,camera,Explicitly no,
+L0102,other_detector,Not reported,
+L0102,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0103,illumination,Reported,"[""Fixed laser""]"
+L0103,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0103,camera,Reported,"[""sCMOS""]"
+L0103,other_detector,Not reported,
+L0103,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0104,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0104,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0104,camera,Explicitly no,
+L0104,other_detector,Reported,"[""Hybrid detector""]"
+L0104,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0105,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0105,wavelengths,Not reported,
+L0105,camera,Explicitly no,
+L0105,other_detector,Reported,"[""Hybrid detector""]"
+L0105,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0106,illumination,Reported,"[""Fixed laser""]"
+L0106,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0106,camera,Reported,"[""sCMOS""]"
+L0106,other_detector,Explicitly no,
+L0106,objectives,Not reported,
+L0107,illumination,Not applicable,
+L0107,wavelengths,Not applicable,
+L0107,camera,Not applicable,
+L0107,other_detector,Reported,"[""Electron imaging sensor""]"
+L0107,objectives,Not applicable,
+L0108,illumination,Reported,"[""Fixed laser""]"
+L0108,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0108,camera,Reported,"[""sCMOS""]"
+L0108,other_detector,Explicitly no,
+L0108,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0109,illumination,Reported,"[""Fixed laser""]"
+L0109,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0109,camera,Reported,"[""sCMOS""]"
+L0109,other_detector,Not reported,
+L0109,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0110,illumination,Reported,"[""Fixed laser""]"
+L0110,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0110,camera,Reported,"[""sCMOS""]"
+L0110,other_detector,Explicitly no,
+L0110,objectives,Reported,"[{""magnification"":4,""numerical_aperture"":0.3,""immersion_medium"":""water""}]"
+L0111,illumination,Reported,"[""Fixed laser""]"
+L0111,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0111,camera,Reported,"[""sCMOS""]"
+L0111,other_detector,Explicitly no,
+L0111,objectives,Not reported,
+L0112,illumination,Not reported,
+L0112,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0112,camera,Not reported,
+L0112,other_detector,Not reported,
+L0112,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0113,illumination,Reported,"[""Fixed laser""]"
+L0113,wavelengths,Not reported,
+L0113,camera,Reported,"[""sCMOS""]"
+L0113,other_detector,Not reported,
+L0113,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0114,illumination,Reported,"[""Fixed laser""]"
+L0114,wavelengths,Not reported,
+L0114,camera,Reported,"[""sCMOS""]"
+L0114,other_detector,Explicitly no,
+L0114,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0115,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0115,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0115,camera,Explicitly no,
+L0115,other_detector,Not reported,
+L0115,objectives,Not reported,
+L0116,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0116,wavelengths,Not reported,
+L0116,camera,Explicitly no,
+L0116,other_detector,Not reported,
+L0116,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0117,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0117,wavelengths,Not reported,
+L0117,camera,Explicitly no,
+L0117,other_detector,Not reported,
+L0117,objectives,Not reported,
+L0118,illumination,Reported,"[""Multichannel LED""]"
+L0118,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0118,camera,Reported,"[""sCMOS""]"
+L0118,other_detector,Explicitly no,
+L0118,objectives,Not reported,
+L0119,illumination,Not reported,
+L0119,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0119,camera,Reported,"[""sCMOS""]"
+L0119,other_detector,Not reported,
+L0119,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0120,illumination,Reported,"[""Fixed laser""]"
+L0120,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0120,camera,Reported,"[""sCMOS""]"
+L0120,other_detector,Not reported,
+L0120,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0121,illumination,Reported,"[""Multichannel LED""]"
+L0121,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0121,camera,Reported,"[""sCMOS""]"
+L0121,other_detector,Explicitly no,
+L0121,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0122,illumination,Reported,"[""Fixed laser""]"
+L0122,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0122,camera,Reported,"[""sCMOS""]"
+L0122,other_detector,Not reported,
+L0122,objectives,Not reported,
+L0123,illumination,Not reported,
+L0123,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0123,camera,Reported,"[""sCMOS""]"
+L0123,other_detector,Explicitly no,
+L0123,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0124,illumination,Reported,"[""Fixed laser""]"
+L0124,wavelengths,Not reported,
+L0124,camera,Reported,"[""sCMOS""]"
+L0124,other_detector,Not reported,
+L0124,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0125,illumination,Not reported,
+L0125,wavelengths,Not reported,
+L0125,camera,Reported,"[""sCMOS""]"
+L0125,other_detector,Explicitly no,
+L0125,objectives,Not reported,
+L0126,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0126,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0126,camera,Explicitly no,
+L0126,other_detector,Reported,"[""Hybrid detector""]"
+L0126,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0127,illumination,Reported,"[""Multichannel LED""]"
+L0127,wavelengths,Not reported,
+L0127,camera,Reported,"[""sCMOS""]"
+L0127,other_detector,Not reported,
+L0127,objectives,Not reported,
+L0128,illumination,Reported,"[""Fixed laser""]"
+L0128,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0128,camera,Reported,"[""sCMOS""]"
+L0128,other_detector,Not reported,
+L0128,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0129,illumination,Not reported,
+L0129,wavelengths,Not reported,
+L0129,camera,Reported,"[""sCMOS""]"
+L0129,other_detector,Not reported,
+L0129,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0130,illumination,Reported,"[""Fixed laser""]"
+L0130,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0130,camera,Reported,"[""sCMOS""]"
+L0130,other_detector,Explicitly no,
+L0130,objectives,Not reported,
+L0131,illumination,Reported,"[""Fixed laser""]"
+L0131,wavelengths,Not reported,
+L0131,camera,Reported,"[""sCMOS""]"
+L0131,other_detector,Not reported,
+L0131,objectives,Reported,"[{""magnification"":4,""numerical_aperture"":0.3,""immersion_medium"":""water""}]"
+L0132,illumination,Reported,"[""Multichannel LED""]"
+L0132,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0132,camera,Reported,"[""sCMOS""]"
+L0132,other_detector,Explicitly no,
+L0132,objectives,Not reported,
+L0133,illumination,Not reported,
+L0133,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0133,camera,Not reported,
+L0133,other_detector,Reported,"[""Non-descanned PMT""]"
+L0133,objectives,Not reported,
+L0134,illumination,Reported,"[""Fixed laser""]"
+L0134,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0134,camera,Explicitly no,
+L0134,other_detector,Reported,"[""PMT""]"
+L0134,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0135,illumination,Reported,"[""Fixed laser""]"
+L0135,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0135,camera,Not reported,
+L0135,other_detector,Reported,"[""PMT""]"
+L0135,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0136,illumination,Reported,"[""Fixed laser""]"
+L0136,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0136,camera,Explicitly no,
+L0136,other_detector,Reported,"[""PMT""]"
+L0136,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0137,illumination,Reported,"[""Tunable pulsed laser""]"
+L0137,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0137,camera,Explicitly no,
+L0137,other_detector,Reported,"[""Non-descanned PMT""]"
+L0137,objectives,Not reported,
+L0138,illumination,Reported,"[""Tunable pulsed laser""]"
+L0138,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0138,camera,Explicitly no,
+L0138,other_detector,Reported,"[""Non-descanned PMT""]"
+L0138,objectives,Reported,"[{""magnification"":25,""numerical_aperture"":1.05,""immersion_medium"":""water""}]"
+L0139,illumination,Reported,"[""Fixed laser""]"
+L0139,wavelengths,Not reported,
+L0139,camera,Not reported,
+L0139,other_detector,Reported,"[""PMT""]"
+L0139,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0140,illumination,Reported,"[""Multichannel LED""]"
+L0140,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0140,camera,Reported,"[""sCMOS""]"
+L0140,other_detector,Explicitly no,
+L0140,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0141,illumination,Reported,"[""Tunable pulsed laser""]"
+L0141,wavelengths,Not reported,
+L0141,camera,Not reported,
+L0141,other_detector,Not reported,
+L0141,objectives,Reported,"[{""magnification"":25,""numerical_aperture"":1.05,""immersion_medium"":""water""}]"
+L0142,illumination,Not reported,
+L0142,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0142,camera,Explicitly no,
+L0142,other_detector,Reported,"[""Hybrid detector""]"
+L0142,objectives,Not reported,
+L0143,illumination,Not reported,
+L0143,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0143,camera,Not reported,
+L0143,other_detector,Reported,"[""PMT""]"
+L0143,objectives,Not reported,
+L0144,illumination,Reported,"[""Tunable pulsed laser""]"
+L0144,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0144,camera,Not reported,
+L0144,other_detector,Reported,"[""Non-descanned PMT""]"
+L0144,objectives,Not reported,
+L0145,illumination,Reported,"[""Multichannel LED""]"
+L0145,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0145,camera,Not reported,
+L0145,other_detector,Explicitly no,
+L0145,objectives,Not reported,
+L0146,illumination,Reported,"[""Multichannel LED""]"
+L0146,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0146,camera,Not reported,
+L0146,other_detector,Not reported,
+L0146,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0147,illumination,Reported,"[""Fixed laser""]"
+L0147,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0147,camera,Explicitly no,
+L0147,other_detector,Reported,"[""PMT""]"
+L0147,objectives,Reported,"[{""magnification"":40,""numerical_aperture"":1.1,""immersion_medium"":""water""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0148,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0148,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0148,camera,Explicitly no,
+L0148,other_detector,Reported,"[""Hybrid detector""]"
+L0148,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0149,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0149,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0149,camera,Explicitly no,
+L0149,other_detector,Reported,"[""Hybrid detector""]"
+L0149,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0150,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0150,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0150,camera,Not reported,
+L0150,other_detector,Reported,"[""Hybrid detector""]"
+L0150,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0151,illumination,Not reported,
+L0151,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0151,camera,Not reported,
+L0151,other_detector,Reported,"[""Hybrid detector""]"
+L0151,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0152,illumination,Reported,"[""White LED""]"
+L0152,wavelengths,Explicitly no,
+L0152,camera,Not reported,
+L0152,other_detector,Explicitly no,
+L0152,objectives,Reported,"[{""magnification"":1,""numerical_aperture"":0.1,""immersion_medium"":""air""}]"
+L0153,illumination,Reported,"[""Fixed laser""]"
+L0153,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0153,camera,Reported,"[""sCMOS""]"
+L0153,other_detector,Explicitly no,
+L0153,objectives,Not reported,
+L0154,illumination,Reported,"[""Tunable pulsed laser""]"
+L0154,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0154,camera,Explicitly no,
+L0154,other_detector,Reported,"[""Non-descanned PMT""]"
+L0154,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":1.0,""immersion_medium"":""water""}]"
+L0155,illumination,Reported,"[""Tunable pulsed laser""]"
+L0155,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0155,camera,Not reported,
+L0155,other_detector,Reported,"[""Non-descanned PMT""]"
+L0155,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":1.0,""immersion_medium"":""water""}]"
+L0156,illumination,Not reported,
+L0156,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0156,camera,Explicitly no,
+L0156,other_detector,Reported,"[""Hybrid detector""]"
+L0156,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0157,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0157,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0157,camera,Explicitly no,
+L0157,other_detector,Reported,"[""Hybrid detector""]"
+L0157,objectives,Not reported,
+L0158,illumination,Reported,"[""Fixed laser""]"
+L0158,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0158,camera,Reported,"[""sCMOS""]"
+L0158,other_detector,Explicitly no,
+L0158,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0159,illumination,Reported,"[""Fixed laser""]"
+L0159,wavelengths,Not reported,
+L0159,camera,Not reported,
+L0159,other_detector,Explicitly no,
+L0159,objectives,Not reported,
+L0160,illumination,Reported,"[""Tunable pulsed laser""]"
+L0160,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0160,camera,Explicitly no,
+L0160,other_detector,Reported,"[""Non-descanned PMT""]"
+L0160,objectives,Not reported,
+L0161,illumination,Reported,"[""Fixed laser""]"
+L0161,wavelengths,Not reported,
+L0161,camera,Explicitly no,
+L0161,other_detector,Reported,"[""PMT""]"
+L0161,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0162,illumination,Reported,"[""Fixed laser""]"
+L0162,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0162,camera,Explicitly no,
+L0162,other_detector,Reported,"[""PMT""]"
+L0162,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0163,illumination,Reported,"[""Tunable pulsed laser""]"
+L0163,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0163,camera,Not reported,
+L0163,other_detector,Reported,"[""Non-descanned PMT""]"
+L0163,objectives,Reported,"[{""magnification"":25,""numerical_aperture"":1.05,""immersion_medium"":""water""}]"
+L0164,illumination,Not reported,
+L0164,wavelengths,Not reported,
+L0164,camera,Explicitly no,
+L0164,other_detector,Reported,"[""PMT""]"
+L0164,objectives,Not reported,
+L0165,illumination,Reported,"[""Fixed laser""]"
+L0165,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0165,camera,Reported,"[""sCMOS""]"
+L0165,other_detector,Explicitly no,
+L0165,objectives,Reported,"[{""magnification"":4,""numerical_aperture"":0.3,""immersion_medium"":""water""}]"
+L0166,illumination,Not applicable,
+L0166,wavelengths,Not applicable,
+L0166,camera,Not applicable,
+L0166,other_detector,Not reported,
+L0166,objectives,Not applicable,
+L0167,illumination,Not applicable,
+L0167,wavelengths,Not applicable,
+L0167,camera,Not applicable,
+L0167,other_detector,Reported,"[""Electron imaging sensor""]"
+L0167,objectives,Not applicable,
+L0168,illumination,Not applicable,
+L0168,wavelengths,Not applicable,
+L0168,camera,Not applicable,
+L0168,other_detector,Not reported,
+L0168,objectives,Not applicable,
+L0169,illumination,Not applicable,
+L0169,wavelengths,Not applicable,
+L0169,camera,Not applicable,
+L0169,other_detector,Reported,"[""Secondary electron detector""]"
+L0169,objectives,Not applicable,
+L0170,illumination,Not applicable,
+L0170,wavelengths,Not applicable,
+L0170,camera,Not applicable,
+L0170,other_detector,Reported,"[""Electron imaging sensor""]"
+L0170,objectives,Not applicable,
+L0171,illumination,Not applicable,
+L0171,wavelengths,Not applicable,
+L0171,camera,Not applicable,
+L0171,other_detector,Not reported,
+L0171,objectives,Not applicable,
+L0172,illumination,Not applicable,
+L0172,wavelengths,Not applicable,
+L0172,camera,Not applicable,
+L0172,other_detector,Not reported,
+L0172,objectives,Not applicable,
+L0173,illumination,Not applicable,
+L0173,wavelengths,Not applicable,
+L0173,camera,Not applicable,
+L0173,other_detector,Reported,"[""Secondary electron detector""]"
+L0173,objectives,Not applicable,
+L0174,illumination,Not applicable,
+L0174,wavelengths,Not applicable,
+L0174,camera,Not applicable,
+L0174,other_detector,Not reported,
+L0174,objectives,Not applicable,
+L0175,illumination,Not applicable,
+L0175,wavelengths,Not applicable,
+L0175,camera,Not applicable,
+L0175,other_detector,Reported,"[""Electron imaging sensor""]"
+L0175,objectives,Not applicable,
+L0176,illumination,Not applicable,
+L0176,wavelengths,Not applicable,
+L0176,camera,Not applicable,
+L0176,other_detector,Reported,"[""Secondary electron detector""]"
+L0176,objectives,Not applicable,
+L0177,illumination,Not applicable,
+L0177,wavelengths,Not applicable,
+L0177,camera,Not applicable,
+L0177,other_detector,Reported,"[""Secondary electron detector""]"
+L0177,objectives,Not applicable,
+L0178,illumination,Not applicable,
+L0178,wavelengths,Not applicable,
+L0178,camera,Not applicable,
+L0178,other_detector,Not reported,
+L0178,objectives,Not applicable,
+L0179,illumination,Not applicable,
+L0179,wavelengths,Not applicable,
+L0179,camera,Not applicable,
+L0179,other_detector,Reported,"[""Electron imaging sensor""]"
+L0179,objectives,Not applicable,
+L0180,illumination,Not applicable,
+L0180,wavelengths,Not applicable,
+L0180,camera,Not applicable,
+L0180,other_detector,Reported,"[""Secondary electron detector""]"
+L0180,objectives,Not applicable,
+L0181,illumination,Not applicable,
+L0181,wavelengths,Not applicable,
+L0181,camera,Not applicable,
+L0181,other_detector,Not reported,
+L0181,objectives,Not applicable,
+L0182,illumination,Reported,"[""Multichannel LED""]"
+L0182,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0182,camera,Not reported,
+L0182,other_detector,Not reported,
+L0182,objectives,Not reported,
+L0183,illumination,Reported,"[""Multichannel LED""]"
+L0183,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0183,camera,Not reported,
+L0183,other_detector,Explicitly no,
+L0183,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0184,illumination,Reported,"[""Multichannel LED""]"
+L0184,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0184,camera,Reported,"[""sCMOS""]"
+L0184,other_detector,Explicitly no,
+L0184,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0185,illumination,Reported,"[""Multichannel LED""]"
+L0185,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0185,camera,Reported,"[""sCMOS""]"
+L0185,other_detector,Not reported,
+L0185,objectives,Not reported,
+L0186,illumination,Reported,"[""Multichannel LED""]"
+L0186,wavelengths,Not reported,
+L0186,camera,Not reported,
+L0186,other_detector,Explicitly no,
+L0186,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0187,illumination,Not reported,
+L0187,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0187,camera,Reported,"[""sCMOS""]"
+L0187,other_detector,Explicitly no,
+L0187,objectives,Not reported,
+L0188,illumination,Reported,"[""Multichannel LED""]"
+L0188,wavelengths,Not reported,
+L0188,camera,Reported,"[""sCMOS""]"
+L0188,other_detector,Explicitly no,
+L0188,objectives,Not reported,
+L0189,illumination,Reported,"[""Multichannel LED""]"
+L0189,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0189,camera,Not reported,
+L0189,other_detector,Explicitly no,
+L0189,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0190,illumination,Reported,"[""Fixed laser""]"
+L0190,wavelengths,Not reported,
+L0190,camera,Explicitly no,
+L0190,other_detector,Not reported,
+L0190,objectives,Not reported,
+L0191,illumination,Not reported,
+L0191,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0191,camera,Reported,"[""sCMOS""]"
+L0191,other_detector,Not reported,
+L0191,objectives,Not reported,
+L0192,illumination,Reported,"[""Fixed laser""]"
+L0192,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0192,camera,Not reported,
+L0192,other_detector,Not reported,
+L0192,objectives,Not reported,
+L0193,illumination,Reported,"[""Multichannel LED""]"
+L0193,wavelengths,Not reported,
+L0193,camera,Not reported,
+L0193,other_detector,Not reported,
+L0193,objectives,Not reported,
+L0194,illumination,Not reported,
+L0194,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0194,camera,Reported,"[""sCMOS""]"
+L0194,other_detector,Not reported,
+L0194,objectives,Not reported,
+L0195,illumination,Reported,"[""Multichannel LED""]"
+L0195,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0195,camera,Reported,"[""sCMOS""]"
+L0195,other_detector,Not reported,
+L0195,objectives,Not reported,
+L0196,illumination,Reported,"[""Multichannel LED""]"
+L0196,wavelengths,Not reported,
+L0196,camera,Reported,"[""sCMOS""]"
+L0196,other_detector,Not reported,
+L0196,objectives,Not reported,
+L0197,illumination,Not reported,
+L0197,wavelengths,Not reported,
+L0197,camera,Reported,"[""sCMOS""]"
+L0197,other_detector,Explicitly no,
+L0197,objectives,Not reported,
+L0198,illumination,Reported,"[""Multichannel LED""]"
+L0198,wavelengths,Not reported,
+L0198,camera,Reported,"[""sCMOS""]"
+L0198,other_detector,Not reported,
+L0198,objectives,Not reported,
+L0199,illumination,Not reported,
+L0199,wavelengths,Not reported,
+L0199,camera,Reported,"[""sCMOS""]"
+L0199,other_detector,Not reported,
+L0199,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0200,illumination,Reported,"[""Multichannel LED""]"
+L0200,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0200,camera,Not reported,
+L0200,other_detector,Not reported,
+L0200,objectives,Not reported,
+L0201,illumination,Not reported,
+L0201,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0201,camera,Reported,"[""sCMOS""]"
+L0201,other_detector,Not reported,
+L0201,objectives,Not reported,
+L0202,illumination,Not reported,
+L0202,wavelengths,Not reported,
+L0202,camera,Reported,"[""sCMOS""]"
+L0202,other_detector,Not reported,
+L0202,objectives,Not reported,
+L0203,illumination,Reported,"[""Multichannel LED""]"
+L0203,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0203,camera,Not reported,
+L0203,other_detector,Explicitly no,
+L0203,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0204,illumination,Reported,"[""Multichannel LED""]"
+L0204,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0204,camera,Reported,"[""sCMOS""]"
+L0204,other_detector,Not reported,
+L0204,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0205,illumination,Not reported,
+L0205,wavelengths,Not reported,
+L0205,camera,Reported,"[""sCMOS""]"
+L0205,other_detector,Not reported,
+L0205,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0206,illumination,Not reported,
+L0206,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0206,camera,Reported,"[""sCMOS""]"
+L0206,other_detector,Not reported,
+L0206,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0207,illumination,Reported,"[""Tunable pulsed laser""]"
+L0207,wavelengths,Not reported,
+L0207,camera,Not reported,
+L0207,other_detector,Reported,"[""Non-descanned PMT""]"
+L0207,objectives,Not reported,
+L0208,illumination,Reported,"[""Multichannel LED""]"
+L0208,wavelengths,Not reported,
+L0208,camera,Reported,"[""sCMOS""]"
+L0208,other_detector,Explicitly no,
+L0208,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0209,illumination,Not reported,
+L0209,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0209,camera,Explicitly no,
+L0209,other_detector,Reported,"[""Hybrid detector""]"
+L0209,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0210,illumination,Reported,"[""Tunable pulsed laser""]"
+L0210,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[750,1000]],""sted_depletion_nm"":[]}"
+L0210,camera,Not reported,
+L0210,other_detector,Reported,"[""Non-descanned PMT""]"
+L0210,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":1.0,""immersion_medium"":""water""}]"
+L0211,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0211,wavelengths,Not reported,
+L0211,camera,Explicitly no,
+L0211,other_detector,Reported,"[""Hybrid detector""]"
+L0211,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0212,illumination,Not reported,
+L0212,wavelengths,Not reported,
+L0212,camera,Not reported,
+L0212,other_detector,Reported,"[""Hybrid detector""]"
+L0212,objectives,Not reported,
+L0213,illumination,Reported,"[""Tunable pulsed laser""]"
+L0213,wavelengths,Not reported,
+L0213,camera,Explicitly no,
+L0213,other_detector,Reported,"[""Non-descanned PMT""]"
+L0213,objectives,Not reported,
+L0214,illumination,Reported,"[""Multichannel LED""]"
+L0214,wavelengths,Not reported,
+L0214,camera,Not reported,
+L0214,other_detector,Explicitly no,
+L0214,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0215,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0215,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0215,camera,Not reported,
+L0215,other_detector,Reported,"[""Hybrid detector""]"
+L0215,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0216,illumination,Reported,"[""Multichannel LED""]"
+L0216,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0216,camera,Reported,"[""sCMOS""]"
+L0216,other_detector,Explicitly no,
+L0216,objectives,Not reported,
+L0217,illumination,Reported,"[""Multichannel LED""]"
+L0217,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0217,camera,Reported,"[""sCMOS""]"
+L0217,other_detector,Not reported,
+L0217,objectives,Not reported,
+L0218,illumination,Not reported,
+L0218,wavelengths,Reported,"{""excitation_nm"":[385,470,555],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0218,camera,Reported,"[""sCMOS""]"
+L0218,other_detector,Explicitly no,
+L0218,objectives,Reported,"[{""magnification"":2,""numerical_aperture"":0.2,""immersion_medium"":""air""}]"
+L0219,illumination,Reported,"[""Tunable pulsed laser""]"
+L0219,wavelengths,Not reported,
+L0219,camera,Explicitly no,
+L0219,other_detector,Not reported,
+L0219,objectives,Not reported,
+L0220,illumination,Not reported,
+L0220,wavelengths,Not reported,
+L0220,camera,Not reported,
+L0220,other_detector,Not reported,
+L0220,objectives,Not reported,
+L0221,illumination,Reported,"[""Multichannel LED""]"
+L0221,wavelengths,Not reported,
+L0221,camera,Reported,"[""sCMOS""]"
+L0221,other_detector,Explicitly no,
+L0221,objectives,Not reported,
+L0222,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0222,wavelengths,Not reported,
+L0222,camera,Explicitly no,
+L0222,other_detector,Reported,"[""Hybrid detector""]"
+L0222,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0223,illumination,Reported,"[""White LED""]"
+L0223,wavelengths,Explicitly no,
+L0223,camera,Reported,"[""CMOS""]"
+L0223,other_detector,Explicitly no,
+L0223,objectives,Reported,"[{""magnification"":1,""numerical_aperture"":0.1,""immersion_medium"":""air""}]"
+L0224,illumination,Reported,"[""Multichannel LED""]"
+L0224,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0224,camera,Not reported,
+L0224,other_detector,Explicitly no,
+L0224,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0225,illumination,Not reported,
+L0225,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0225,camera,Reported,"[""sCMOS""]"
+L0225,other_detector,Not reported,
+L0225,objectives,Not reported,
+L0226,illumination,Not reported,
+L0226,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0226,camera,Reported,"[""sCMOS""]"
+L0226,other_detector,Not reported,
+L0226,objectives,Not reported,
+L0227,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0227,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0227,camera,Explicitly no,
+L0227,other_detector,Not reported,
+L0227,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0228,illumination,Not applicable,
+L0228,wavelengths,Not applicable,
+L0228,camera,Not applicable,
+L0228,other_detector,Not reported,
+L0228,objectives,Not applicable,
+L0229,illumination,Not applicable,
+L0229,wavelengths,Not applicable,
+L0229,camera,Not applicable,
+L0229,other_detector,Not reported,
+L0229,objectives,Not applicable,
+L0230,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0230,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0230,camera,Explicitly no,
+L0230,other_detector,Reported,"[""Hybrid detector""]"
+L0230,objectives,Not reported,
+L0231,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0231,wavelengths,Not reported,
+L0231,camera,Not reported,
+L0231,other_detector,Reported,"[""Hybrid detector""]"
+L0231,objectives,Reported,"[{""magnification"":100,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0232,illumination,Not applicable,
+L0232,wavelengths,Not applicable,
+L0232,camera,Not applicable,
+L0232,other_detector,Not reported,
+L0232,objectives,Not applicable,
+L0233,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0233,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0233,camera,Explicitly no,
+L0233,other_detector,Reported,"[""Hybrid detector""]"
+L0233,objectives,Not reported,
+L0234,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0234,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0234,camera,Not reported,
+L0234,other_detector,Not reported,
+L0234,objectives,Not reported,
+L0235,illumination,Reported,"[""Multichannel LED""]"
+L0235,wavelengths,Not reported,
+L0235,camera,Not reported,
+L0235,other_detector,Not reported,
+L0235,objectives,Reported,"[{""magnification"":10,""numerical_aperture"":0.3,""immersion_medium"":""air""},{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""}]"
+L0236,illumination,Reported,"[""Fixed laser""]"
+L0236,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0236,camera,Reported,"[""sCMOS""]"
+L0236,other_detector,Explicitly no,
+L0236,objectives,Not reported,
+L0237,illumination,Not applicable,
+L0237,wavelengths,Not applicable,
+L0237,camera,Not applicable,
+L0237,other_detector,Not reported,
+L0237,objectives,Not applicable,
+L0238,illumination,Not reported,
+L0238,wavelengths,Reported,"{""excitation_nm"":[385,470,555,635],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0238,camera,Not reported,
+L0238,other_detector,Explicitly no,
+L0238,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":40,""numerical_aperture"":0.9,""immersion_medium"":""air""}]"
+L0239,illumination,Reported,"[""Tunable pulsed laser""]"
+L0239,wavelengths,Not reported,
+L0239,camera,Explicitly no,
+L0239,other_detector,Not reported,
+L0239,objectives,Not reported,
+L0240,illumination,Not reported,
+L0240,wavelengths,Not reported,
+L0240,camera,Not reported,
+L0240,other_detector,Explicitly no,
+L0240,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0241,illumination,Reported,"[""Fixed laser""]"
+L0241,wavelengths,Not reported,
+L0241,camera,Explicitly no,
+L0241,other_detector,Reported,"[""PMT""]"
+L0241,objectives,Not reported,
+L0242,illumination,Reported,"[""Fixed laser""]"
+L0242,wavelengths,Reported,"{""excitation_nm"":[488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0242,camera,Explicitly no,
+L0242,other_detector,Reported,"[""PMT""]"
+L0242,objectives,Not reported,
+L0243,illumination,Reported,"[""Fixed laser""]"
+L0243,wavelengths,Not reported,
+L0243,camera,Reported,"[""sCMOS""]"
+L0243,other_detector,Explicitly no,
+L0243,objectives,Not reported,
+L0244,illumination,Reported,"[""Fixed laser""]"
+L0244,wavelengths,Reported,"{""excitation_nm"":[405,488,561,640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}"
+L0244,camera,Not reported,
+L0244,other_detector,Explicitly no,
+L0244,objectives,Reported,"[{""magnification"":60,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]"
+L0245,illumination,Reported,"[""Fixed laser"",""Depletion laser""]"
+L0245,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}"
+L0245,camera,Not reported,
+L0245,other_detector,Reported,"[""Hybrid detector""]"
+L0245,objectives,Not reported,
+L0246,illumination,Reported,"[""Multichannel LED""]"
+L0246,wavelengths,Not reported,
+L0246,camera,Reported,"[""sCMOS""]"
+L0246,other_detector,Explicitly no,
+L0246,objectives,Reported,"[{""magnification"":1,""numerical_aperture"":0.1,""immersion_medium"":""air""}]"

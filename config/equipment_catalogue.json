@@ -1,0 +1,133 @@
+{
+  "description": "Simulated profiles only. Product labels identify examples, not verified configurations.",
+  "objectives": {
+    "survey": {"magnification": 10, "numerical_aperture": 0.3, "immersion_medium": "air"},
+    "dry20": {"magnification": 20, "numerical_aperture": 0.75, "immersion_medium": "air"},
+    "dry40": {"magnification": 40, "numerical_aperture": 0.9, "immersion_medium": "air"},
+    "water20": {"magnification": 20, "numerical_aperture": 1.0, "immersion_medium": "water"},
+    "water25": {"magnification": 25, "numerical_aperture": 1.05, "immersion_medium": "water"},
+    "water40": {"magnification": 40, "numerical_aperture": 1.1, "immersion_medium": "water"},
+    "oil60": {"magnification": 60, "numerical_aperture": 1.4, "immersion_medium": "oil"},
+    "oil63": {"magnification": 63, "numerical_aperture": 1.4, "immersion_medium": "oil"},
+    "oil100": {"magnification": 100, "numerical_aperture": 1.4, "immersion_medium": "oil"},
+    "low": {"magnification": 1, "numerical_aperture": 0.1, "immersion_medium": "air"},
+    "zoom": {"magnification": 2, "numerical_aperture": 0.2, "immersion_medium": "air"},
+    "sheet": {"magnification": 4, "numerical_aperture": 0.3, "immersion_medium": "water"}
+  },
+  "illumination": {
+    "white": {
+      "illumination_sources": ["White LED"],
+      "excitation_nm": [], "excitation_ranges_nm": [], "sted_depletion_nm": [], "laser_power_mw": []
+    },
+    "led3": {
+      "illumination_sources": ["Multichannel LED"],
+      "excitation_nm": [385, 470, 555], "excitation_ranges_nm": [], "sted_depletion_nm": [], "laser_power_mw": []
+    },
+    "led4": {
+      "illumination_sources": ["Multichannel LED"],
+      "excitation_nm": [385, 470, 555, 635], "excitation_ranges_nm": [], "sted_depletion_nm": [], "laser_power_mw": []
+    },
+    "visible3": {
+      "illumination_sources": ["Fixed laser"],
+      "excitation_nm": [488, 561, 640], "excitation_ranges_nm": [], "sted_depletion_nm": [], "laser_power_mw": [20, 20, 30]
+    },
+    "visible4": {
+      "illumination_sources": ["Fixed laser"],
+      "excitation_nm": [405, 488, 561, 640], "excitation_ranges_nm": [], "sted_depletion_nm": [], "laser_power_mw": [15, 30, 20, 30]
+    },
+    "sted": {
+      "illumination_sources": ["Fixed laser", "Depletion laser"],
+      "excitation_nm": [640], "excitation_ranges_nm": [], "sted_depletion_nm": [775], "laser_power_mw": [10, 500]
+    },
+    "pulsed": {
+      "illumination_sources": ["Tunable pulsed laser"],
+      "excitation_nm": [], "excitation_ranges_nm": [[750, 1000]], "sted_depletion_nm": [], "laser_power_mw": [1800]
+    }
+  },
+  "profiles": {
+    "Epifluorescence": {
+      "models": [["Olympus", "IX83"], ["Zeiss", "Axio Imager M2"]],
+      "primary": "Widefield", "secondary": [],
+      "technique_tags": ["Epifluorescence"], "workflow_tags": ["Cell imaging"],
+      "illumination": ["led3", "led4"], "objective_sets": [["survey", "dry20"], ["dry20", "oil60"]],
+      "camera_types": ["sCMOS"], "other_detector_types": []
+    },
+    "Point scanning": {
+      "models": [["Zeiss", "LSM 900"], ["Zeiss", "LSM 880"]],
+      "primary": "Confocal", "secondary": [],
+      "technique_tags": ["Laser scanning"], "workflow_tags": ["Optical sectioning"],
+      "illumination": ["visible3", "visible4"], "objective_sets": [["dry20", "oil63"], ["water40", "oil63"]],
+      "camera_types": [], "other_detector_types": ["PMT"]
+    },
+    "Depletion imaging": {
+      "models": [["Leica", "STED 3X FALCON"]],
+      "primary": "Super-resolution", "secondary": ["Confocal"],
+      "technique_tags": ["STED", "Laser scanning"], "workflow_tags": ["Subcellular imaging"],
+      "illumination": ["sted"], "objective_sets": [["oil100"]],
+      "camera_types": [], "other_detector_types": ["Hybrid detector"]
+    },
+    "Transmission EM": {
+      "models": [["FEI", "Tecnai 12"], ["FEI", "Tecnai 20"]],
+      "primary": "Electron microscopy", "secondary": [],
+      "technique_tags": ["TEM"], "workflow_tags": ["Ultrastructure"],
+      "illumination": null, "objective_sets": null,
+      "camera_types": null, "other_detector_types": ["Electron imaging sensor"]
+    },
+    "Scanning EM": {
+      "models": [["FEI", "QUANTA 200"], ["Zeiss", "GeminiSEM300"]],
+      "primary": "Electron microscopy", "secondary": [],
+      "technique_tags": ["SEM"], "workflow_tags": ["Surface imaging"],
+      "illumination": null, "objective_sets": null,
+      "camera_types": null, "other_detector_types": ["Secondary electron detector"]
+    },
+    "Disk scanning": {
+      "models": [["Olympus", "IXplore SpinSR"]],
+      "primary": "Spinning disk", "secondary": ["Confocal", "Super-resolution"],
+      "technique_tags": ["Parallel confocal scanning"], "workflow_tags": ["Time lapse"],
+      "illumination": ["visible3", "visible4"], "objective_sets": [["oil60"], ["dry20", "oil60"]],
+      "camera_types": ["sCMOS"], "other_detector_types": []
+    },
+    "Plane illumination": {
+      "models": [["Miltenyi Biotec", "Ultramicroscope Blaze"]],
+      "primary": "Light sheet", "secondary": [],
+      "technique_tags": ["Selective plane illumination"], "workflow_tags": ["Volume imaging"],
+      "illumination": ["visible3", "visible4"], "objective_sets": [["sheet"]],
+      "camera_types": ["sCMOS"], "other_detector_types": []
+    },
+    "Two-photon scanning": {
+      "models": [["Femtonics", "FEMTO3D-RC"]],
+      "primary": "Multiphoton", "secondary": [],
+      "technique_tags": ["Two-photon excitation"], "workflow_tags": ["Deep tissue imaging"],
+      "illumination": ["pulsed"], "objective_sets": [["water20"], ["water25"]],
+      "camera_types": [], "other_detector_types": ["Non-descanned PMT"]
+    },
+    "Slide digitization": {
+      "models": [["Evident", "Slideview VS200"]],
+      "primary": "Slide scanning", "secondary": ["Widefield"],
+      "technique_tags": ["Widefield fluorescence"], "workflow_tags": ["Whole slide imaging"],
+      "illumination": ["led3", "led4"], "objective_sets": [["dry20"], ["dry20", "dry40"]],
+      "camera_types": ["sCMOS"], "other_detector_types": []
+    },
+    "Macro zoom": {
+      "models": [["Olympus", "MVX10"]],
+      "primary": "Macroscopy", "secondary": [],
+      "technique_tags": ["Fluorescence zoom imaging"], "workflow_tags": ["Whole specimen imaging"],
+      "illumination": ["led3"], "objective_sets": [["low"], ["zoom"]],
+      "camera_types": ["sCMOS"], "other_detector_types": []
+    },
+    "Multiplex imaging": {
+      "models": [["Akoya Biosciences", "Vectra Polaris"]],
+      "primary": "Spatial imaging", "secondary": ["Slide scanning"],
+      "technique_tags": ["Multispectral fluorescence"], "workflow_tags": ["Tissue mapping"],
+      "illumination": ["led4"], "objective_sets": [["dry20", "dry40"]],
+      "camera_types": ["sCMOS"], "other_detector_types": []
+    },
+    "Stereo zoom": {
+      "models": [["Zeiss", "Stereo Lumar.V12"]],
+      "primary": "Stereomicroscopy", "secondary": [],
+      "technique_tags": ["Reflected light"], "workflow_tags": ["Specimen inspection"],
+      "illumination": ["white"], "objective_sets": [["low"]],
+      "camera_types": ["CMOS"], "other_detector_types": []
+    }
+  }
+}
