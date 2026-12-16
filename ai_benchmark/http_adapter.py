@@ -71,6 +71,7 @@ class ChatHTTP:
         return json.dumps(
             {
                 "model": self.model,
+                "stream": False,
                 "messages": [
                     {"role": "system", "content": prompt},
                     {"role": "user", "content": description},

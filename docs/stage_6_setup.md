@@ -59,6 +59,6 @@ After approval, the configuration must enable `allow_live_requests` and name the
 | `STAGE6_ENDPOINT` | Full endpoint ending in `/chat/completions`, without credentials, query or fragment |
 | `STAGE6_API_KEY` | Optional bearer credential supplied securely through the environment only. Leave unset for an unauthenticated endpoint. Never place secrets in commands, configuration, URLs, identifiers or files. |
 
-The HTTP adapter sends only `model` and `messages` and expects a single non-streaming assistant choice. Other generation settings use endpoint defaults. It uses a 120-second socket timeout, one sequential attempt per case and no redirects, retries or fallback model. Preserve partial logs after interruption and stop for review. Do not retry challenge cases.
+The HTTP adapter sends `model`, `messages` and `"stream": false` on every request. Apple `fm serve` can return Server-Sent Events (SSE) when `stream` is omitted. The adapter requires one JSON response with a single assistant choice and does not parse SSE. Other generation settings use endpoint defaults. It uses a 120-second socket timeout, one sequential attempt per case and no redirects, retries or fallback model. Preserve partial logs after interruption and stop for review. Do not retry challenge cases.
 
 Stage 6B still requires actual endpoint qualification, model and deployment details, measured results, timing and usage analysis, error taxonomy, comparison figure, cached replay verification and the owner review report described in the [specification](stage_6_specification.md).

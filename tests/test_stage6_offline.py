@@ -120,6 +120,7 @@ def mock_run(
             "/v1/chat/completions",
             {
                 "model": "mock",
+                "stream": False,
                 "messages": [
                     {"role": "system", "content": prompt},
                     {"role": "user", "content": text},
@@ -131,6 +132,11 @@ def mock_run(
 
 
 class Offline(unittest.TestCase):
+    def test_request_explicitly_disables_streaming(self) -> None:
+        adapter = ChatHTTP(URL, "mock", 120, False)
+        payload = json.loads(adapter.body("test prompt", "test description"))
+        self.assertIs(payload.get("stream"), False)
+
     def test_isolation_and_replay(self) -> None:
         with TemporaryDirectory() as tmp:
             root = Path(tmp).resolve()
