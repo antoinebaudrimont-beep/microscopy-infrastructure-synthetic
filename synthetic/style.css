@@ -1,0 +1,41 @@
+* { box-sizing: border-box }
+body {
+  margin: 0 auto 5rem;
+  padding: 0 4%;
+  max-width: 76rem;
+  color: #172f39;
+  background: #f5f7f6;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+.notice {
+  background: #fff1ca;
+  color: #56350c;
+  border-left: .35rem solid #c1740e;
+  padding: .8rem 1.15rem;
+  font-weight: 600;
+}
+nav { display: flex; gap: 2rem; flex-wrap: wrap }
+a { color: #005e68; text-underline-offset: .22em; font-weight: 600 }
+a:hover, a:focus { color: #933d12 }
+h1, h2, dt { line-height: 1.22; text-wrap: balance }
+h1 { margin: 1.7rem 0 .4rem; font: bold clamp(2rem,4vw,3rem)/1.12 Georgia,serif }
+h2, dt { font-size: 1.28rem; font-weight: 650; margin: 0 }
+.location, .category { color: #356359; margin: .25rem 0 1rem; font-weight: 600 }
+main { margin-top: 2rem; border-top: 2px solid #28695d }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap: 1rem; margin-top: 1rem }
+article, section, main > dl, ol > li { padding: 1.4rem 0; border-bottom: 1px solid #bdceca }
+.grid article, .card { padding: 1.4rem; background: white; border: 1px solid #ccdad7; border-radius: .5rem }
+.grid a { display: block }
+section { max-width: 72ch; font: 1.15rem/1.7 Georgia,serif }
+section h2 { font-family: system-ui,sans-serif }
+dd { margin: .35rem 0 0 }
+.card dl { display: grid; grid-template-columns: minmax(9rem,22%) 1fr; gap: .75rem }
+.card dt { color: #385456; font-size: 1rem }
+.card dd { margin: 0 }
+table, .card { margin: 1.2rem 0 }
+table { width: 100%; border-collapse: collapse; background: white }
+th, td { padding: .75rem; text-align: left; vertical-align: top; border: 1px solid #cfdbd9 }
+thead { background: #174e50; color: white }
+tbody th { width: 26% }
+tbody tr:nth-child(even) { background: #eaf1f0 }
+:target { outline: 3px solid #aa5709; outline-offset: 2px }

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "input_dir": "data/ground_truth",
+  "site_root": "websites",
+  "evaluation_dir": "data/website_truth",
+  "seed": 20261218,
+  "fiction_notice": "Synthetic demonstration inventory. All facility identities, locations as facility assignments, and equipment configurations are fictional. Commercial product labels do not imply verified specifications or endorsement.",
+  "site_count": 8,
+  "listing_count": 246,
+  "required_fields": [
+    "illumination",
+    "wavelengths",
+    "camera",
+    "other_detector",
+    "objectives"
+  ],
+  "technology_visibility": "listing_category_only",
+  "reporting_policy": {
+    "Reported": "render complete value in natural human-readable format",
+    "Explicitly no": "render unambiguous explicit absence",
+    "Not reported": "omit the entire field without placeholders",
+    "Not applicable": "render explicit non-applicability without value"
+  },
+  "facilities": [
+    {
+      "facility_id": "S01",
+      "slug": "aurora",
+      "html_layout": "tables",
+      "expected_listings": 35,
+      "template": "table_rows",
+      "style": "Simple equipment table; multiline cells and grouped column headers."
+    },
+    {
+      "facility_id": "S02",
+      "slug": "meridian",
+      "html_layout": "cards_detail_pages",
+      "expected_listings": 28,
+      "template": "cards_detail",
+      "style": "Catalogue cards link to separate authoritative detail pages; varied punctuation."
+    },
+    {
+      "facility_id": "S03",
+      "slug": "helix",
+      "html_layout": "technology_categories",
+      "expected_listings": 48,
+      "template": "category_pages",
+      "style": "Category index links to technology pages; each listing appears in its assigned category."
+    },
+    {
+      "facility_id": "S04",
+      "slug": "nova",
+      "html_layout": "free_text",
+      "expected_listings": 21,
+      "template": "paragraph_sections",
+      "style": "Instrument headings followed by natural prose, irregular separators and units."
+    },
+    {
+      "facility_id": "S05",
+      "slug": "atlas",
+      "html_layout": "definition_lists_nested_tables",
+      "expected_listings": 33,
+      "template": "definition_lists",
+      "style": "Definition lists plus nested technical tables, varied units and abbreviations."
+    },
+    {
+      "facility_id": "S06",
+      "slug": "horizon",
+      "html_layout": "instrument_pages",
+      "expected_listings": 16,
+      "template": "instrument_pages",
+      "style": "Index links to individual EM listing pages; optical groups explicitly non-applicable."
+    },
+    {
+      "facility_id": "S07",
+      "slug": "prism",
+      "html_layout": "paginated_catalogue",
+      "expected_listings": 25,
+      "template": "pagination",
+      "style": "Five listing pages of five entries; real next/previous links; manufacturer aliases and abbreviations.",
+      "page_size": 5
+    },
+    {
+      "facility_id": "S08",
+      "slug": "spectrum",
+      "html_layout": "mixed_html",
+      "expected_listings": 40,
+      "template": "mixed",
+      "style": "Alternate tables, cards and prose sections in a deterministic cycle."
+    }
+  ],
+  "expected_status_counts": {
+    "Reported": 651,
+    "Not reported": 326,
+    "Explicitly no": 161,
+    "Not applicable": 92
+  },
+  "expected_visible_equipment_technology_associations": 236,
+  "expected_supported_equipment_technology_associations": 342,
+  "expected_documented_instrument_field_groups": 731,
+  "expected_applicable_instrument_field_groups": 996,
+  "ground_truth_sha256": {
+    "facilities.csv": "f1118c74c2af505d7e36e9a060dc746c45d281d811cde5423de06e5099da12b1",
+    "equipment_truth.csv": "fdbafa58a188f012017b48732718ae96cc36273f8adb4803014ee30afe0d1bb6",
+    "listing_truth.csv": "99c018c46f281eb48b13c9320166dc5bafec03da0f28771d190e35b4d8fac554",
+    "reporting_truth.csv": "095de7a66e5b3e21c0007ea252c84056b307e6eb933683cf69c30a71d3f1c348"
+  }
+}
