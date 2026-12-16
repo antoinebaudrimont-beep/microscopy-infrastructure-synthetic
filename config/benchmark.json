@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "baseline_input_dir": "build/stage3",
+  "output_dir": "build/stage5",
+  "fields": [
+    "illumination",
+    "wavelengths",
+    "camera",
+    "other_detector",
+    "objectives"
+  ],
+  "statuses": [
+    "Reported",
+    "Explicitly no",
+    "Not reported",
+    "Not applicable"
+  ],
+  "fixture_inputs": "benchmark_fixtures/metadata_inputs.csv",
+  "fixture_gold": "benchmark_fixtures/metadata_gold.csv",
+  "cohort_counts": {
+    "control": 20,
+    "format_variant": 20,
+    "unseen_wording": 20,
+    "invalid": 10
+  },
+  "baseline_listing_count": 246,
+  "baseline_field_count": 1230,
+  "baseline_equipment_count": 216,
+  "baseline_equipment_field_count": 1080,
+  "baseline_technology_pairs": 236,
+  "timing_repetitions": 5,
+  "fixture_sha256": {
+    "metadata_inputs.csv": "11dfd30965ac34fe5a73bfe852aded2ffa5cac8e3bc6714cd73f8f963ee1a5e5",
+    "metadata_gold.csv": "b833328eea587c2a8b1170660c9956fa440ba90501d6ff68799cbb2327debc91"
+  },
+  "frozen_sha256": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acquisition.py": "b4d9db44915c215a4cd5c1153a4c67668e67c5cc9ea8f495d1273c0a9f4dcbec",
+    "src/inventory.py": "555259001ff7eed57f09a5bb66f576c844dad336218113a94916f701c84e1bf4",
+    "src/metadata.py": "d92f7354876d29b4649b4f6271ba1928207c7f29bec4d4ac6e2710d8ace3f375",
+    "src/transport.py": "ee3efad7ed5860cb5b2dc89c332917a2755e828ac3fae4baceeea66fb389cf90",
+    "src/visualization/__init__.py": "8966f3270c5404d9f8d044164686014eced0e3a92c1c56dc092a3ee6321f161a",
+    "src/visualization/charts.py": "1d9507df22726ed6b2bf30bde3434e02e3866b20cf8bc943c4375586eb3544bc",
+    "src/visualization/geography.py": "f714a68d4aa66c07d7cf12e05cee22f7a723e5aeb7b70b447fa70743b6222b76",
+    "src/visualization/render.py": "b50e8f66f3893ddc543c686eef7fb1d59650709be267681e71c004566f6d639c",
+    "src/visualization/tables.py": "fdc10c5a8e3c78a9afa0fb1075ed31cd0231e3f60f5aed8e3f31ee9d5f041d41",
+    "build/stage4/figures/figure1_europe_facilities.pdf": "89f62bb3c535fe014efd4e241d297882d13f1bbf2b7e7eb503617b89240bfafe",
+    "build/stage4/figures/figure1_europe_facilities.png": "b47478e77baea9e4045d9533fda09b7dcb2d999f85c7ccfe1f46ea674b532fbf",
+    "build/stage4/figures/figure2_technologies_by_facility.pdf": "cbe1eaeee175f430f800489bfac7ba785cea886c8ec2ec4b240626dc2c9894d5",
+    "build/stage4/figures/figure2_technologies_by_facility.png": "6c29fd0d5bfa0489d6793c8c87271fc3735221f41e339c197a6b42ac36432e17",
+    "build/stage4/figures/figure3_technologies_percentage_by_facility.pdf": "61abb46c56b338a13f5ce969d049750cb7c0f44d5f039b08853717a383832605",
+    "build/stage4/figures/figure3_technologies_percentage_by_facility.png": "e2015a4c78aaed5814ca0dc57aff359c43422c38a8c69f05fb9556bebf9ba2a4",
+    "build/stage4/figures/figure4_manufacturer_distribution.pdf": "04ae2da7ea13a7431cf665ea1e6551aea0d5dc766b1764b6fd8193229e6a503e",
+    "build/stage4/figures/figure4_manufacturer_distribution.png": "2e6d15d33ecc975eb0c0f41985e4dac02abec83757606a49a0d68763a426da3b",
+    "build/stage4/figures/figure5_metadata_completeness.pdf": "d9b251472347b76d1bb853e3780aea428b61d53c4c6262f4b5521a3cb64b077f",
+    "build/stage4/figures/figure5_metadata_completeness.png": "4fef057298e45409e9b1d030144ae01458dfda723e9d54d8f7364daf2d9190cf",
+    "build/stage4/tables/facility_counts.csv": "2a40e247f798d7426c8fb687d7a880860c3e18b513c7c97fb965f3f93f6d78df",
+    "build/stage4/tables/manufacturer_by_facility.csv": "cb0a9e6f0d991a363b3f199c2039e9b63815772a9b7a6fa09ac700baf90d5b89",
+    "build/stage4/tables/metadata_by_facility.csv": "2704209229de1e1ac0d1e025f749e356e6f81a83e0ed829f23c616039d7fb5f4",
+    "build/stage4/tables/technology_by_facility.csv": "af48fe96ea38fccff10f30a8697eb147bd517bd78ac947e084432f6cecc58a24",
+    "build/stage3/crawl_log.csv": "c624332ff905874a622c6589e271e290d054dba88d1c2e35e0c2bfb66b597f49",
+    "build/stage3/equipment.csv": "fa70be45712887b3f7a2b92e3291041d1b325a26368c41c088036c0990b5ad78",
+    "build/stage3/equipment_mapping.csv": "39a4722f51878e960b85905bd426c1ce6963a01a980b786963e914e4e957ae09",
+    "build/stage3/equipment_metadata.csv": "e92a3a0837d08d4d1d890344e33ac27d7c25a694e93057e27a892447d9b74813",
+    "build/stage3/facilities.csv": "7cf8515a689bdc1989b3a0cdb2307997ec98e3eeeb10cf24bbcaa8684dff3b09",
+    "build/stage3/listing_metadata.csv": "dc3844a873386cb3edac5a8116e76af945e040a89fef8c8f28ca6554946ba85b",
+    "build/stage3/normalized_listings.csv": "940664943995f6d3ed23d2dc009d0b83cfe5d9b3aca6a15ebc98f9a8090ba3d4",
+    "build/stage3/raw_listings.csv": "2f6efd363b97647cee8c1857becf645301fe5463236618adfb5a86e3b0fbd5e4",
+    "build/stage3/technology_associations.csv": "0b298d11b6097f4cd29812b7c38aadd27cd70fda0abba834c04f5243a12d6469"
+  }
+}

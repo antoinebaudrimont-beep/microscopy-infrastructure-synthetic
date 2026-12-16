@@ -56,3 +56,13 @@ python create_figures.py --config config/visualization.json --input-dir build/st
 ```
 
 The runner verifies all nine hashes before and after generation. It writes four plotting tables and five synthetic figures in PNG and PDF, using the [bundled map](assets/NOTICES.md) offline. Use a new direct child such as `build/stage4-repeat` for another run. See the [Stage 4 review](docs/stage_4_review.md) for the figures, denominators and acceptance checks. Work stops here for Antoine's review.
+
+## Stage 5 rule-based benchmark
+
+The [Stage 5 review](docs/stage_5_review.md) reports 1,230/1,230 exact baseline fields and 200/300 exact valid challenge fields. The frozen extractor rejected all 20 unseen paraphrases and all 10 invalid cases. Run the offline benchmark from the project root using a fresh direct child of `build/`.
+
+```sh
+python run_benchmark.py --config config/benchmark.json --build-dir build/stage5-repeat
+```
+
+See the [specification](docs/stage_5_specification.md) and [delivered metrics](build/stage5/cohort_metrics.csv). Work stops at Stage 5 review.

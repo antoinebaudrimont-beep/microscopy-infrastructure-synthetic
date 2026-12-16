@@ -1,0 +1,311 @@
+case_id,field,status,value_json,expected_disposition
+B01-control,illumination,Reported,"[""Multichannel LED""]",extract
+B01-control,wavelengths,Not reported,,extract
+B01-control,camera,Not reported,,extract
+B01-control,other_detector,Not reported,,extract
+B01-control,objectives,Not reported,,extract
+B01-format_variant,illumination,Reported,"[""Multichannel LED""]",extract
+B01-format_variant,wavelengths,Not reported,,extract
+B01-format_variant,camera,Not reported,,extract
+B01-format_variant,other_detector,Not reported,,extract
+B01-format_variant,objectives,Not reported,,extract
+B01-unseen_wording,illumination,Reported,"[""Multichannel LED""]",extract
+B01-unseen_wording,wavelengths,Not reported,,extract
+B01-unseen_wording,camera,Not reported,,extract
+B01-unseen_wording,other_detector,Not reported,,extract
+B01-unseen_wording,objectives,Not reported,,extract
+B02-control,illumination,Reported,"[""Fixed laser"",""Depletion laser""]",extract
+B02-control,wavelengths,Not reported,,extract
+B02-control,camera,Not reported,,extract
+B02-control,other_detector,Not reported,,extract
+B02-control,objectives,Not reported,,extract
+B02-format_variant,illumination,Reported,"[""Fixed laser"",""Depletion laser""]",extract
+B02-format_variant,wavelengths,Not reported,,extract
+B02-format_variant,camera,Not reported,,extract
+B02-format_variant,other_detector,Not reported,,extract
+B02-format_variant,objectives,Not reported,,extract
+B02-unseen_wording,illumination,Reported,"[""Fixed laser"",""Depletion laser""]",extract
+B02-unseen_wording,wavelengths,Not reported,,extract
+B02-unseen_wording,camera,Not reported,,extract
+B02-unseen_wording,other_detector,Not reported,,extract
+B02-unseen_wording,objectives,Not reported,,extract
+B03-control,illumination,Not reported,,extract
+B03-control,wavelengths,Not reported,,extract
+B03-control,camera,Reported,"[""sCMOS""]",extract
+B03-control,other_detector,Not reported,,extract
+B03-control,objectives,Not reported,,extract
+B03-format_variant,illumination,Not reported,,extract
+B03-format_variant,wavelengths,Not reported,,extract
+B03-format_variant,camera,Reported,"[""sCMOS""]",extract
+B03-format_variant,other_detector,Not reported,,extract
+B03-format_variant,objectives,Not reported,,extract
+B03-unseen_wording,illumination,Not reported,,extract
+B03-unseen_wording,wavelengths,Not reported,,extract
+B03-unseen_wording,camera,Reported,"[""sCMOS""]",extract
+B03-unseen_wording,other_detector,Not reported,,extract
+B03-unseen_wording,objectives,Not reported,,extract
+B04-control,illumination,Not applicable,,extract
+B04-control,wavelengths,Not reported,,extract
+B04-control,camera,Not reported,,extract
+B04-control,other_detector,Not reported,,extract
+B04-control,objectives,Not reported,,extract
+B04-format_variant,illumination,Not applicable,,extract
+B04-format_variant,wavelengths,Not reported,,extract
+B04-format_variant,camera,Not reported,,extract
+B04-format_variant,other_detector,Not reported,,extract
+B04-format_variant,objectives,Not reported,,extract
+B04-unseen_wording,illumination,Not applicable,,extract
+B04-unseen_wording,wavelengths,Not reported,,extract
+B04-unseen_wording,camera,Not reported,,extract
+B04-unseen_wording,other_detector,Not reported,,extract
+B04-unseen_wording,objectives,Not reported,,extract
+B05-control,illumination,Not reported,,extract
+B05-control,wavelengths,Reported,"{""excitation_nm"":[405,488,561],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}",extract
+B05-control,camera,Not reported,,extract
+B05-control,other_detector,Not reported,,extract
+B05-control,objectives,Not reported,,extract
+B05-format_variant,illumination,Not reported,,extract
+B05-format_variant,wavelengths,Reported,"{""excitation_nm"":[405,488,561],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}",extract
+B05-format_variant,camera,Not reported,,extract
+B05-format_variant,other_detector,Not reported,,extract
+B05-format_variant,objectives,Not reported,,extract
+B05-unseen_wording,illumination,Not reported,,extract
+B05-unseen_wording,wavelengths,Reported,"{""excitation_nm"":[405,488,561],""excitation_ranges_nm"":[],""sted_depletion_nm"":[]}",extract
+B05-unseen_wording,camera,Not reported,,extract
+B05-unseen_wording,other_detector,Not reported,,extract
+B05-unseen_wording,objectives,Not reported,,extract
+B06-control,illumination,Not reported,,extract
+B06-control,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}",extract
+B06-control,camera,Not reported,,extract
+B06-control,other_detector,Not reported,,extract
+B06-control,objectives,Not reported,,extract
+B06-format_variant,illumination,Not reported,,extract
+B06-format_variant,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}",extract
+B06-format_variant,camera,Not reported,,extract
+B06-format_variant,other_detector,Not reported,,extract
+B06-format_variant,objectives,Not reported,,extract
+B06-unseen_wording,illumination,Not reported,,extract
+B06-unseen_wording,wavelengths,Reported,"{""excitation_nm"":[640],""excitation_ranges_nm"":[],""sted_depletion_nm"":[775]}",extract
+B06-unseen_wording,camera,Not reported,,extract
+B06-unseen_wording,other_detector,Not reported,,extract
+B06-unseen_wording,objectives,Not reported,,extract
+B07-control,illumination,Not reported,,extract
+B07-control,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[720,960]],""sted_depletion_nm"":[]}",extract
+B07-control,camera,Not reported,,extract
+B07-control,other_detector,Not reported,,extract
+B07-control,objectives,Not reported,,extract
+B07-format_variant,illumination,Not reported,,extract
+B07-format_variant,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[720,960]],""sted_depletion_nm"":[]}",extract
+B07-format_variant,camera,Not reported,,extract
+B07-format_variant,other_detector,Not reported,,extract
+B07-format_variant,objectives,Not reported,,extract
+B07-unseen_wording,illumination,Not reported,,extract
+B07-unseen_wording,wavelengths,Reported,"{""excitation_nm"":[],""excitation_ranges_nm"":[[720,960]],""sted_depletion_nm"":[]}",extract
+B07-unseen_wording,camera,Not reported,,extract
+B07-unseen_wording,other_detector,Not reported,,extract
+B07-unseen_wording,objectives,Not reported,,extract
+B08-control,illumination,Not reported,,extract
+B08-control,wavelengths,Explicitly no,,extract
+B08-control,camera,Not reported,,extract
+B08-control,other_detector,Not reported,,extract
+B08-control,objectives,Not reported,,extract
+B08-format_variant,illumination,Not reported,,extract
+B08-format_variant,wavelengths,Explicitly no,,extract
+B08-format_variant,camera,Not reported,,extract
+B08-format_variant,other_detector,Not reported,,extract
+B08-format_variant,objectives,Not reported,,extract
+B08-unseen_wording,illumination,Not reported,,extract
+B08-unseen_wording,wavelengths,Explicitly no,,extract
+B08-unseen_wording,camera,Not reported,,extract
+B08-unseen_wording,other_detector,Not reported,,extract
+B08-unseen_wording,objectives,Not reported,,extract
+B09-control,illumination,Not reported,,extract
+B09-control,wavelengths,Not reported,,extract
+B09-control,camera,Reported,"[""sCMOS""]",extract
+B09-control,other_detector,Not reported,,extract
+B09-control,objectives,Not reported,,extract
+B09-format_variant,illumination,Not reported,,extract
+B09-format_variant,wavelengths,Not reported,,extract
+B09-format_variant,camera,Reported,"[""sCMOS""]",extract
+B09-format_variant,other_detector,Not reported,,extract
+B09-format_variant,objectives,Not reported,,extract
+B09-unseen_wording,illumination,Not reported,,extract
+B09-unseen_wording,wavelengths,Not reported,,extract
+B09-unseen_wording,camera,Reported,"[""sCMOS""]",extract
+B09-unseen_wording,other_detector,Not reported,,extract
+B09-unseen_wording,objectives,Not reported,,extract
+B10-control,illumination,Not reported,,extract
+B10-control,wavelengths,Not reported,,extract
+B10-control,camera,Explicitly no,,extract
+B10-control,other_detector,Not reported,,extract
+B10-control,objectives,Not reported,,extract
+B10-format_variant,illumination,Not reported,,extract
+B10-format_variant,wavelengths,Not reported,,extract
+B10-format_variant,camera,Explicitly no,,extract
+B10-format_variant,other_detector,Not reported,,extract
+B10-format_variant,objectives,Not reported,,extract
+B10-unseen_wording,illumination,Not reported,,extract
+B10-unseen_wording,wavelengths,Not reported,,extract
+B10-unseen_wording,camera,Explicitly no,,extract
+B10-unseen_wording,other_detector,Not reported,,extract
+B10-unseen_wording,objectives,Not reported,,extract
+B11-control,illumination,Reported,"[""Fixed laser""]",extract
+B11-control,wavelengths,Not reported,,extract
+B11-control,camera,Not reported,,extract
+B11-control,other_detector,Not reported,,extract
+B11-control,objectives,Not reported,,extract
+B11-format_variant,illumination,Reported,"[""Fixed laser""]",extract
+B11-format_variant,wavelengths,Not reported,,extract
+B11-format_variant,camera,Not reported,,extract
+B11-format_variant,other_detector,Not reported,,extract
+B11-format_variant,objectives,Not reported,,extract
+B11-unseen_wording,illumination,Reported,"[""Fixed laser""]",extract
+B11-unseen_wording,wavelengths,Not reported,,extract
+B11-unseen_wording,camera,Not reported,,extract
+B11-unseen_wording,other_detector,Not reported,,extract
+B11-unseen_wording,objectives,Not reported,,extract
+B12-control,illumination,Not reported,,extract
+B12-control,wavelengths,Not reported,,extract
+B12-control,camera,Not applicable,,extract
+B12-control,other_detector,Not reported,,extract
+B12-control,objectives,Not reported,,extract
+B12-format_variant,illumination,Not reported,,extract
+B12-format_variant,wavelengths,Not reported,,extract
+B12-format_variant,camera,Not applicable,,extract
+B12-format_variant,other_detector,Not reported,,extract
+B12-format_variant,objectives,Not reported,,extract
+B12-unseen_wording,illumination,Not reported,,extract
+B12-unseen_wording,wavelengths,Not reported,,extract
+B12-unseen_wording,camera,Not applicable,,extract
+B12-unseen_wording,other_detector,Not reported,,extract
+B12-unseen_wording,objectives,Not reported,,extract
+B13-control,illumination,Not reported,,extract
+B13-control,wavelengths,Not reported,,extract
+B13-control,camera,Not reported,,extract
+B13-control,other_detector,Reported,"[""PMT""]",extract
+B13-control,objectives,Not reported,,extract
+B13-format_variant,illumination,Not reported,,extract
+B13-format_variant,wavelengths,Not reported,,extract
+B13-format_variant,camera,Not reported,,extract
+B13-format_variant,other_detector,Reported,"[""PMT""]",extract
+B13-format_variant,objectives,Not reported,,extract
+B13-unseen_wording,illumination,Not reported,,extract
+B13-unseen_wording,wavelengths,Not reported,,extract
+B13-unseen_wording,camera,Not reported,,extract
+B13-unseen_wording,other_detector,Reported,"[""PMT""]",extract
+B13-unseen_wording,objectives,Not reported,,extract
+B14-control,illumination,Not reported,,extract
+B14-control,wavelengths,Not reported,,extract
+B14-control,camera,Not reported,,extract
+B14-control,other_detector,Reported,"[""Electron imaging sensor""]",extract
+B14-control,objectives,Not reported,,extract
+B14-format_variant,illumination,Not reported,,extract
+B14-format_variant,wavelengths,Not reported,,extract
+B14-format_variant,camera,Not reported,,extract
+B14-format_variant,other_detector,Reported,"[""Electron imaging sensor""]",extract
+B14-format_variant,objectives,Not reported,,extract
+B14-unseen_wording,illumination,Not reported,,extract
+B14-unseen_wording,wavelengths,Not reported,,extract
+B14-unseen_wording,camera,Not reported,,extract
+B14-unseen_wording,other_detector,Reported,"[""Electron imaging sensor""]",extract
+B14-unseen_wording,objectives,Not reported,,extract
+B15-control,illumination,Not reported,,extract
+B15-control,wavelengths,Not reported,,extract
+B15-control,camera,Not reported,,extract
+B15-control,other_detector,Explicitly no,,extract
+B15-control,objectives,Not reported,,extract
+B15-format_variant,illumination,Not reported,,extract
+B15-format_variant,wavelengths,Not reported,,extract
+B15-format_variant,camera,Not reported,,extract
+B15-format_variant,other_detector,Explicitly no,,extract
+B15-format_variant,objectives,Not reported,,extract
+B15-unseen_wording,illumination,Not reported,,extract
+B15-unseen_wording,wavelengths,Not reported,,extract
+B15-unseen_wording,camera,Not reported,,extract
+B15-unseen_wording,other_detector,Explicitly no,,extract
+B15-unseen_wording,objectives,Not reported,,extract
+B16-control,illumination,Not reported,,extract
+B16-control,wavelengths,Not reported,,extract
+B16-control,camera,Reported,"[""CMOS""]",extract
+B16-control,other_detector,Not reported,,extract
+B16-control,objectives,Not reported,,extract
+B16-format_variant,illumination,Not reported,,extract
+B16-format_variant,wavelengths,Not reported,,extract
+B16-format_variant,camera,Reported,"[""CMOS""]",extract
+B16-format_variant,other_detector,Not reported,,extract
+B16-format_variant,objectives,Not reported,,extract
+B16-unseen_wording,illumination,Not reported,,extract
+B16-unseen_wording,wavelengths,Not reported,,extract
+B16-unseen_wording,camera,Reported,"[""CMOS""]",extract
+B16-unseen_wording,other_detector,Not reported,,extract
+B16-unseen_wording,objectives,Not reported,,extract
+B17-control,illumination,Not reported,,extract
+B17-control,wavelengths,Not reported,,extract
+B17-control,camera,Not reported,,extract
+B17-control,other_detector,Not reported,,extract
+B17-control,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]",extract
+B17-format_variant,illumination,Not reported,,extract
+B17-format_variant,wavelengths,Not reported,,extract
+B17-format_variant,camera,Not reported,,extract
+B17-format_variant,other_detector,Not reported,,extract
+B17-format_variant,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]",extract
+B17-unseen_wording,illumination,Not reported,,extract
+B17-unseen_wording,wavelengths,Not reported,,extract
+B17-unseen_wording,camera,Not reported,,extract
+B17-unseen_wording,other_detector,Not reported,,extract
+B17-unseen_wording,objectives,Reported,"[{""magnification"":20,""numerical_aperture"":0.75,""immersion_medium"":""air""},{""magnification"":63,""numerical_aperture"":1.4,""immersion_medium"":""oil""}]",extract
+B18-control,illumination,Not reported,,extract
+B18-control,wavelengths,Not reported,,extract
+B18-control,camera,Not reported,,extract
+B18-control,other_detector,Not reported,,extract
+B18-control,objectives,Reported,"[{""magnification"":25,""numerical_aperture"":1.05,""immersion_medium"":""water""}]",extract
+B18-format_variant,illumination,Not reported,,extract
+B18-format_variant,wavelengths,Not reported,,extract
+B18-format_variant,camera,Not reported,,extract
+B18-format_variant,other_detector,Not reported,,extract
+B18-format_variant,objectives,Reported,"[{""magnification"":25,""numerical_aperture"":1.05,""immersion_medium"":""water""}]",extract
+B18-unseen_wording,illumination,Not reported,,extract
+B18-unseen_wording,wavelengths,Not reported,,extract
+B18-unseen_wording,camera,Not reported,,extract
+B18-unseen_wording,other_detector,Not reported,,extract
+B18-unseen_wording,objectives,Reported,"[{""magnification"":25,""numerical_aperture"":1.05,""immersion_medium"":""water""}]",extract
+B19-control,illumination,Reported,"[""White LED""]",extract
+B19-control,wavelengths,Not reported,,extract
+B19-control,camera,Not reported,,extract
+B19-control,other_detector,Not reported,,extract
+B19-control,objectives,Not reported,,extract
+B19-format_variant,illumination,Reported,"[""White LED""]",extract
+B19-format_variant,wavelengths,Not reported,,extract
+B19-format_variant,camera,Not reported,,extract
+B19-format_variant,other_detector,Not reported,,extract
+B19-format_variant,objectives,Not reported,,extract
+B19-unseen_wording,illumination,Reported,"[""White LED""]",extract
+B19-unseen_wording,wavelengths,Not reported,,extract
+B19-unseen_wording,camera,Not reported,,extract
+B19-unseen_wording,other_detector,Not reported,,extract
+B19-unseen_wording,objectives,Not reported,,extract
+B20-control,illumination,Not reported,,extract
+B20-control,wavelengths,Not reported,,extract
+B20-control,camera,Not reported,,extract
+B20-control,other_detector,Not reported,,extract
+B20-control,objectives,Not applicable,,extract
+B20-format_variant,illumination,Not reported,,extract
+B20-format_variant,wavelengths,Not reported,,extract
+B20-format_variant,camera,Not reported,,extract
+B20-format_variant,other_detector,Not reported,,extract
+B20-format_variant,objectives,Not applicable,,extract
+B20-unseen_wording,illumination,Not reported,,extract
+B20-unseen_wording,wavelengths,Not reported,,extract
+B20-unseen_wording,camera,Not reported,,extract
+B20-unseen_wording,other_detector,Not reported,,extract
+B20-unseen_wording,objectives,Not applicable,,extract
+X01,illumination,,,reject_or_review
+X02,illumination,,,reject_or_review
+X03,wavelengths,,,reject_or_review
+X04,wavelengths,,,reject_or_review
+X05,camera,,,reject_or_review
+X06,camera,,,reject_or_review
+X07,other_detector,,,reject_or_review
+X08,other_detector,,,reject_or_review
+X09,objectives,,,reject_or_review
+X10,objectives,,,reject_or_review

@@ -1,0 +1,71 @@
+case_id,base_case_id,cohort,target_field,technical_text_raw
+B01-control,B01,control,illumination,Illumination Multichannel LED
+B01-format_variant,B01,format_variant,illumination,Illumination:  Multichannel LED
+B01-unseen_wording,B01,unseen_wording,illumination,Excitation light is provided by a multichannel LED source.
+B02-control,B02,control,illumination,"Illumination Fixed laser, Depletion laser"
+B02-format_variant,B02,format_variant,illumination,Illumination — Fixed laser / Depletion laser
+B02-unseen_wording,B02,unseen_wording,illumination,The imaging path has a fixed excitation laser and a separate depletion laser.
+B03-control,B03,control,illumination,Optical camera sCMOS
+B03-format_variant,B03,format_variant,illumination,Optical camera: s-CMOS
+B03-unseen_wording,B03,unseen_wording,illumination,Images are recorded with an sCMOS camera.
+B04-control,B04,control,illumination,Illumination Not applicable to electron microscopy
+B04-format_variant,B04,format_variant,illumination,Illumination: Not applicable to electron microscopy
+B04-unseen_wording,B04,unseen_wording,illumination,Optical illumination is not applicable to this electron microscope.
+B05-control,B05,control,wavelengths,"Wavelengths Discrete excitation = 405 nm, 488 nm, 561 nm"
+B05-format_variant,B05,format_variant,wavelengths,Wavelengths: Discrete excitation: 0.405 µm / 0.488 µm / 0.561 µm
+B05-unseen_wording,B05,unseen_wording,wavelengths,"Three excitation lines are available at 405, 488 and 561 nm."
+B06-control,B06,control,wavelengths,Wavelengths Discrete excitation = 640 nm; STED depletion = 775 nm
+B06-format_variant,B06,format_variant,wavelengths,Wavelengths: Discrete excitation: 0.640 µm · STED depletion: 0.775 µm
+B06-unseen_wording,B06,unseen_wording,wavelengths,Excitation is at 640 nm; the separate STED depletion beam is at 775 nm with nominal power 500 mW.
+B07-control,B07,control,wavelengths,Wavelengths Continuous excitation tuning = 720–960 nm
+B07-format_variant,B07,format_variant,wavelengths,Wavelengths: Continuous excitation tuning: 0.720 µm - 0.960 µm
+B07-unseen_wording,B07,unseen_wording,wavelengths,The excitation laser can be tuned continuously from 720 to 960 nm.
+B08-control,B08,control,wavelengths,Wavelengths No discrete or tunable fluorescence excitation or STED depletion wavelengths
+B08-format_variant,B08,format_variant,wavelengths,Wavelengths: No discrete or tunable fluorescence excitation or STED depletion wavelengths
+B08-unseen_wording,B08,unseen_wording,wavelengths,No discrete or tunable fluorescence excitation wavelengths or STED depletion wavelengths are provided.
+B09-control,B09,control,camera,Optical camera sCMOS
+B09-format_variant,B09,format_variant,camera,Optical camera: s-CMOS
+B09-unseen_wording,B09,unseen_wording,camera,The optical image sensor is an sCMOS camera.
+B10-control,B10,control,camera,Optical camera No optical camera installed
+B10-format_variant,B10,format_variant,camera,Optical camera — No optical camera installed
+B10-unseen_wording,B10,unseen_wording,camera,There is no camera in the optical imaging path.
+B11-control,B11,control,camera,Illumination Fixed laser
+B11-format_variant,B11,format_variant,camera,Illumination: Fixed laser
+B11-unseen_wording,B11,unseen_wording,camera,Illumination is supplied by a fixed laser.
+B12-control,B12,control,camera,Optical camera Not applicable to electron microscopy
+B12-format_variant,B12,format_variant,camera,Optical camera: Not applicable to electron microscopy
+B12-unseen_wording,B12,unseen_wording,camera,The optical-camera field is not applicable for this electron microscope.
+B13-control,B13,control,other_detector,Other detectors PMT
+B13-format_variant,B13,format_variant,other_detector,Other detectors: PMT
+B13-unseen_wording,B13,unseen_wording,other_detector,The additional detector is a photomultiplier tube (PMT).
+B14-control,B14,control,other_detector,Other detectors Electron imaging sensor
+B14-format_variant,B14,format_variant,other_detector,Other detectors: Electron imaging sensor
+B14-unseen_wording,B14,unseen_wording,other_detector,Electron images are collected with an electron imaging sensor (non-optical detector).
+B15-control,B15,control,other_detector,Other detectors No additional detectors
+B15-format_variant,B15,format_variant,other_detector,Other detectors — No additional detectors
+B15-unseen_wording,B15,unseen_wording,other_detector,No additional detector is installed.
+B16-control,B16,control,other_detector,Optical camera CMOS
+B16-format_variant,B16,format_variant,other_detector,Optical camera: CMOS
+B16-unseen_wording,B16,unseen_wording,other_detector,A CMOS optical camera records the images.
+B17-control,B17,control,objectives,Objectives 20x air (NA 0.75) + 63x oil (NA 1.4)
+B17-format_variant,B17,format_variant,objectives,"Objectives: 20×, NA=0.75, air + 63×, NA=1.4, oil"
+B17-unseen_wording,B17,unseen_wording,objectives,"Available objectives: 20x dry, NA 0.75; 63x oil immersion, NA 1.40."
+B18-control,B18,control,objectives,Objectives 25x water (NA 1.05)
+B18-format_variant,B18,format_variant,objectives,Objectives — 25× / NA=1.05 / water
+B18-unseen_wording,B18,unseen_wording,objectives,A 25x water-immersion objective has numerical aperture 1.05.
+B19-control,B19,control,objectives,Illumination White LED
+B19-format_variant,B19,format_variant,objectives,Illumination: White LED
+B19-unseen_wording,B19,unseen_wording,objectives,White LED illumination is provided.
+B20-control,B20,control,objectives,Objectives Not applicable to electron microscopy
+B20-format_variant,B20,format_variant,objectives,Objectives: Not applicable to electron microscopy
+B20-unseen_wording,B20,unseen_wording,objectives,Optical objective specifications do not apply to this electron microscope.
+X01,X01,invalid,illumination,Illumination Fixed laser Illumination White LED
+X02,X02,invalid,illumination,Illumination
+X03,X03,invalid,wavelengths,Wavelengths Continuous excitation tuning = 960–720 nm
+X04,X04,invalid,wavelengths,Wavelengths Discrete excitation = 500 mW
+X05,X05,invalid,camera,Optical camera sCMOS Optical camera No optical camera installed
+X06,X06,invalid,camera,Optical camera
+X07,X07,invalid,other_detector,Other detectors PMT Other detectors No additional detectors
+X08,X08,invalid,other_detector,Other detectors unknown
+X09,X09,invalid,objectives,Objectives 40x oil (NA 0)
+X10,X10,invalid,objectives,Objectives 20x air
