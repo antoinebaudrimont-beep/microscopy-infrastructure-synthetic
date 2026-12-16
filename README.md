@@ -46,3 +46,13 @@ python -m unittest discover -s tests -v
 The runner accepts a new or empty directory directly under `build/`. For a repeat run, choose a fresh name such as `build/stage3-repeat`. Keep [build/.gitignore](build/.gitignore) in place. The evaluator runs production in fresh directories and checks the delivered `build/stage3/` if present.
 
 See the [Stage 3 review](docs/stage_3_review.md), [output dictionary](docs/stage_3_dictionary.md) and [specification](docs/stage_3_specification.md). Stage 3 stops for Antoine's review.
+
+## Stage 4 analytical figures
+
+With the approved nine CSVs in `build/stage3/` and the [visualization dependency](requirements-visualization.txt) installed, run the following from the project root using a fresh destination.
+
+```sh
+python create_figures.py --config config/visualization.json --input-dir build/stage3 --build-dir build/stage4
+```
+
+The runner verifies all nine hashes before and after generation. It writes four plotting tables and five synthetic figures in PNG and PDF, using the [bundled map](assets/NOTICES.md) offline. Use a new direct child such as `build/stage4-repeat` for another run. See the [Stage 4 review](docs/stage_4_review.md) for the figures, denominators and acceptance checks. Work stops here for Antoine's review.

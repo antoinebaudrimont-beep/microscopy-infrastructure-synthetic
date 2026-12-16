@@ -1,0 +1,481 @@
+{
+  "facilities": {
+    "atlas": 28,
+    "aurora": 32,
+    "helix": 41,
+    "horizon": 15,
+    "meridian": 24,
+    "nova": 19,
+    "prism": 22,
+    "spectrum": 35
+  },
+  "technologies": {
+    "Confocal": 47,
+    "Multiphoton": 14,
+    "Stereomicroscopy": 5,
+    "Super-resolution": 37,
+    "Light sheet": 8,
+    "Spinning disk": 35,
+    "Widefield": 40,
+    "Macroscopy": 3,
+    "Slide scanning": 16,
+    "Electron microscopy": 21,
+    "Spatial imaging": 10
+  },
+  "manufacturers": {
+    "Zeiss": 66,
+    "Femtonics": 14,
+    "Leica": 33,
+    "Miltenyi Biotec": 8,
+    "Olympus": 57,
+    "Evident": 13,
+    "FEI": 15,
+    "Akoya Biosciences": 10
+  },
+  "technology_by_facility": {
+    "aurora": {
+      "Confocal": 8,
+      "Electron microscopy": 0,
+      "Light sheet": 1,
+      "Macroscopy": 1,
+      "Multiphoton": 0,
+      "Slide scanning": 1,
+      "Spatial imaging": 0,
+      "Spinning disk": 6,
+      "Stereomicroscopy": 2,
+      "Super-resolution": 3,
+      "Widefield": 12
+    },
+    "meridian": {
+      "Confocal": 8,
+      "Electron microscopy": 0,
+      "Light sheet": 0,
+      "Macroscopy": 0,
+      "Multiphoton": 0,
+      "Slide scanning": 0,
+      "Spatial imaging": 2,
+      "Spinning disk": 5,
+      "Stereomicroscopy": 0,
+      "Super-resolution": 8,
+      "Widefield": 4
+    },
+    "helix": {
+      "Confocal": 12,
+      "Electron microscopy": 3,
+      "Light sheet": 4,
+      "Macroscopy": 0,
+      "Multiphoton": 0,
+      "Slide scanning": 5,
+      "Spatial imaging": 3,
+      "Spinning disk": 8,
+      "Stereomicroscopy": 1,
+      "Super-resolution": 8,
+      "Widefield": 3
+    },
+    "nova": {
+      "Confocal": 1,
+      "Electron microscopy": 0,
+      "Light sheet": 1,
+      "Macroscopy": 0,
+      "Multiphoton": 0,
+      "Slide scanning": 0,
+      "Spatial imaging": 0,
+      "Spinning disk": 9,
+      "Stereomicroscopy": 0,
+      "Super-resolution": 4,
+      "Widefield": 5
+    },
+    "atlas": {
+      "Confocal": 11,
+      "Electron microscopy": 0,
+      "Light sheet": 2,
+      "Macroscopy": 0,
+      "Multiphoton": 9,
+      "Slide scanning": 0,
+      "Spatial imaging": 0,
+      "Spinning disk": 1,
+      "Stereomicroscopy": 1,
+      "Super-resolution": 5,
+      "Widefield": 3
+    },
+    "horizon": {
+      "Confocal": 0,
+      "Electron microscopy": 15,
+      "Light sheet": 0,
+      "Macroscopy": 0,
+      "Multiphoton": 0,
+      "Slide scanning": 0,
+      "Spatial imaging": 0,
+      "Spinning disk": 0,
+      "Stereomicroscopy": 0,
+      "Super-resolution": 0,
+      "Widefield": 0
+    },
+    "prism": {
+      "Confocal": 2,
+      "Electron microscopy": 0,
+      "Light sheet": 0,
+      "Macroscopy": 0,
+      "Multiphoton": 0,
+      "Slide scanning": 9,
+      "Spatial imaging": 3,
+      "Spinning disk": 2,
+      "Stereomicroscopy": 0,
+      "Super-resolution": 0,
+      "Widefield": 7
+    },
+    "spectrum": {
+      "Confocal": 5,
+      "Electron microscopy": 3,
+      "Light sheet": 0,
+      "Macroscopy": 2,
+      "Multiphoton": 5,
+      "Slide scanning": 1,
+      "Spatial imaging": 2,
+      "Spinning disk": 4,
+      "Stereomicroscopy": 1,
+      "Super-resolution": 9,
+      "Widefield": 6
+    }
+  },
+  "manufacturer_by_facility": {
+    "aurora": {
+      "Akoya Biosciences": 0,
+      "Evident": 1,
+      "FEI": 0,
+      "Femtonics": 0,
+      "Leica": 2,
+      "Miltenyi Biotec": 1,
+      "Olympus": 14,
+      "Zeiss": 14
+    },
+    "meridian": {
+      "Akoya Biosciences": 2,
+      "Evident": 0,
+      "FEI": 0,
+      "Femtonics": 0,
+      "Leica": 7,
+      "Miltenyi Biotec": 0,
+      "Olympus": 6,
+      "Zeiss": 9
+    },
+    "helix": {
+      "Akoya Biosciences": 3,
+      "Evident": 3,
+      "FEI": 2,
+      "Femtonics": 0,
+      "Leica": 7,
+      "Miltenyi Biotec": 4,
+      "Olympus": 9,
+      "Zeiss": 13
+    },
+    "nova": {
+      "Akoya Biosciences": 0,
+      "Evident": 0,
+      "FEI": 0,
+      "Femtonics": 0,
+      "Leica": 4,
+      "Miltenyi Biotec": 1,
+      "Olympus": 13,
+      "Zeiss": 1
+    },
+    "atlas": {
+      "Akoya Biosciences": 0,
+      "Evident": 0,
+      "FEI": 0,
+      "Femtonics": 9,
+      "Leica": 4,
+      "Miltenyi Biotec": 2,
+      "Olympus": 2,
+      "Zeiss": 11
+    },
+    "horizon": {
+      "Akoya Biosciences": 0,
+      "Evident": 0,
+      "FEI": 12,
+      "Femtonics": 0,
+      "Leica": 0,
+      "Miltenyi Biotec": 0,
+      "Olympus": 0,
+      "Zeiss": 3
+    },
+    "prism": {
+      "Akoya Biosciences": 3,
+      "Evident": 8,
+      "FEI": 0,
+      "Femtonics": 0,
+      "Leica": 0,
+      "Miltenyi Biotec": 0,
+      "Olympus": 4,
+      "Zeiss": 7
+    },
+    "spectrum": {
+      "Akoya Biosciences": 2,
+      "Evident": 1,
+      "FEI": 1,
+      "Femtonics": 5,
+      "Leica": 9,
+      "Miltenyi Biotec": 0,
+      "Olympus": 9,
+      "Zeiss": 8
+    }
+  },
+  "metadata_by_facility": {
+    "aurora": {
+      "illumination": {
+        "Reported": 27,
+        "Explicitly no": 0,
+        "Not reported": 5,
+        "Not applicable": 0
+      },
+      "wavelengths": {
+        "Reported": 18,
+        "Explicitly no": 1,
+        "Not reported": 13,
+        "Not applicable": 0
+      },
+      "camera": {
+        "Reported": 21,
+        "Explicitly no": 8,
+        "Not reported": 3,
+        "Not applicable": 0
+      },
+      "other_detector": {
+        "Reported": 6,
+        "Explicitly no": 19,
+        "Not reported": 7,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 0,
+        "Explicitly no": 0,
+        "Not reported": 32,
+        "Not applicable": 0
+      }
+    },
+    "meridian": {
+      "illumination": {
+        "Reported": 23,
+        "Explicitly no": 0,
+        "Not reported": 1,
+        "Not applicable": 0
+      },
+      "wavelengths": {
+        "Reported": 20,
+        "Explicitly no": 0,
+        "Not reported": 4,
+        "Not applicable": 0
+      },
+      "camera": {
+        "Reported": 10,
+        "Explicitly no": 12,
+        "Not reported": 2,
+        "Not applicable": 0
+      },
+      "other_detector": {
+        "Reported": 11,
+        "Explicitly no": 11,
+        "Not reported": 2,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 23,
+        "Explicitly no": 0,
+        "Not reported": 1,
+        "Not applicable": 0
+      }
+    },
+    "helix": {
+      "illumination": {
+        "Reported": 37,
+        "Explicitly no": 0,
+        "Not reported": 1,
+        "Not applicable": 3
+      },
+      "wavelengths": {
+        "Reported": 37,
+        "Explicitly no": 1,
+        "Not reported": 0,
+        "Not applicable": 3
+      },
+      "camera": {
+        "Reported": 16,
+        "Explicitly no": 12,
+        "Not reported": 10,
+        "Not applicable": 3
+      },
+      "other_detector": {
+        "Reported": 16,
+        "Explicitly no": 19,
+        "Not reported": 6,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 34,
+        "Explicitly no": 0,
+        "Not reported": 4,
+        "Not applicable": 3
+      }
+    },
+    "nova": {
+      "illumination": {
+        "Reported": 16,
+        "Explicitly no": 0,
+        "Not reported": 3,
+        "Not applicable": 0
+      },
+      "wavelengths": {
+        "Reported": 11,
+        "Explicitly no": 0,
+        "Not reported": 8,
+        "Not applicable": 0
+      },
+      "camera": {
+        "Reported": 14,
+        "Explicitly no": 4,
+        "Not reported": 1,
+        "Not applicable": 0
+      },
+      "other_detector": {
+        "Reported": 1,
+        "Explicitly no": 7,
+        "Not reported": 11,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 13,
+        "Explicitly no": 0,
+        "Not reported": 6,
+        "Not applicable": 0
+      }
+    },
+    "atlas": {
+      "illumination": {
+        "Reported": 24,
+        "Explicitly no": 0,
+        "Not reported": 4,
+        "Not applicable": 0
+      },
+      "wavelengths": {
+        "Reported": 24,
+        "Explicitly no": 1,
+        "Not reported": 3,
+        "Not applicable": 0
+      },
+      "camera": {
+        "Reported": 4,
+        "Explicitly no": 12,
+        "Not reported": 12,
+        "Not applicable": 0
+      },
+      "other_detector": {
+        "Reported": 20,
+        "Explicitly no": 6,
+        "Not reported": 2,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 19,
+        "Explicitly no": 0,
+        "Not reported": 9,
+        "Not applicable": 0
+      }
+    },
+    "horizon": {
+      "illumination": {
+        "Reported": 0,
+        "Explicitly no": 0,
+        "Not reported": 0,
+        "Not applicable": 15
+      },
+      "wavelengths": {
+        "Reported": 0,
+        "Explicitly no": 0,
+        "Not reported": 0,
+        "Not applicable": 15
+      },
+      "camera": {
+        "Reported": 0,
+        "Explicitly no": 0,
+        "Not reported": 0,
+        "Not applicable": 15
+      },
+      "other_detector": {
+        "Reported": 9,
+        "Explicitly no": 0,
+        "Not reported": 6,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 0,
+        "Explicitly no": 0,
+        "Not reported": 0,
+        "Not applicable": 15
+      }
+    },
+    "prism": {
+      "illumination": {
+        "Reported": 13,
+        "Explicitly no": 0,
+        "Not reported": 9,
+        "Not applicable": 0
+      },
+      "wavelengths": {
+        "Reported": 14,
+        "Explicitly no": 0,
+        "Not reported": 8,
+        "Not applicable": 0
+      },
+      "camera": {
+        "Reported": 15,
+        "Explicitly no": 1,
+        "Not reported": 6,
+        "Not applicable": 0
+      },
+      "other_detector": {
+        "Reported": 0,
+        "Explicitly no": 7,
+        "Not reported": 15,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 8,
+        "Explicitly no": 0,
+        "Not reported": 14,
+        "Not applicable": 0
+      }
+    },
+    "spectrum": {
+      "illumination": {
+        "Reported": 26,
+        "Explicitly no": 0,
+        "Not reported": 6,
+        "Not applicable": 3
+      },
+      "wavelengths": {
+        "Reported": 16,
+        "Explicitly no": 1,
+        "Not reported": 15,
+        "Not applicable": 3
+      },
+      "camera": {
+        "Reported": 10,
+        "Explicitly no": 11,
+        "Not reported": 11,
+        "Not applicable": 3
+      },
+      "other_detector": {
+        "Reported": 12,
+        "Explicitly no": 13,
+        "Not reported": 10,
+        "Not applicable": 0
+      },
+      "objectives": {
+        "Reported": 17,
+        "Explicitly no": 0,
+        "Not reported": 15,
+        "Not applicable": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "input_dir": "build/stage3",
+  "output_dir": "build/stage4",
+  "frozen_stage3_sha256": {
+    "crawl_log.csv": "c624332ff905874a622c6589e271e290d054dba88d1c2e35e0c2bfb66b597f49",
+    "equipment.csv": "fa70be45712887b3f7a2b92e3291041d1b325a26368c41c088036c0990b5ad78",
+    "equipment_mapping.csv": "39a4722f51878e960b85905bd426c1ce6963a01a980b786963e914e4e957ae09",
+    "equipment_metadata.csv": "e92a3a0837d08d4d1d890344e33ac27d7c25a694e93057e27a892447d9b74813",
+    "facilities.csv": "7cf8515a689bdc1989b3a0cdb2307997ec98e3eeeb10cf24bbcaa8684dff3b09",
+    "listing_metadata.csv": "dc3844a873386cb3edac5a8116e76af945e040a89fef8c8f28ca6554946ba85b",
+    "normalized_listings.csv": "940664943995f6d3ed23d2dc009d0b83cfe5d9b3aca6a15ebc98f9a8090ba3d4",
+    "raw_listings.csv": "2f6efd363b97647cee8c1857becf645301fe5463236618adfb5a86e3b0fbd5e4",
+    "technology_associations.csv": "0b298d11b6097f4cd29812b7c38aadd27cd70fda0abba834c04f5243a12d6469"
+  },
+  "facility_order": [
+    "aurora",
+    "meridian",
+    "helix",
+    "nova",
+    "atlas",
+    "horizon",
+    "prism",
+    "spectrum"
+  ],
+  "facility_colors": {
+    "aurora": "#0072B2",
+    "meridian": "#D55E00",
+    "helix": "#009E73",
+    "nova": "#CC79A7",
+    "atlas": "#E69F00",
+    "horizon": "#56B4E9",
+    "prism": "#6B5B95",
+    "spectrum": "#595959"
+  },
+  "map_city_centers": {
+    "aurora": {
+      "latitude": 55.6761,
+      "longitude": 12.5683
+    },
+    "meridian": {
+      "latitude": 45.764,
+      "longitude": 4.8357
+    },
+    "helix": {
+      "latitude": 48.1351,
+      "longitude": 11.582
+    },
+    "nova": {
+      "latitude": 45.4642,
+      "longitude": 9.19
+    },
+    "atlas": {
+      "latitude": 50.0755,
+      "longitude": 14.4378
+    },
+    "horizon": {
+      "latitude": 38.7223,
+      "longitude": -9.1393
+    },
+    "prism": {
+      "latitude": 53.3498,
+      "longitude": -6.2603
+    },
+    "spectrum": {
+      "latitude": 52.2297,
+      "longitude": 21.0122
+    }
+  },
+  "map_extent": {
+    "west": -12,
+    "east": 26,
+    "south": 36,
+    "north": 59
+  },
+  "map_asset_policy": "Use reviewed public-domain Natural Earth geometry, not the original UN/Plotly basemap. Coordinates are simulated facility assignments at approximate city centers.",
+  "figure_titles": {
+    "figure1_europe_facilities": "216 simulated instruments across eight fictional facilities",
+    "figure2_technologies_by_facility": "Confocal and widefield are the most frequently listed technologies",
+    "figure3_technologies_percentage_by_facility": "Simulated technology profiles range from specialized to diverse",
+    "figure4_manufacturer_distribution": "Zeiss and Olympus represent 57% of simulated instruments",
+    "figure5_metadata_completeness": "Technical documentation varies widely across simulated facilities"
+  },
+  "field_order": [
+    "illumination",
+    "wavelengths",
+    "camera",
+    "other_detector",
+    "objectives"
+  ],
+  "field_labels": {
+    "illumination": "Illumination",
+    "wavelengths": "Wavelengths",
+    "camera": "Camera",
+    "other_detector": "Other detector",
+    "objectives": "Objectives"
+  },
+  "statuses": [
+    "Reported",
+    "Explicitly no",
+    "Not reported",
+    "Not applicable"
+  ],
+  "font_family": "DejaVu Sans",
+  "png_dpi": 300,
+  "formats": [
+    "png",
+    "pdf"
+  ],
+  "source_note": "Source: independently generated synthetic microscopy inventories. All facility assignments and results are simulated.",
+  "technology_policy": "visible_listing_categories_only",
+  "documentation_policy": "reported_or_explicitly_absent_among_applicable_instruments",
+  "manufacturer_policy": "exact_normalized_manufacturer_labels; no corporate consolidation",
+  "technology_heatmap_scale": [
+    0,
+    100
+  ],
+  "metadata_heatmap_scale": [
+    0,
+    100
+  ]
+}

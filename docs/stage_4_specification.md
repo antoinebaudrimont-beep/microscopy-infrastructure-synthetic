@@ -1,0 +1,51 @@
+# Stage 4 - Analytical visualization
+
+## Scope and input contract
+
+Stage 3 is approved for the frozen synthetic websites. Its four runtime modules were independently executed on the Stage 2 website snapshot, reproducing all nine CSV tables row for row; comparison to the Stage 1 reference confirmed 216 instruments, 236 visible technology associations and all metadata outcomes. The full CLI and test suite were not available to the independent reviewer. Preserve the existing implementation.
+
+Read config/visualization.json. Check all nine Stage 3 input hashes before and after generation. If build/stage3/ is absent, use the existing extraction CLI to regenerate it, then check hashes; never overwrite existing inputs. If a mismatch occurs, stop and diagnose. No production reads from data/ground_truth/, data/website_truth/, synthetic/, tests/, docs/stage_4_expected_results.json, or private source data. The expected-results JSON is solely for tests. Do not hardcode analytical counts or percentages into plotting computations. No external website requests.
+
+Use facilities.csv, equipment.csv, technology_associations.csv and equipment_metadata.csv as the analytical sources. Verify keys and relationships. Equipment rows are the denominators for facility counts, manufacturer distributions and technology representation. Do not count raw listings as physical instruments or infer unlisted technologies. Each technology association is one unique equipment/category pair. Multiple associations per instrument are allowed. Manufacturer labels remain separate as normalized (including Olympus and Evident). Use the configured order consistently across figures; actual table keys are facility slugs. Keep all eight facilities in every facility-level view.
+
+## Deliverables and execution
+
+Create a separate root CLI, suggested `python create_figures.py --config config/visualization.json --input-dir build/stage3 --build-dir build/stage4`. Do not modify run_pipeline.py or existing modules. Use a small src/visualization/ package if useful. Keep runtime dependencies documented separately (e.g. requirements-visualization.txt) to avoid altering pinned Stage 3 dependencies. Matplotlib and pandas are appropriate; Seaborn is optional. Set Agg before importing pyplot. Use a safe fresh output directory under build/ and no symlink traversal. Preserve existing build outputs. Provide actual tested dependency versions.
+
+Write four deterministic CSVs under build/stage4/tables/:
+
+- facility_counts.csv: facility_slug,name,city,country,equipment_count,latitude,longitude.
+- technology_by_facility.csv: facility_slug,technology,equipment_count,facility_equipment_count,representation_pct; complete 8 x 11 grid including zeros.
+- manufacturer_by_facility.csv: facility_slug,manufacturer,equipment_count,facility_equipment_count,share_pct; complete 8 x 8 grid including zeros.
+- metadata_by_facility.csv: facility_slug,field,equipment_count,reported_count,explicitly_no_count,not_reported_count,not_applicable_count,applicable_count,documented_count,documentation_pct; complete 8 x 5 grid. Blank percentage only when applicable_count is zero. Keep full precision in analytical calculations; round to whole percentages for display only. Document deterministic CSV float formatting.
+
+Generate the five PNG (300 dpi) and PDF files under build/stage4/figures/ using configured base filenames. A PDF may be vector except where raster artists are appropriate. Retain the original project figure concepts without reproducing any original data or analytical titles. All figures must show the configured synthetic-source notice legibly. Use consistent DejaVu Sans typography, white background, dark normal-weight titles, balanced margins. Use the same facility colors across map and technology count chart. No gridlines on bar charts. Do not use the unrelated SQL project styling rules. Inspect all exported figures at readable size. Do not generate any benchmark figure yet.
+
+## Figures
+
+### Figure 1: geographical scope
+Use approximate city center coordinates from config, not actual facility addresses. Public-domain Natural Earth land and boundary data only. Reuse the reviewed geometry and relevant attribution from the sibling european-microscopy-analytics project if available; check asset license and coverage (current extent is wider than original, so obtain an approved full geometry asset if needed). If unavailable or insufficient, report the blocker and request the appropriate public-domain asset rather than using unverified geometry. Do not use the UN-derived basemap. Keep map aspect and projection sensible, label the fictional facility (short names permitted) and n = count, marker area proportional to equipment count, and clearly state that locations are simulated assignments at real city centers. Avoid label overlaps. Include Natural Earth credit and bundled asset provenance/license notice. Static map is mandatory; an offline HTML map is optional only if the previous reviewed renderer can be reused simply without external dependencies or licensed bundled JS. Report whether it was produced.
+
+### Figure 2: technology counts
+Horizontal stacked bars with one segment per facility, ordered by global count descending (alphabetical tiebreaker). Annotate totals at bar ends, and segment counts where legible; omit labels on narrow segments rather than overlap. Legend contains all eight facilities. Counts derive from distinct visible technology associations, not the primary technology or full supported capability sets. Note the multiple-technology convention and total number of associations in a caption. Confocal and widefield are the two largest categories, not a majority.
+
+### Figure 3: facility technology representation
+11 technology rows and eight facility columns, fixed sequential Blues scale 0-100%, display whole percentages in every cell, including zeros. Column headings include n = distinct equipment count. Percentage = 100 * number of instruments with visible category / all distinct instruments at that facility. Rows may be alphabetic or ordered as Figure 2; choose one and document. Include a short note that column percentages may sum to more than 100% because multiple categories can apply. Use a small color scale legend if space allows; do not truncate the scale to the observed range.
+
+### Figure 4: manufacturers
+Top panel: horizontal neutral-gray bars for all eight normalized manufacturers, sorted by total descending, annotated counts. Lower panels: eight equal-sized donuts in a 2 x 4 grid (not a single crowded row), each labeled with facility name and `n = ...` in the center. Use a distinct manufacturer palette, consistent across donuts, with readable legend. Donut shares use distinct equipment counts. No inferred market share or corporate grouping. Derive and verify title rounding (123/216 = 56.94%, displayed 57%).
+
+### Figure 5: documentation completeness
+Five field rows and eight facility columns with n = distinct equipment count. Sequential YlGn scale 0-100%, neutral gray for N/A cells, whole percentage labels with adequate contrast. At instrument level, documented = Reported + Explicitly no, applicable = total - Not applicable. If applicable = 0, show N/A (not 0%); otherwise percentage = 100 * documented / applicable. A 0% means applicable but entirely undocumented. Include a note defining both denominator and N/A and that explicit absence counts as documented, not component presence. Include actual numerator/denominator in plotting table. Do not silently use all-instrument denominators. Horizon has four N/A cells, Aurora objectives is 0%. All 40 cells must be reconciled.
+
+## Acceptance tests (evaluation only)
+
+- Recheck all nine input CSV hashes and preserve frozen files, configurations, truth, website snapshots and tests. The new visualization runner operates from the four required CSVs and map asset; it must work in an isolated copy without truth or other old repositories. Prove it does not read the expected results JSON. No external requests or network-dependent rendering.
+- Independently compare every plotted count against docs/stage_4_expected_results.json: eight facility counts summing to 216, 88 technology cells and 11 totals summing to 236, 64 manufacturer cells and eight totals summing to 216, 40 metadata cells with all four status counts. Derive percentages from expected counts and compare using numeric tolerance. Check that manufacturer percentages per facility sum to 100%; do not require technology percentages to do so.
+- Integrated metadata: 585 Reported, 146 Explicitly no, 265 Not reported, 84 Not applicable; 731 documented / 996 applicable = 73.39%. All 1,080 groups accounted for. Verify Aurora objectives 0/32, Horizon optical fields N/A (zero denominator), Horizon other detectors 9/15 (60%), Helix wavelengths 38/38 (100%). Check no N/A is converted to zero. 
+- Check figures contain correct labels and use all data. Validate displayed rounding, consistent order, source notices, legends and N/A labels. Inspect every PNG and PDF visually for clipping, overlapping text, contrast, map labels, title alignment and readability. Report actual render checks; do not claim inspection if unavailable. If optional HTML is included, check offline operation and attribution.
+- Run visualization twice into fresh output directories. Plotting CSV bytes must match. Compare rendered PNGs; use fixed output metadata where feasible; PDF bytes need not match if only creation metadata differs, but displayed content must. Run prior tests plus new visualization tests, Ruff lint/format and Pyright. Include actual test counts and failures. Test representative invalid keys/statuses, zero applicable denominators and altered input values in independent aggregation unit tests, without modifying frozen inputs. Avoid embedding expected outputs in production.
+
+## Stop and report
+
+Add docs/stage_4_review.md containing commands, tested environment, output tree, the five figures, actual data/figure validation results, asset provenance, limitations and any deviations. Append a concise Stage 4 update to README. Report whether the optional map HTML was produced. Do not start Stage 5, formal robustness or AI comparison. No commits, pushes or publication.
