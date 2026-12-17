@@ -1,0 +1,11 @@
+unit,cohort,field,error_category,count
+case,unseen_wording,camera,rejected_case,4
+case,unseen_wording,illumination,rejected_case,4
+case,unseen_wording,objectives,rejected_case,4
+case,unseen_wording,other_detector,rejected_case,4
+case,unseen_wording,wavelengths,rejected_case,4
+field,unseen_wording,camera,rejected_case,20
+field,unseen_wording,illumination,rejected_case,20
+field,unseen_wording,objectives,rejected_case,20
+field,unseen_wording,other_detector,rejected_case,20
+field,unseen_wording,wavelengths,rejected_case,20

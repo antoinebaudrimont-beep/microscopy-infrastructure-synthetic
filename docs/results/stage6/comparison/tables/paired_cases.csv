@@ -1,0 +1,7 @@
+mode,metric,both,pcc_only,qwen_only,neither
+ai,covered,39,11,3,7
+ai,exact,37,10,5,8
+ai,disposition_match,4,1,5,0
+hybrid,covered,53,4,0,3
+hybrid,exact,52,3,1,4
+hybrid,disposition_match,4,1,5,0

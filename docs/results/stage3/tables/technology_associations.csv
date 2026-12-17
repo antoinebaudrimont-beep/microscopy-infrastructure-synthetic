@@ -1,0 +1,237 @@
+equipment_id,technology
+INST-0001,Confocal
+INST-0002,Multiphoton
+INST-0003,Stereomicroscopy
+INST-0004,Super-resolution
+INST-0005,Confocal
+INST-0006,Multiphoton
+INST-0007,Confocal
+INST-0008,Confocal
+INST-0009,Light sheet
+INST-0010,Confocal
+INST-0011,Multiphoton
+INST-0012,Spinning disk
+INST-0012,Super-resolution
+INST-0013,Confocal
+INST-0013,Super-resolution
+INST-0014,Multiphoton
+INST-0015,Widefield
+INST-0016,Multiphoton
+INST-0017,Multiphoton
+INST-0018,Confocal
+INST-0019,Confocal
+INST-0019,Super-resolution
+INST-0020,Widefield
+INST-0021,Multiphoton
+INST-0022,Light sheet
+INST-0023,Confocal
+INST-0023,Super-resolution
+INST-0024,Widefield
+INST-0025,Confocal
+INST-0026,Confocal
+INST-0027,Multiphoton
+INST-0028,Multiphoton
+INST-0029,Confocal
+INST-0030,Widefield
+INST-0031,Widefield
+INST-0032,Widefield
+INST-0033,Spinning disk
+INST-0034,Stereomicroscopy
+INST-0035,Confocal
+INST-0036,Widefield
+INST-0037,Macroscopy
+INST-0038,Spinning disk
+INST-0039,Spinning disk
+INST-0040,Confocal
+INST-0041,Confocal
+INST-0041,Spinning disk
+INST-0042,Widefield
+INST-0043,Super-resolution
+INST-0044,Widefield
+INST-0045,Widefield
+INST-0046,Super-resolution
+INST-0047,Widefield
+INST-0048,Confocal
+INST-0049,Widefield
+INST-0050,Widefield
+INST-0051,Spinning disk
+INST-0052,Slide scanning
+INST-0053,Spinning disk
+INST-0053,Super-resolution
+INST-0054,Light sheet
+INST-0055,Confocal
+INST-0056,Confocal
+INST-0057,Confocal
+INST-0058,Stereomicroscopy
+INST-0059,Widefield
+INST-0060,Widefield
+INST-0061,Electron microscopy
+INST-0062,Confocal
+INST-0062,Super-resolution
+INST-0063,Light sheet
+INST-0064,Spinning disk
+INST-0065,Spinning disk
+INST-0066,Widefield
+INST-0067,Confocal
+INST-0068,Slide scanning
+INST-0069,Super-resolution
+INST-0070,Light sheet
+INST-0071,Confocal
+INST-0072,Confocal
+INST-0073,Spinning disk
+INST-0073,Super-resolution
+INST-0074,Confocal
+INST-0075,Widefield
+INST-0076,Super-resolution
+INST-0077,Confocal
+INST-0078,Super-resolution
+INST-0079,Spatial imaging
+INST-0080,Confocal
+INST-0081,Spinning disk
+INST-0082,Slide scanning
+INST-0083,Super-resolution
+INST-0084,Confocal
+INST-0085,Electron microscopy
+INST-0086,Slide scanning
+INST-0086,Spatial imaging
+INST-0087,Confocal
+INST-0088,Confocal
+INST-0088,Super-resolution
+INST-0089,Light sheet
+INST-0090,Electron microscopy
+INST-0091,Spinning disk
+INST-0092,Widefield
+INST-0093,Confocal
+INST-0094,Spinning disk
+INST-0095,Slide scanning
+INST-0096,Stereomicroscopy
+INST-0097,Spinning disk
+INST-0098,Spinning disk
+INST-0099,Slide scanning
+INST-0099,Spatial imaging
+INST-0100,Light sheet
+INST-0101,Confocal
+INST-0101,Super-resolution
+INST-0102,Electron microscopy
+INST-0103,Electron microscopy
+INST-0104,Electron microscopy
+INST-0105,Electron microscopy
+INST-0106,Electron microscopy
+INST-0107,Electron microscopy
+INST-0108,Electron microscopy
+INST-0109,Electron microscopy
+INST-0110,Electron microscopy
+INST-0111,Electron microscopy
+INST-0112,Electron microscopy
+INST-0113,Electron microscopy
+INST-0114,Electron microscopy
+INST-0115,Electron microscopy
+INST-0116,Electron microscopy
+INST-0117,Confocal
+INST-0118,Super-resolution
+INST-0119,Confocal
+INST-0119,Super-resolution
+INST-0120,Spatial imaging
+INST-0121,Super-resolution
+INST-0122,Super-resolution
+INST-0123,Confocal
+INST-0124,Confocal
+INST-0125,Spinning disk
+INST-0126,Confocal
+INST-0127,Confocal
+INST-0128,Spinning disk
+INST-0129,Spinning disk
+INST-0130,Super-resolution
+INST-0131,Widefield
+INST-0132,Widefield
+INST-0133,Super-resolution
+INST-0134,Spatial imaging
+INST-0135,Widefield
+INST-0136,Widefield
+INST-0137,Confocal
+INST-0138,Confocal
+INST-0138,Super-resolution
+INST-0139,Spinning disk
+INST-0140,Spinning disk
+INST-0140,Super-resolution
+INST-0141,Widefield
+INST-0142,Light sheet
+INST-0143,Super-resolution
+INST-0144,Widefield
+INST-0145,Spinning disk
+INST-0146,Confocal
+INST-0146,Spinning disk
+INST-0147,Spinning disk
+INST-0148,Spinning disk
+INST-0149,Widefield
+INST-0150,Spinning disk
+INST-0151,Spinning disk
+INST-0152,Spinning disk
+INST-0153,Widefield
+INST-0154,Spinning disk
+INST-0155,Super-resolution
+INST-0156,Super-resolution
+INST-0157,Spinning disk
+INST-0158,Widefield
+INST-0159,Super-resolution
+INST-0160,Slide scanning
+INST-0161,Spinning disk
+INST-0162,Confocal
+INST-0163,Spinning disk
+INST-0164,Slide scanning
+INST-0165,Spatial imaging
+INST-0166,Slide scanning
+INST-0167,Widefield
+INST-0168,Widefield
+INST-0169,Widefield
+INST-0170,Slide scanning
+INST-0171,Slide scanning
+INST-0172,Widefield
+INST-0173,Slide scanning
+INST-0174,Widefield
+INST-0175,Slide scanning
+INST-0175,Spatial imaging
+INST-0176,Widefield
+INST-0177,Confocal
+INST-0178,Slide scanning
+INST-0179,Spatial imaging
+INST-0180,Slide scanning
+INST-0181,Widefield
+INST-0182,Widefield
+INST-0183,Stereomicroscopy
+INST-0184,Electron microscopy
+INST-0185,Super-resolution
+INST-0186,Slide scanning
+INST-0187,Multiphoton
+INST-0188,Multiphoton
+INST-0189,Widefield
+INST-0190,Electron microscopy
+INST-0191,Widefield
+INST-0192,Widefield
+INST-0193,Super-resolution
+INST-0194,Confocal
+INST-0194,Super-resolution
+INST-0195,Super-resolution
+INST-0196,Spinning disk
+INST-0197,Widefield
+INST-0198,Super-resolution
+INST-0199,Spatial imaging
+INST-0200,Spatial imaging
+INST-0201,Confocal
+INST-0202,Confocal
+INST-0202,Super-resolution
+INST-0203,Spinning disk
+INST-0204,Macroscopy
+INST-0205,Spinning disk
+INST-0206,Multiphoton
+INST-0207,Multiphoton
+INST-0208,Super-resolution
+INST-0209,Confocal
+INST-0209,Super-resolution
+INST-0210,Spinning disk
+INST-0211,Widefield
+INST-0212,Electron microscopy
+INST-0213,Super-resolution
+INST-0214,Multiphoton
+INST-0215,Confocal
+INST-0216,Macroscopy

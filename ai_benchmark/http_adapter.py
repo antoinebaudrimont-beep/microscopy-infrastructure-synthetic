@@ -47,6 +47,7 @@ class ChatHTTP:
     transport: Callable[[bytes], tuple[int, str]] | None = field(
         default=None, repr=False
     )
+    generation: dict | None = None
 
     def __post_init__(self) -> None:
         url = urlsplit(self.endpoint)
@@ -66,10 +67,29 @@ class ChatHTTP:
             )
         ):
             raise ValueError("invalid Chat Completions endpoint, deployment or model")
+        # Only the qualified sampling controls may extend the fixed request.
+        options = self.generation
+        if options is not None and (
+            not isinstance(options, dict)
+            or set(options)
+            != {"temperature", "top_p", "top_k", "max_tokens", "chat_template_kwargs"}
+            or type(options["temperature"]) not in (int, float)
+            or not 0 <= options["temperature"] <= 2
+            or type(options["top_p"]) not in (int, float)
+            or not 0 < options["top_p"] <= 1
+            or any(
+                type(options[k]) is not int or options[k] <= 0
+                for k in ("top_k", "max_tokens")
+            )
+            or options["chat_template_kwargs"] != {"enable_thinking": False}
+            or options["chat_template_kwargs"]["enable_thinking"] is not False
+        ):
+            raise ValueError("invalid generation settings")
 
     def body(self, prompt: str, description: str) -> bytes:
         return json.dumps(
             {
+                **(self.generation or {}),
                 "model": self.model,
                 "stream": False,
                 "messages": [
@@ -138,6 +158,12 @@ class ChatHTTP:
             (choice,) = envelope["choices"]
             message = choice["message"]
             reason = choice["finish_reason"]
+            if self.generation is not None:
+                details = (envelope.get("usage") or {}).get(
+                    "completion_tokens_details"
+                ) or {}
+                if message.get("reasoning_content") or details.get("reasoning_tokens"):
+                    raise ProtocolError
             if (
                 message["role"] != "assistant"
                 or not isinstance(reason, str)

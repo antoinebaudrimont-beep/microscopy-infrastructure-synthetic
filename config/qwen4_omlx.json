@@ -1,0 +1,17 @@
+{
+  "allow_live_requests": false,
+  "backend": "http-local",
+  "provider": "omlx",
+  "model": "Qwen4-35B-A3B-oQ4e-mtp",
+  "model_aliases": [],
+  "endpoint_sha256": "e2092626538ff3a443ae27d462b7ea77ea95362d61933850f52f5dfe0a89b275",
+  "request_timeout_seconds": 300,
+  "require_api_key": true,
+  "generation": {
+    "temperature": 0.5,
+    "top_p": 1.0,
+    "top_k": 20,
+    "max_tokens": 4096,
+    "chat_template_kwargs": {"enable_thinking": false}
+  }
+}

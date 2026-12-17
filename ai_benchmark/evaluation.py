@@ -77,6 +77,7 @@ def verified_log(root: Path, config: dict, raw: Path) -> tuple[str, bytes]:
             "model": config["model"],
             "timeout": config["request_timeout_seconds"],
             "hosted": config["backend"] == "http-hosted",
+            **({"generation": config["generation"]} if "generation" in config else {}),
         },
         "run or deployment mismatch",
     )

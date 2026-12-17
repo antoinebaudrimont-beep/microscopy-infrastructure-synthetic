@@ -1,0 +1,89 @@
+facility_slug,technology,equipment_count,facility_equipment_count,representation_pct
+aurora,Confocal,8,32,25.0
+aurora,Widefield,12,32,37.5
+aurora,Super-resolution,3,32,9.375
+aurora,Spinning disk,6,32,18.75
+aurora,Electron microscopy,0,32,0.0
+aurora,Slide scanning,1,32,3.125
+aurora,Multiphoton,0,32,0.0
+aurora,Spatial imaging,0,32,0.0
+aurora,Light sheet,1,32,3.125
+aurora,Stereomicroscopy,2,32,6.25
+aurora,Macroscopy,1,32,3.125
+meridian,Confocal,8,24,33.333333333333336
+meridian,Widefield,4,24,16.666666666666668
+meridian,Super-resolution,8,24,33.333333333333336
+meridian,Spinning disk,5,24,20.833333333333332
+meridian,Electron microscopy,0,24,0.0
+meridian,Slide scanning,0,24,0.0
+meridian,Multiphoton,0,24,0.0
+meridian,Spatial imaging,2,24,8.333333333333334
+meridian,Light sheet,0,24,0.0
+meridian,Stereomicroscopy,0,24,0.0
+meridian,Macroscopy,0,24,0.0
+helix,Confocal,12,41,29.26829268292683
+helix,Widefield,3,41,7.317073170731708
+helix,Super-resolution,8,41,19.51219512195122
+helix,Spinning disk,8,41,19.51219512195122
+helix,Electron microscopy,3,41,7.317073170731708
+helix,Slide scanning,5,41,12.195121951219512
+helix,Multiphoton,0,41,0.0
+helix,Spatial imaging,3,41,7.317073170731708
+helix,Light sheet,4,41,9.75609756097561
+helix,Stereomicroscopy,1,41,2.4390243902439024
+helix,Macroscopy,0,41,0.0
+nova,Confocal,1,19,5.2631578947368425
+nova,Widefield,5,19,26.31578947368421
+nova,Super-resolution,4,19,21.05263157894737
+nova,Spinning disk,9,19,47.36842105263158
+nova,Electron microscopy,0,19,0.0
+nova,Slide scanning,0,19,0.0
+nova,Multiphoton,0,19,0.0
+nova,Spatial imaging,0,19,0.0
+nova,Light sheet,1,19,5.2631578947368425
+nova,Stereomicroscopy,0,19,0.0
+nova,Macroscopy,0,19,0.0
+atlas,Confocal,11,28,39.285714285714285
+atlas,Widefield,3,28,10.714285714285714
+atlas,Super-resolution,5,28,17.857142857142858
+atlas,Spinning disk,1,28,3.5714285714285716
+atlas,Electron microscopy,0,28,0.0
+atlas,Slide scanning,0,28,0.0
+atlas,Multiphoton,9,28,32.142857142857146
+atlas,Spatial imaging,0,28,0.0
+atlas,Light sheet,2,28,7.142857142857143
+atlas,Stereomicroscopy,1,28,3.5714285714285716
+atlas,Macroscopy,0,28,0.0
+horizon,Confocal,0,15,0.0
+horizon,Widefield,0,15,0.0
+horizon,Super-resolution,0,15,0.0
+horizon,Spinning disk,0,15,0.0
+horizon,Electron microscopy,15,15,100.0
+horizon,Slide scanning,0,15,0.0
+horizon,Multiphoton,0,15,0.0
+horizon,Spatial imaging,0,15,0.0
+horizon,Light sheet,0,15,0.0
+horizon,Stereomicroscopy,0,15,0.0
+horizon,Macroscopy,0,15,0.0
+prism,Confocal,2,22,9.090909090909092
+prism,Widefield,7,22,31.818181818181817
+prism,Super-resolution,0,22,0.0
+prism,Spinning disk,2,22,9.090909090909092
+prism,Electron microscopy,0,22,0.0
+prism,Slide scanning,9,22,40.90909090909091
+prism,Multiphoton,0,22,0.0
+prism,Spatial imaging,3,22,13.636363636363637
+prism,Light sheet,0,22,0.0
+prism,Stereomicroscopy,0,22,0.0
+prism,Macroscopy,0,22,0.0
+spectrum,Confocal,5,35,14.285714285714286
+spectrum,Widefield,6,35,17.142857142857142
+spectrum,Super-resolution,9,35,25.714285714285715
+spectrum,Spinning disk,4,35,11.428571428571429
+spectrum,Electron microscopy,3,35,8.571428571428571
+spectrum,Slide scanning,1,35,2.857142857142857
+spectrum,Multiphoton,5,35,14.285714285714286
+spectrum,Spatial imaging,2,35,5.714285714285714
+spectrum,Light sheet,0,35,0.0
+spectrum,Stereomicroscopy,1,35,2.857142857142857
+spectrum,Macroscopy,2,35,5.714285714285714

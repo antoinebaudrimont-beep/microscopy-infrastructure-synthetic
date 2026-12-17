@@ -1,0 +1,101 @@
+method,cohort,field,expected_fields,status_matches,joint_matches,target_fields,target_joint_matches,returned_fields,conditional_joint_matches,wrong,missing,extra,unsupported_positive,wrong_reported_value,status_accuracy,joint_accuracy,target_joint_accuracy,conditional_joint_accuracy
+Python,control,illumination,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,control,wavelengths,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,control,camera,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,control,other_detector,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,control,objectives,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,format_variant,illumination,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,format_variant,wavelengths,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,format_variant,camera,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,format_variant,other_detector,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,format_variant,objectives,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python,unseen_wording,illumination,20,0,0,4,0,0,0,0,20,0,0,0,0.0,0.0,0.0,
+Python,unseen_wording,wavelengths,20,0,0,4,0,0,0,0,20,0,0,0,0.0,0.0,0.0,
+Python,unseen_wording,camera,20,0,0,4,0,0,0,0,20,0,0,0,0.0,0.0,0.0,
+Python,unseen_wording,other_detector,20,0,0,4,0,0,0,0,20,0,0,0,0.0,0.0,0.0,
+Python,unseen_wording,objectives,20,0,0,4,0,0,0,0,20,0,0,0,0.0,0.0,0.0,
+Python,valid_fixtures,illumination,60,40,40,12,8,40,40,0,20,0,0,0,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Python,valid_fixtures,wavelengths,60,40,40,12,8,40,40,0,20,0,0,0,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Python,valid_fixtures,camera,60,40,40,12,8,40,40,0,20,0,0,0,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Python,valid_fixtures,other_detector,60,40,40,12,8,40,40,0,20,0,0,0,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Python,valid_fixtures,objectives,60,40,40,12,8,40,40,0,20,0,0,0,0.6666666666666666,0.6666666666666666,0.6666666666666666,1.0
+Apple PCC,control,illumination,20,17,17,4,4,17,17,0,3,0,0,0,0.85,0.85,1.0,1.0
+Apple PCC,control,wavelengths,20,16,16,4,3,17,16,1,3,0,0,0,0.8,0.8,0.75,0.9411764705882353
+Apple PCC,control,camera,20,16,16,4,3,17,16,1,3,0,0,0,0.8,0.8,0.75,0.9411764705882353
+Apple PCC,control,other_detector,20,16,16,4,3,17,16,1,3,0,0,0,0.8,0.8,0.75,0.9411764705882353
+Apple PCC,control,objectives,20,16,16,4,4,17,16,1,3,0,0,0,0.8,0.8,1.0,0.9411764705882353
+Apple PCC,format_variant,illumination,20,16,16,4,4,16,16,0,4,0,0,0,0.8,0.8,1.0,1.0
+Apple PCC,format_variant,wavelengths,20,16,16,4,3,16,16,0,4,0,0,0,0.8,0.8,0.75,1.0
+Apple PCC,format_variant,camera,20,16,16,4,2,16,16,0,4,0,0,0,0.8,0.8,0.5,1.0
+Apple PCC,format_variant,other_detector,20,16,16,4,3,16,16,0,4,0,0,0,0.8,0.8,0.75,1.0
+Apple PCC,format_variant,objectives,20,16,16,4,4,16,16,0,4,0,0,0,0.8,0.8,1.0,1.0
+Apple PCC,unseen_wording,illumination,20,16,16,4,4,17,16,1,3,0,1,0,0.8,0.8,1.0,0.9411764705882353
+Apple PCC,unseen_wording,wavelengths,20,16,16,4,3,17,16,1,3,0,0,0,0.8,0.8,0.75,0.9411764705882353
+Apple PCC,unseen_wording,camera,20,17,17,4,3,17,17,0,3,0,0,0,0.85,0.85,0.75,1.0
+Apple PCC,unseen_wording,other_detector,20,17,17,4,3,17,17,0,3,0,0,0,0.85,0.85,0.75,1.0
+Apple PCC,unseen_wording,objectives,20,17,17,4,4,17,17,0,3,0,0,0,0.85,0.85,1.0,1.0
+Apple PCC,valid_fixtures,illumination,60,49,49,12,12,50,49,1,10,0,1,0,0.8166666666666667,0.8166666666666667,1.0,0.98
+Apple PCC,valid_fixtures,wavelengths,60,48,48,12,9,50,48,2,10,0,0,0,0.8,0.8,0.75,0.96
+Apple PCC,valid_fixtures,camera,60,49,49,12,8,50,49,1,10,0,0,0,0.8166666666666667,0.8166666666666667,0.6666666666666666,0.98
+Apple PCC,valid_fixtures,other_detector,60,49,49,12,9,50,49,1,10,0,0,0,0.8166666666666667,0.8166666666666667,0.75,0.98
+Apple PCC,valid_fixtures,objectives,60,49,49,12,12,50,49,1,10,0,0,0,0.8166666666666667,0.8166666666666667,1.0,0.98
+Local Qwen4,control,illumination,20,15,15,4,4,15,15,0,5,0,0,0,0.75,0.75,1.0,1.0
+Local Qwen4,control,wavelengths,20,15,15,4,2,15,15,0,5,0,0,0,0.75,0.75,0.5,1.0
+Local Qwen4,control,camera,20,15,15,4,2,15,15,0,5,0,0,0,0.75,0.75,0.5,1.0
+Local Qwen4,control,other_detector,20,15,15,4,4,15,15,0,5,0,0,0,0.75,0.75,1.0,1.0
+Local Qwen4,control,objectives,20,15,15,4,3,15,15,0,5,0,0,0,0.75,0.75,0.75,1.0
+Local Qwen4,format_variant,illumination,20,14,14,4,3,14,14,0,6,0,0,0,0.7,0.7,0.75,1.0
+Local Qwen4,format_variant,wavelengths,20,14,14,4,2,14,14,0,6,0,0,0,0.7,0.7,0.5,1.0
+Local Qwen4,format_variant,camera,20,14,14,4,3,14,14,0,6,0,0,0,0.7,0.7,0.75,1.0
+Local Qwen4,format_variant,other_detector,20,14,14,4,3,14,14,0,6,0,0,0,0.7,0.7,0.75,1.0
+Local Qwen4,format_variant,objectives,20,14,14,4,3,14,14,0,6,0,0,0,0.7,0.7,0.75,1.0
+Local Qwen4,unseen_wording,illumination,20,13,13,4,3,13,13,0,7,0,0,0,0.65,0.65,0.75,1.0
+Local Qwen4,unseen_wording,wavelengths,20,13,13,4,2,13,13,0,7,0,0,0,0.65,0.65,0.5,1.0
+Local Qwen4,unseen_wording,camera,20,13,13,4,2,13,13,0,7,0,0,0,0.65,0.65,0.5,1.0
+Local Qwen4,unseen_wording,other_detector,20,13,13,4,2,13,13,0,7,0,0,0,0.65,0.65,0.5,1.0
+Local Qwen4,unseen_wording,objectives,20,13,13,4,4,13,13,0,7,0,0,0,0.65,0.65,1.0,1.0
+Local Qwen4,valid_fixtures,illumination,60,42,42,12,10,42,42,0,18,0,0,0,0.7,0.7,0.8333333333333334,1.0
+Local Qwen4,valid_fixtures,wavelengths,60,42,42,12,6,42,42,0,18,0,0,0,0.7,0.7,0.5,1.0
+Local Qwen4,valid_fixtures,camera,60,42,42,12,7,42,42,0,18,0,0,0,0.7,0.7,0.5833333333333334,1.0
+Local Qwen4,valid_fixtures,other_detector,60,42,42,12,9,42,42,0,18,0,0,0,0.7,0.7,0.75,1.0
+Local Qwen4,valid_fixtures,objectives,60,42,42,12,10,42,42,0,18,0,0,0,0.7,0.7,0.8333333333333334,1.0
+Python + PCC,control,illumination,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,control,wavelengths,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,control,camera,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,control,other_detector,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,control,objectives,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,format_variant,illumination,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,format_variant,wavelengths,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,format_variant,camera,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,format_variant,other_detector,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,format_variant,objectives,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + PCC,unseen_wording,illumination,20,16,16,4,4,17,16,1,3,0,1,0,0.8,0.8,1.0,0.9411764705882353
+Python + PCC,unseen_wording,wavelengths,20,16,16,4,3,17,16,1,3,0,0,0,0.8,0.8,0.75,0.9411764705882353
+Python + PCC,unseen_wording,camera,20,17,17,4,3,17,17,0,3,0,0,0,0.85,0.85,0.75,1.0
+Python + PCC,unseen_wording,other_detector,20,17,17,4,3,17,17,0,3,0,0,0,0.85,0.85,0.75,1.0
+Python + PCC,unseen_wording,objectives,20,17,17,4,4,17,17,0,3,0,0,0,0.85,0.85,1.0,1.0
+Python + PCC,valid_fixtures,illumination,60,56,56,12,12,57,56,1,3,0,1,0,0.9333333333333333,0.9333333333333333,1.0,0.9824561403508771
+Python + PCC,valid_fixtures,wavelengths,60,56,56,12,11,57,56,1,3,0,0,0,0.9333333333333333,0.9333333333333333,0.9166666666666666,0.9824561403508771
+Python + PCC,valid_fixtures,camera,60,57,57,12,11,57,57,0,3,0,0,0,0.95,0.95,0.9166666666666666,1.0
+Python + PCC,valid_fixtures,other_detector,60,57,57,12,11,57,57,0,3,0,0,0,0.95,0.95,0.9166666666666666,1.0
+Python + PCC,valid_fixtures,objectives,60,57,57,12,12,57,57,0,3,0,0,0,0.95,0.95,1.0,1.0
+Python + Qwen4,control,illumination,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,control,wavelengths,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,control,camera,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,control,other_detector,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,control,objectives,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,format_variant,illumination,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,format_variant,wavelengths,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,format_variant,camera,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,format_variant,other_detector,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,format_variant,objectives,20,20,20,4,4,20,20,0,0,0,0,0,1.0,1.0,1.0,1.0
+Python + Qwen4,unseen_wording,illumination,20,13,13,4,3,13,13,0,7,0,0,0,0.65,0.65,0.75,1.0
+Python + Qwen4,unseen_wording,wavelengths,20,13,13,4,2,13,13,0,7,0,0,0,0.65,0.65,0.5,1.0
+Python + Qwen4,unseen_wording,camera,20,13,13,4,2,13,13,0,7,0,0,0,0.65,0.65,0.5,1.0
+Python + Qwen4,unseen_wording,other_detector,20,13,13,4,2,13,13,0,7,0,0,0,0.65,0.65,0.5,1.0
+Python + Qwen4,unseen_wording,objectives,20,13,13,4,4,13,13,0,7,0,0,0,0.65,0.65,1.0,1.0
+Python + Qwen4,valid_fixtures,illumination,60,53,53,12,11,53,53,0,7,0,0,0,0.8833333333333333,0.8833333333333333,0.9166666666666666,1.0
+Python + Qwen4,valid_fixtures,wavelengths,60,53,53,12,10,53,53,0,7,0,0,0,0.8833333333333333,0.8833333333333333,0.8333333333333334,1.0
+Python + Qwen4,valid_fixtures,camera,60,53,53,12,10,53,53,0,7,0,0,0,0.8833333333333333,0.8833333333333333,0.8333333333333334,1.0
+Python + Qwen4,valid_fixtures,other_detector,60,53,53,12,10,53,53,0,7,0,0,0,0.8833333333333333,0.8833333333333333,0.8333333333333334,1.0
+Python + Qwen4,valid_fixtures,objectives,60,53,53,12,12,53,53,0,7,0,0,0,0.8833333333333333,0.8833333333333333,1.0,1.0

@@ -142,6 +142,10 @@ def authorize(config: dict, args: argparse.Namespace) -> dict:
         "hosted": hosted,
         "timeout": config["request_timeout_seconds"],
     }
+    if "generation" in config:
+        if not isinstance(config["generation"], dict):
+            raise ValueError("invalid generation settings")
+        settings["generation"] = config["generation"]
     try:
         ChatHTTP(endpoint, **settings)
     except ValueError:
@@ -211,6 +215,12 @@ def run(args: argparse.Namespace) -> Path:
     settings = authorize(config, args)
     endpoint = os.environ.get("STAGE6_ENDPOINT", "") if args.live else ""
     token = os.environ.get("STAGE6_API_KEY", "") if args.live else ""
+    if (
+        args.live
+        and config.get("require_api_key")
+        and not re.fullmatch(r"[!-~]+", token)
+    ):
+        raise ValueError("a valid STAGE6_API_KEY is required for this deployment")
     started = datetime.now(UTC)
     run_id = started.strftime("%Y%m%dT%H%M%SZ-") + uuid4().hex
     output = base / run_id

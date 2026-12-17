@@ -1,0 +1,9 @@
+facility_slug,name,city,country,equipment_count,latitude,longitude
+aurora,Aurora Imaging Centre,Copenhagen,Denmark,32,55.6761,12.5683
+meridian,Meridian Bioimaging Institute,Lyon,France,24,45.764,4.8357
+helix,Helix Microscopy Centre,Munich,Germany,41,48.1351,11.582
+nova,Nova Imaging Laboratory,Milan,Italy,19,45.4642,9.19
+atlas,Atlas Research Imaging Centre,Prague,Czechia,28,50.0755,14.4378
+horizon,Horizon Microscopy Institute,Lisbon,Portugal,15,38.7223,-9.1393
+prism,Prism Imaging Laboratory,Dublin,Ireland,22,53.3498,-6.2603
+spectrum,Spectrum Research Centre,Warsaw,Poland,35,52.2297,21.0122

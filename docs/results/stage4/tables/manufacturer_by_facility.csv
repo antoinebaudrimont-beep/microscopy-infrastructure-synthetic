@@ -1,0 +1,65 @@
+facility_slug,manufacturer,equipment_count,facility_equipment_count,share_pct
+aurora,Zeiss,14,32,43.75
+aurora,Olympus,14,32,43.75
+aurora,Leica,2,32,6.25
+aurora,FEI,0,32,0.0
+aurora,Femtonics,0,32,0.0
+aurora,Evident,1,32,3.125
+aurora,Akoya Biosciences,0,32,0.0
+aurora,Miltenyi Biotec,1,32,3.125
+meridian,Zeiss,9,24,37.5
+meridian,Olympus,6,24,25.0
+meridian,Leica,7,24,29.166666666666668
+meridian,FEI,0,24,0.0
+meridian,Femtonics,0,24,0.0
+meridian,Evident,0,24,0.0
+meridian,Akoya Biosciences,2,24,8.333333333333334
+meridian,Miltenyi Biotec,0,24,0.0
+helix,Zeiss,13,41,31.70731707317073
+helix,Olympus,9,41,21.951219512195124
+helix,Leica,7,41,17.073170731707318
+helix,FEI,2,41,4.878048780487805
+helix,Femtonics,0,41,0.0
+helix,Evident,3,41,7.317073170731708
+helix,Akoya Biosciences,3,41,7.317073170731708
+helix,Miltenyi Biotec,4,41,9.75609756097561
+nova,Zeiss,1,19,5.2631578947368425
+nova,Olympus,13,19,68.42105263157895
+nova,Leica,4,19,21.05263157894737
+nova,FEI,0,19,0.0
+nova,Femtonics,0,19,0.0
+nova,Evident,0,19,0.0
+nova,Akoya Biosciences,0,19,0.0
+nova,Miltenyi Biotec,1,19,5.2631578947368425
+atlas,Zeiss,11,28,39.285714285714285
+atlas,Olympus,2,28,7.142857142857143
+atlas,Leica,4,28,14.285714285714286
+atlas,FEI,0,28,0.0
+atlas,Femtonics,9,28,32.142857142857146
+atlas,Evident,0,28,0.0
+atlas,Akoya Biosciences,0,28,0.0
+atlas,Miltenyi Biotec,2,28,7.142857142857143
+horizon,Zeiss,3,15,20.0
+horizon,Olympus,0,15,0.0
+horizon,Leica,0,15,0.0
+horizon,FEI,12,15,80.0
+horizon,Femtonics,0,15,0.0
+horizon,Evident,0,15,0.0
+horizon,Akoya Biosciences,0,15,0.0
+horizon,Miltenyi Biotec,0,15,0.0
+prism,Zeiss,7,22,31.818181818181817
+prism,Olympus,4,22,18.181818181818183
+prism,Leica,0,22,0.0
+prism,FEI,0,22,0.0
+prism,Femtonics,0,22,0.0
+prism,Evident,8,22,36.36363636363637
+prism,Akoya Biosciences,3,22,13.636363636363637
+prism,Miltenyi Biotec,0,22,0.0
+spectrum,Zeiss,8,35,22.857142857142858
+spectrum,Olympus,9,35,25.714285714285715
+spectrum,Leica,9,35,25.714285714285715
+spectrum,FEI,1,35,2.857142857142857
+spectrum,Femtonics,5,35,14.285714285714286
+spectrum,Evident,1,35,2.857142857142857
+spectrum,Akoya Biosciences,2,35,5.714285714285714
+spectrum,Miltenyi Biotec,0,35,0.0

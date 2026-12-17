@@ -1,0 +1,28 @@
+method,cohort,unit,category,detail,count
+Python,unseen_wording,case,rejected,,20
+Apple PCC,control,case,schema_error,non-Reported value must be null,3
+Apple PCC,control,field,wrong_status,camera,1
+Apple PCC,control,field,wrong_status,objectives,1
+Apple PCC,control,field,wrong_status,other_detector,1
+Apple PCC,control,field,wrong_status,wavelengths,1
+Apple PCC,format_variant,case,schema_error,non-Reported value must be null,4
+Apple PCC,invalid,case,ambiguous,,2
+Apple PCC,invalid,case,schema_error,invalid objective,1
+Apple PCC,invalid,case,schema_error,non-Reported value must be null,2
+Apple PCC,unseen_wording,case,schema_error,non-Reported value must be null,3
+Apple PCC,unseen_wording,field,unsupported_positive,illumination,1
+Apple PCC,unseen_wording,field,wrong_status,wavelengths,1
+Local Qwen4,control,case,review,,5
+Local Qwen4,format_variant,case,review,,6
+Local Qwen4,invalid,case,invalid_json,,1
+Local Qwen4,unseen_wording,case,invalid_json,,2
+Local Qwen4,unseen_wording,case,review,,5
+Python + PCC,invalid,case,ambiguous,,2
+Python + PCC,invalid,case,schema_error,invalid objective,1
+Python + PCC,invalid,case,schema_error,non-Reported value must be null,2
+Python + PCC,unseen_wording,case,schema_error,non-Reported value must be null,3
+Python + PCC,unseen_wording,field,unsupported_positive,illumination,1
+Python + PCC,unseen_wording,field,wrong_status,wavelengths,1
+Python + Qwen4,invalid,case,invalid_json,,1
+Python + Qwen4,unseen_wording,case,invalid_json,,2
+Python + Qwen4,unseen_wording,case,review,,5

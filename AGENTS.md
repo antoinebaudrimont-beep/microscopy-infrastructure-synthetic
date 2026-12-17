@@ -1,13 +1,15 @@
 # Synthetic Microscopy Infrastructure Analytics
 
-Stage 6A is closed. Antoine approved the implemented and independently validated offline AI benchmark on 2026-12-16. The three independent reviews returned FAIL, FAIL, PASS. See README.md for verification results and limitations.
+The experimental phase is complete. The owner approved the Stage 6C comparison, Figure 7 and scientific review for preservation. No further model qualification, tuning or inference is planned or authorized. Do not access credentials or private facility data, download models, make external requests, push or publish without explicit owner approval.
 
-The Stage 6B Apple PCC experiment is approved and closed. Python, PCC-only and hybrid replay matched 200, 244 and 283 of 300 valid fields respectively. Correct invalid dispositions were 10/10, 5/10 and 5/10, with zero invalid acceptances. On 2026-12-17 the owner and an independent offline replay reproduced all 15 analytical tables byte for byte. Preserve Figure 6 and the aggregate tables in docs/results/stage6/apple-pcc/ and the record in docs/stage_6_review.md.
+Stage 6A passed its third independent review after two failures and was approved on 2026-12-16. The Apple PCC and local Qwen4 experiments are closed. Each cached replay reproduced 15/15 analytical CSVs byte for byte. Python, PCC, Qwen4, Python + PCC and Python + Qwen4 matched 200, 244, 210, 283 and 265 of 300 valid fields respectively. Correct invalid dispositions were 10, 5, 9, 5 and 9 of 10. No method accepted an invalid input.
 
-Stage 6 remains open for additional authorized model comparisons. Each new live experiment requires Antoine's explicit approval of execution, backend, provider, single model, endpoint and applicable request and token budget. Do not start inference, access credentials, download models, make external requests or incur charges without that approval. No private project access. No pushes or publication.
+## Preservation
 
-Preserve approved Stages 1–5 and the reviewed Stage 6A files. Read docs/stage_6_specification.md, docs/stage_6_setup.md, config/ai_benchmark.json and benchmark_fixtures/ai_extraction_prompt.txt before future work. Keep the approved configuration offline. Keep credentials, raw runtime artifacts and cached responses out of Git.
-
-Use only input descriptions and the frozen prompt for prediction. Keep the frozen evaluator separate. Never tune on challenge answers or use challenge cases for model selection. Use a fresh output directory for each approved model run. Report mock checks separately from measured results, including failures, limitations and deviations.
+- Start with README.md and docs/results/README.md. Preserve the approved figures, tables, checksums and historical reviews. Earlier reviews retain local build links. Use the results index for tracked copies.
+- Keep frozen websites, inputs, ground truth, prompts, parser, validator, scoring and benchmark configuration unchanged. Preserve historical manufacturer labels and synthetic assignments.
+- Before benchmark maintenance read docs/stage_6_specification.md, docs/stage_6_setup.md, docs/stage_6c_qwen4.md, config/ai_benchmark.json and benchmark_fixtures/ai_extraction_prompt.txt. Keep both deployment configurations offline.
+- Keep raw AI logs, execution copies, secrets and cached responses outside Git. Only the frozen prompt and individual input descriptions enter prediction. Keep evaluation separate. Never select or tune models on challenge cases. Use fresh output directories for reproduction.
+- Distinguish measured live results, cached hybrid estimates and mocked checks. Report failures, limitations and deviations. Never identify or quote facility representatives.
 
 Use readable Python, pathlib, explicit typing, UTF-8 without BOM and no invisible formatting characters.
