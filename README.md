@@ -69,7 +69,7 @@ See the [specification](docs/stage_5_specification.md) and [delivered metrics](b
 
 ## Stage 6A offline AI benchmark
 
-**Implemented, independently validated and approved by Antoine on 2026-12-16.** Stage 6A is closed. Stage 6B remains unauthorized. The [approved configuration](config/ai_benchmark.json) disables live requests and selects no backend or model.
+**Implemented, independently validated and approved by Antoine on 2026-12-16.** Stage 6A is closed. The [approved configuration](config/ai_benchmark.json) disables live requests and selects no backend or model.
 
 The harness isolates prediction from gold and historical results, validates responses and uses the frozen Stage 5 scorer. It covers the 70 challenge cases. Hybrid replay retains 40 complete rule predictions and uses 30 cached fallback attempts. The 246 website cases remain a rule-only reference. All AI and hybrid checks used artificial responses. No model performance, latency or cost was measured.
 
@@ -85,8 +85,26 @@ The harness isolates prediction from gold and historical results, validates resp
 - All 45 frozen hashes and the separate [prompt](benchmark_fixtures/ai_extraction_prompt.txt) hash matched. All 182 original files were unchanged during implementation and validation. The third review preserved all 225 files in its entry snapshot.
 - All seven deterministic Stage 5 tables and all 15 mock replay tables reproduced byte for byte. The rule benchmark reproduced 1,230/1,230 baseline field matches, 200/300 valid challenge field matches, 40/60 target matches, 40/60 exact valid cases and 10/10 correct invalid dispositions.
 
-### Limits and next checkpoint
+### Stage 6A limitations
 
 Worker isolation was verified on macOS ARM64. Provider identifiers alone cannot establish a model revision. Replay cannot recover discarded HTTP framing or envelope fields. A receipt detects drift only while its hashes remain trustworthy. Replacing both the log and its receipt can defeat that check.
 
 The 60 valid cases are paired variants of 20 examples. Of 300 field slots, 240 are marked Not reported. Evidence checks establish substring traceability only. Any future model-selection pilot must use separate examples. Live work requires explicit owner approval of the deployment and budget. See the [Stage 6 specification](docs/stage_6_specification.md) and [setup and authorization guide](docs/stage_6_setup.md).
+
+## Stage 6B Apple Private Cloud Compute benchmark
+
+**Antoine approved the Apple PCC experiment, Figure 6 and scientific review. This experiment is closed.** Stage 6 remains open for separately authorized model comparisons.
+
+| Method | Joint fields | Target fields | Exact cases | Valid cases covered | Correct invalid dispositions |
+|---|---:|---:|---:|---:|---:|
+| Python | 200/300 | 40/60 | 40/60 | 40/60 | 10/10 |
+| PCC-only | 244/300 | 50/60 | 47/60 | 50/60 | 5/10 |
+| Hybrid replay | 283/300 | 57/60 | 55/60 | 57/60 | 5/10 |
+
+Python handled all controls and formatting variants. PCC recovered 15 exact cases on the 20 unseen paraphrases. No method accepted an invalid input. Five invalid inputs triggered validator failures instead of explicit PCC reviews.
+
+The single live run on 2026-12-16 completed 70 exchanges with 50 validated extractions, five reviews and 15 validator failures. The provider reported 51,146 tokens. Median request latency was 1.475 seconds. Hybrid replay reused 30 cached attempts without separate live timing.
+
+On 2026-12-17 the owner verified all 15 analytical CSVs byte for byte. An independent offline replay matched both sets of tables. The request log remained unchanged. This verifies scoring from cached responses. A single run on paired synthetic examples cannot establish repeatability of inference or real-world performance.
+
+[Scientific review and aggregate tables](docs/stage_6_review.md) · [Figure 6 PDF](docs/results/stage6/apple-pcc/figures/figure6_pcc_benchmark.pdf) · [Figure 6 PNG](docs/results/stage6/apple-pcc/figures/figure6_pcc_benchmark.png) · [Error taxonomy](docs/results/stage6/apple-pcc/tables/error_taxonomy.csv) · [Offline reproduction instructions](docs/stage_6_review.md#reproduce-the-analysis-offline)
